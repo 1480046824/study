@@ -1,0 +1,28 @@
+1request：获取请求数据的
+（1）获取请求行
+            [1]String getMethod()	返回请求的 HTTP 方法的名称，例如，GET、POST 或 PUT
+            [2]String getRequestURL(）     获取 URL （统一资源定位符）
+            [3]String getContextPath()	返回虚拟目录（项目访问路径）
+            [4]String getQueryString()	获取请求参数
+            [5]String getRequestURI()          获取请求URI信息（统一资源标识符）
+（2）获取请求头
+            String getHeader("键名")   返回指定的请求头信息
+（3）获取请求体
+            [1]  ServletInputStream   getInputStream()  获取字节输入流
+            [2] BufferedReader  getReader()  获取字符输入流
+（4）通用获取请求参数
+            [1]Map<String, String[]> getParameterMap();  获取所有参数
+            [2]String[]  getParameterValues("key"); 通过key 获取value数组
+            [3]  String   getParameter("username");/通过key 获取单个value
+（5）解决乱码问题
+            [1]解绝post乱码问题: request.setCharacterEncoding("UTF-8");
+            [2]通用型解决乱码:new String(要编码的字符串.getBytes("原本编码方式"),"要改变的编码格式")
+（6）URL编码
+            [1]编码：URLEncoder.encode(str."UTF-8")
+            [2]解码：URLDecoder.decode(str."ISO-8859-1")
+（7）请求转发
+            [1]请求转发实现方式：req.getRequestDispatcher("资源b的路径").forward(req,resp)
+            [2]请求数据共享数据：
+                       *void setAttribute(String name,Object o)    存储数据到request域中
+                       *Object getAttribute(String name)   根据key获取值
+                       *void removeAttribute(String  name) 根据key删除该键值对

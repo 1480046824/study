@@ -1,0 +1,13 @@
+1session的使用
+（1)获取session对象
+        HttpSession  getSession();、
+（2）session
+      setAttribute("username","zs") -- 在session域中存储数据
+      getAttribute("username") -- 根据key值取出session域中的value
+      removeAttribute（"username"）-- 根据key移除session
+（3）删除session
+     session.invalidate();
+2session钝化、活化
+（1）钝化：在服务器正常关闭之后，tomcat会自动将Session数据写入硬盘文件中
+（2）活化：在服务器再次开启之后，从文件中加载数据到Session中；
+（3）所以服务器重启之后，Session中的数据还在。

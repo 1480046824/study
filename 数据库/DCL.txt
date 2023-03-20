@@ -1,0 +1,17 @@
+DCL
+1 DCL：管理用户和权限
+2 DCL管理用户语法
+（1）查询用户：
+            *切换到mysql数据库 use mysql
+            *查询user表 select * from user
+（2）添加用户：create user ‘用户名’@’允许其登录的地址’ identified by ‘密码’;
+           *其中“%”代表“任何地址”
+           *localhost 代表 本地地址
+（3）删除用户：drop user ‘用户名’@’允许其登录的地址’；
+（4）修改用户密码；
+          *set password for ‘用户名’@’允许其登录的地址’ = password(‘新密码’);
+          *update user set password ＝ password('新密码') where user ＝ '用户名';
+3 DCL权限语法
+（1）查看权限：show grants for '用户名'@'允许登陆的地址';
+（2）删除权限：revoke 权限名1，权限名2， .... on 数据库名．对象名　from ‘用户名’@’允许其登录的地址’ ;
+（3）增加权限：grant 权限名1，权限名 2， .... on 数据库名．对象名　to ‘用户名’@’允许其登录的地址’ identified by ‘密码’；

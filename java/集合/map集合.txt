@@ -1,0 +1,32 @@
+1Map集合实现类
+（1）HashMap:键:无索引、不重复、无顺序
+（2）LinkedHashMap：键：无索引，不重复，按照插入的顺序拉排序
+（3）treeMap：键：无索引、不重复、按照自然顺序排序
+2hash值：是jdk根据对象的地址按照某种规则算出来的int值
+  hash表：1.7：数组+列表  1.8：数组+列表+红黑树
+2HashMap集合概述
+（1）HashMap 允许存储 null 值,null 健
+（2）key不能重复，重复的key 后面的会取代前面的value
+3Map的常用api
+（1）put(K key, V value);添加符合Map要求的健值对存入到双边队列中
+（2）remove(Object key); 删除key对应的键值对
+（3）int size(); Map双边队列个数
+（4）boolean isEmpty(); 判断当前Map双边队列中是否为空；
+（5）boolean containsKey(Object key); 判断指定key是否存在；
+（6）Set<K> keySet(); 返回Map双边队列中所有Key对应的Set集合；【返回Map中所有的key
+（7）Collection<V> values(); 返回Map双边队列中所有value对应Collection集合； 【返回Map集合中所有的value】
+4Map遍历
+（1） //获取全部key通过key遍历Map集合
+           Set<String> strings = map2.keySet();
+                       for (String string : strings) {
+                        System.out.println(string+"===>"+ map2.get(string));
+                          }
+（2）通过键值对遍历
+            Set<Map.Entry<String, Integer>> entries = map2.entrySet();
+            for (Map.Entry<String, Integer> entry : entries) {
+                String key1 = entry.getKey();
+                Integer value1 = entry.getValue();
+                System.out.println(key1+"====>"+value1);
+            }
+（3）lambda
+           map2.forEach((k ,v) -> System.out.println(k+"=====>"+v) );

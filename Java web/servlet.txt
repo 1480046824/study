@@ -1,0 +1,70 @@
+1servlet快速入门
+（1）导入坐标
+        <dependency>
+            <groupId>javax.servlet</groupId>
+            <artifactId>javax.servlet-api</artifactId>
+            <version>3.1.0</version>
+            <scope>provided</scope>
+        </dependency>
+（2）实现Servlet接口，重写所有方法
+         @WebServlet("/demo1")
+          public  class ServletDemo implements Servlet {
+                   private ServletConfig servletConfig;
+          //在Servlet实例化之后，Tomcat将调用init（）方法初始化这个对象，完成一些加载配置文件、创建连接等初始化工作。这个方法只调用一次。
+        public void init(ServletConfig servletConfig) throws ServletException {
+                  this.servletConfig=servletConfig;
+                    System.out.println("init ...");
+                  }
+      public ServletConfig getServletConfig() {
+                return null;
+                }
+               //每次请求Servlet对象都用执行Servlet方法
+    public void service(ServletRequest servletRequest, ServletResponse servletResponse) throws ServletException, IOException {
+               System.out.println("servlet hello world...");
+                }
+    //返回创作者的信息
+    public String getServletInfo() {
+              return null;
+              }
+    //资源的释放
+    public void destroy() {
+              System.out.println( "destroy ...");
+               }
+     }
+2servlet的简化：通过继承HttpServlet这个类来简化Servlet
+       @WebServlet("/demo2")
+        public class ServletDemo2 extends HttpServlet {
+              @Override
+               protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+                  System.out.println("get。。。");
+               }
+
+             @Override
+              protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+              System.out.println("post。。。");
+              }
+       }
+3配置urlPatterns
+（1）通过注解配置urlPatterns
+     [1]配置多个urlPatterns:   @WebServlet(urlPatterns={"/demo0","/demo3"})
+     [2] urlPatterns精准匹配:   @WebServlet(urlPatterns="/me/demo5")
+     [3]urlPatterns目录匹配:     @WebServlet(urlPatterns="/me/*")
+     [4]urlPatterns的扩展名匹配:       @WebServlet(urlPatterns="*.do")
+     [5]urlPatterns的路径匹配:       @WebServlet(urlPatterns="/")
+                *“/”是servlet中特殊的匹配模式，切该模式有且仅有一个实例，优先级最低，不会覆盖其他任何url-pattern，只是会替换servlet容器的内建default servlet ，替换之后静态网页不能访问。
+     [6]urlPatterns的路径匹配:      @WebServlet(urlPatterns="/*")
+ （2）通过xml文件配置urlPatterns
+      [1]配置Servlet访问路径
+       <servlet>
+        <servlet-name>   随便起个名   </servlet-name>
+        <servlet-class>   全域名   </servlet-class>
+     </servlet>
+      [2]添加映射路径
+      <servlet-mapping>
+        <servlet-name>  对应<servlet-name>的名字   </servlet-name>
+        <url-pattern>   urlPatterns   </url-pattern>
+    </servlet-mapping>
+
+
+
+

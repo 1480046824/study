@@ -1,0 +1,16 @@
+1会话跟踪：服务器需要识别多次请求是否是同一个浏览器发送的，以便在同一次会话中的多次请求之间共享数据。
+2cookie的使用
+（1）发送cookie
+        Cookie cookie = new Cookie("username", "zs");
+        response.addCookie(cookie);
+（2）接收cookie
+         Cookie[]  getCookies();  -- 获取所有cookie
+         String   getName()  --获取cookie的所有key
+        String     getvalue()   -- 获取cookie的value
+ （3）设置cookie的存活时间
+        setMaxAge(60*60*24*7); -- 设置存活时间为7天
+（4）用URL编码解决cookie不能存储中文的问题
+       URLEncoder.encode(value, "UTF-8");
+       URLDecoder.decode(value,"UTF-8");
+3（1）cookie的数据是存放在客户端的
+  （2）session的数据是存放在服务器端的

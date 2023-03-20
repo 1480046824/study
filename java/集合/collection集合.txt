@@ -1,0 +1,24 @@
+1collection常用api
+（1） boolean add(Object obj):添加一个元素
+（2） boolean addAll(Collection c):添加一个集合的元素
+（3） void clear():移除所有元素
+（4） boolean remove(Object o):移除一个元素
+（5）boolean contains(Object o)：判断集合中是否包含指定的元素
+（6） boolean isEmpty()：判断集合是否为空
+（7）int size():元素的个数
+（8）Object[] toArray() 把集合转换为数组
+2collection遍历方法
+（1）迭代器
+   &
+            Iterator<String> iterator = coll.iterator();
+            while(iterator.hasNext()){
+            System.out.println(iterator.next());
+            }
+    
+（2）forEach/增强for循环
+          for (Object foreach : collection) {
+            System.out.println(foreach);
+           }
+
+（3）lambda循环
+      collection.forEach(lambda -> System.out.println(lambda));

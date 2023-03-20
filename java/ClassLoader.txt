@@ -1,0 +1,16 @@
+1读取配置文件的方式
+（1）方式一
+            Properties pros=new Properties;
+            //此时文件默认在当前module下。
+            FileInputStream fis=new FileInputStream("jdbc.properties");
+            FileInputStream fis = new FileInputStream("src\\jdbc.properties");
+            pro.load(fis);
+(2)方式二
+            Properties pros=new Properties;
+             ClassLoader clr = JdbcUtils.class.getClassLoader();
+             InputStream res = clr.getResourceAsStream("jdbc.properties");
+            pro.load(res);
+2方法
+  （1）.getResource()   获取配置文件的绝对路径
+  （2）.getResourceAsStream()    获取配置文件的字节流
+        

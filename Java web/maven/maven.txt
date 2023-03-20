@@ -1,0 +1,16 @@
+1maven的作用
+   （1）提供了一套标准化的项目结构
+   （2）提供了一套标准化的构建流程（编译，测试，打包，发布······)
+   （3）提供了一套依赖管理机制
+2坐标导入 Jar 包
+<dependencies>
+    <dependency>
+        <groupId>mysql</groupId> --  
+        <artifactId>mysql-connector-java</artifactId> 
+        <version>8.0.16</version> -- 版本号
+        <scoope>test</scope> -- 依赖范围（1）test    测试classpath有效      &junit
+                                                                  （2）complie  编译classpath有效、测试classpath有效、运行classpath有效    &默认
+                                                                  （3）runtime 运行classpath有效、测试classpath有效          &jdbc驱动
+                                                                    (4)  provided  编译classpath有效、测试classpath有效               &serviet-api
+    </dependency>
+</dependencies>

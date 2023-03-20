@@ -1,0 +1,50 @@
+1list: List接口是一个有序的集合，它允许我们按顺序存储和访问元素。它扩展了集合接口。
+2list方法：
+                          List接口包括Collection接口的所有方法。 这是因为Collection是List的超级接口。
+
+                           Collection接口中还提供了一些常用的List接口方法：
+
+                        add() - 将元素添加到列表
+
+                           addAll() - 将一个列表的所有元素添加到另一个
+
+                        get() - 有助于从列表中随机访问元素
+
+                      iterator() - 返回迭代器对象，该对象可用于顺序访问列表的元素
+
+                       set() - 更改列表的元素
+
+                 remove() - 从列表中删除一个元素
+
+                    removeAll() - 从列表中删除所有元素
+
+                  clear() - 从列表中删除所有元素（比removeAll()效率更高）
+
+                size() - 返回列表的长度
+
+                toArray() - 将列表转换为数组
+
+                contains() -  如果列表包含指定的元素，则返回true
+3如何使用list
+      （1）  //List 的ArrayList 实现
+                List<String> list1 = new ArrayList<>();
+
+                 // List 的LinkedList 实现
+                 List<String> list2 = new LinkedList<>();
+     （2）ArrayList和LinkedList的区别
+                 [1]ArrayList:是基于数组来存储的
+                 [2]LinkedList：是基于双链表来存储的
+4list的3中遍历方法
+             （1）普通for遍历
+                      for(int i=0;i<list.size();i++){ list.get(i);}
+             （2)迭代器遍历
+                     Iterator iterator=list.iterator();
+                     while(iterator.hasNext()){iterator.next()}
+                 *注意：迭代器遍历可以边遍历边删除
+                     Iterator iterator=list.iterator();
+                     while(iterator.hasNext()){
+                             Integer next = iterator1.next();
+                             if(next==3){iterator1.remove();}
+               (3)超级for遍历
+                      for (Object o3:list){
+                                                     }

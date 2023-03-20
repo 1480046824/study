@@ -1,0 +1,24 @@
+1约束：约束是添加在 列 上的，用来约束列
+2分类：
+ （1）非空约束（not null）：
+             *
+             *
+             *
+ （1）唯一约束(unique)
+             *
+             *
+             *
+ （1）主键约束（ primary key）：
+             *主键的三个特性：a.非空     b.唯一     c.被引用(被外键引用时)
+             *创建表时添加主键：id int primary key；
+             *修改表时指定主键：alter table 表名 add primary key(主键列);
+             *删除主键：alter table 表名 drop primary key;
+             *主键自动增长 AUTO_INCREMENT
+                  [1]修改表是设置自动增长：alter table 表名 change 原主键列名 新主键列名 新类型 auto_increment;
+                  [2]修改表时删除主键自动增长：alter table 表名 change 原主键列名 新主键列名 新类型;
+ （1）外键约束(foreign key)
+             *创建表时添加外键:   外键列 int(11), constraint 外键名称 foreign key(外键列) references 其他表(主键列)
+             *修改表示添加外键：alter table 表名 add constraint 外键名称 foreign key(外键列) references 其他表(主键列)
+
+             *
+             *

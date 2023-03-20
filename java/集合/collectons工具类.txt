@@ -1,0 +1,6 @@
+1Collections常用api
+（1）*sort(List<T> list)	根据其元素的自然排序对指定的列表进行排序。
+         *  sort(List<T> list, Comparator<? super T> c)根据指定的比较器对指定的列表进行排序。
+（2）shuffle(List<?> list)	使用默认的随机源随机排列指定的列表。
+（3)  addAll	将所有指定的元素添加到指定的集合
+  

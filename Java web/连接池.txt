@@ -1,0 +1,19 @@
+1连接池：负责分配、管理和释放数据库连接，它允许应用程序重复使用一个现有的数据库连接，而不是再重新建立一个。
+2分类：
+          *C3P0
+          *DBCP
+          *Druid
+                    *基本配置：
+                          driverClassName=com.mysql.jdbc.Driver
+                          url=jdbc:mysql:///db2?useSSL=false&useServerPrepStmts=true
+                                      *SSL协议提供服务主要：
+                                              1）认证用户服务器，确保数据发送到正确的服务器； 　　 .
+                                               2）加密数据，防止数据传输途中被窃取使用；
+                                               3）维护数据完整性，验证数据在传输过程中是否丢失；
+                                      *Java中连结MySQL启用 预编译 的先决条件是useServerPstmts=true.
+                          username=root
+                         password=021028bx
+                         nitialSize=5               # 初始化连接数量
+                         maxActive=10           # 最大连接数
+                         maxWait=3000        # 最大等待时间
+          *HikariCP
