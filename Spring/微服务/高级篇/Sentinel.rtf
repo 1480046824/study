@@ -1,5 +1,5 @@
-{\rtf1\ansi\deff0\nouicompat{\fonttbl{\f0\fnil\fcharset134 \'cb\'ce\'cc\'e5;}{\f1\fnil JetBrains Mono;}{\f2\fnil\fcharset134 JetBrains Mono;}{\f3\fnil Courier New;}}
-{\colortbl ;\red232\green191\blue106;\red169\green183\blue198;\red98\green151\blue85;\red204\green120\blue50;\red158\green124\blue124;\red0\green176\blue80;\red0\green0\blue0;}
+{\rtf1\ansi\ansicpg936\deff0\nouicompat{\fonttbl{\f0\fnil\fcharset134 \'cb\'ce\'cc\'e5;}{\f1\fnil JetBrains Mono;}{\f2\fnil\fcharset134 JetBrains Mono;}{\f3\fnil Courier New;}}
+{\colortbl ;\red232\green191\blue106;\red169\green183\blue198;\red98\green151\blue85;\red204\green120\blue50;\red158\green124\blue124;\red0\green176\blue80;\red187\green181\blue41;\red255\green198\blue109;\red152\green118\blue170;\red106\green135\blue89;\red0\green0\blue0;\red128\green128\blue128;}
 {\*\generator Riched20 10.0.19041}\viewkind4\uc1 
 \pard\sa200\sl276\slmult1\b\f0\fs28\lang2052 1\'d1\'a9\'b1\'c0\'ce\'ca\'cc\'e2\'a3\'ba\b0\fs22\'ce\'a2\'b7\'fe\'ce\'f1\'b5\'f7\'d3\'c3\'c1\'b4\'d6\'d0\'d3\'c9\'d3\'da\'c4\'b3\'b8\'f6\'d2\'b5\'ce\'f1\'b5\'c4\'b9\'ca\'d5\'cf\'a3\'ac\'b5\'bc\'d6\'c2\'d5\'fb\'b8\'f6\'ce\'a2\'b7\'fe\'ce\'f1\'b5\'c4\'cc\'b1\'bb\'be\par
 
@@ -166950,7 +166950,8 @@ ffffffffffffffffffffffffffffffffffffffffffffffffffff0000030000000000
 
 \pard\box\brdrdash\brdrw0 \li2160\sa200\sl276\slmult1\cf3\i\f1\fs20 #\f2\'c5\'e4\'d6\'c3\f1 sentinel\line\cf4\i0 spring\cf2 :\line   \cf4 cloud\cf2 :\line     \cf4 sentinel\cf2 :\line       \cf4 transport\cf2 :\line         \cf4 port\cf2 : 8719\line         \cf4 dashboard\cf2 : localhost:8888\cf3\i\par
 
-\pard\sa200\sl276\slmult1\f2\tab\tab\cf0\i0\f0\fs22\'a3\'a83\'a3\'a9\'bc\'a4\'bb\'ee\'a3\'a8\'cb\'e6\'b1\'e3\'b7\'c3\'ce\'ca\'d2\'bb\'b8\'f6\'bd\'da\'b5\'e3\'a3\'a9\fs18\par
+\pard\sa200\sl276\slmult1\f2\tab\tab\cf0\i0\f0\fs22\'a3\'a83\'a3\'a9\'bc\'a4\'bb\'ee\'a3\'a8\'cb\'e6\'b1\'e3\'b7\'c3\'ce\'ca\'d2\'bb\'b8\'f6\'bd\'da\'b5\'e3\'a3\'a9\par
+\tab\tab\'a3\'a84\'a3\'a9\'c6\'f4\'b6\'afsentinel\'bf\'d8\'d6\'c6\'c3\'e6\'b0\'e5: java -jar sentinel-dashboard-1.8.6.jar\fs18\par
 \b\fs22 2.1Sentinel\'b5\'c4\'c1\'f7\'c1\'bf\'bf\'d8\'d6\'c6\par
 \cf5\b0 2.1.1\'bb\'f9\'d3\'daQPS\'b5\'c4\'bf\'d8\'d6\'c6\par
 \tab [1]\'bf\'ec\'cb\'d9\'ca\'a7\'b0\'dc\par
@@ -245398,7 +245399,13 @@ ffffffffffffffffffffffffff030000000000
 }\par
 
 \pard\sa200\sl276\slmult1\cf5 2.2.1\'bb\'f9\'d3\'dafengin\'b5\'c4\'bd\'b5\'bc\'b6\par
-2.2.2\'d0\'c5\'ba\'c5\'c1\'bf\'b8\'f4\'c0\'eb\par
+\cf0\b0 (1)\'b4\'b4\'bd\'a8Fallback\'c0\'e0\par
+
+\pard\box\brdrdash\brdrw0 \li720\sa200\sl276\slmult1\cf4\f1\fs20 public class \cf2 UserServiceFallback \cf4 implements \cf2 UserService\{\line     \cf7 @Override\line     \cf4 public \cf2 User \cf8 getUser\cf2 (Long id) \{\line         System.\cf9\i out\cf2\i0 .println(\cf10 "\f2\'bd\'b5\'bc\'b6\'b4\'a6\'c0\'ed\f1 --------------"\cf2 )\cf4 ;\line         return new \cf2 User()\cf4 ;\line     \cf2\}\line\}\par
+
+\pard\box\brdrdash\brdrw0 \sa200\sl276\slmult1\cf0\f0\fs22\'a3\'a82\'a3\'a9\'d4\'da@FeignClient\'d7\'a2\'bd\'e2\'bc\'d3\'c9\'cf\f1\fs20 fallback = UserServiceFallback.class\f0\fs22\par
+
+\pard\sa200\sl276\slmult1\cf5\b 2.2.2\'d0\'c5\'ba\'c5\'c1\'bf\'b8\'f4\'c0\'eb\par
 \cf0 2.3Sentinel\'b5\'c4\'c8\'db\'b6\'cf\'bd\'b5\'bc\'b6\par
 
 \pard\sa200\sl240\slmult1{\pict{\*\picprop}\wmetafile8\picw14023\pich5574\picwgoal7950\pichgoal3160 
@@ -298972,7 +298979,7 @@ ffffffffffffffff0000030000000000
 \pard\sa200\sl276\slmult1\cf5 2.3.1\'b8\'f9\'be\'dd\'c2\'fd\'b5\'f7\'d3\'c3\'b1\'c8\'c0\'fd\'c8\'db\'b6\'cf\par
 2.3.2\'b8\'f9\'be\'dd\'d2\'ec\'b3\'a3\'b1\'c8\'c0\'fd\'c8\'db\'b6\'cf\par
 2.3.3\'b8\'f9\'be\'dd\'d2\'ec\'b3\'a3\'ca\'fd\'c8\'db\'b6\'cf\par
-\cf7 2.4Sentinel\'ca\'da\'c8\'a8\'b9\'e6\'d4\'f2\par
+\cf11 2.4Sentinel\'ca\'da\'c8\'a8\'b9\'e6\'d4\'f2\par
 \cf0 2.5Sentinel\'b5\'c4\'b3\'d6\'be\'c3\'bb\'af\par
 \cf5\'a3\'a81\'a3\'a9Sentinel\'c8\'fd\'d6\'d6\'c5\'e4\'d6\'c3\'b9\'dc\'c0\'ed\'c4\'a3\'ca\'bd\'a3\'ba\cf0\par
 \tab\b0 - \'d4\'ad\'ca\'bc\'c4\'a3\'ca\'bd\'a3\'ba\'b1\'a3\'b4\'e6\'d4\'da\'c4\'da\'b4\'e6\par
@@ -338527,6 +338534,20 @@ ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
 ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
 ffffffffffffffffffffffffffffffffffffffff0000030000000000
 }\par
-\cf5\b\'a3\'a82\'a3\'a9push\'c4\'a3\'ca\'bd\cf0\b0\par
+\cf5\b\'a3\'a82\'a3\'a9push\'c4\'a3\'ca\'bd\par
+
+\pard\li720\sa200\sl240\slmult1\cf11\b0 [1]\'b5\'bc\'d7\'f8\'b1\'ea\par
+
+\pard\box\brdrdash\brdrw0 \li1440\sa200\sl240\slmult1\cf12\f1\fs20 <!--sentinel\f2\'b5\'c4\'b3\'d6\'be\'c3\'bb\'af\f1 -->\line\cf1 <dependency>\line     <groupId>\cf2 com.alibaba.csp\cf1 </groupId>\line     <artifactId>\cf2 sentinel-datasource-nacos\cf1 </artifactId>\line </dependency>\cf11\f0\fs22\par
+
+\pard\li720\sa200\sl240\slmult1 [2]\'d0\'b4\'c5\'e4\'d6\'c3\par
+
+\pard\li1440\sa200\sl240\slmult1\cf5 spring\'a3\'ba\par
+  cloud\'a3\'ba\par
+    sentinel\'a3\'ba\par
+
+\pard\box\brdrdash\brdrw0 \li2160\sa200\sl240\slmult1\cf4\f1\fs20 datasource\cf2 :\line   \cf4 flow\cf2 :\line     \cf4 nacos\cf2 :\line       \cf4 server-addr\cf2 : localhost:8848 \cf3\i #nacos\f2\'b5\'d8\'d6\'b7\f3\line       \cf4\i0\f1 dataId\cf2 : order-service-flow-rules\line       \cf4 groupId\cf2 : DEFAULT_GROUP\line       \cf4 rule-type\cf2 : flow \cf3\i #\f2\'b9\'e6\'d4\'f2\'c0\'e0\'d0\'cd\cf11\i0\f0\fs22\par
+
+\pard\li720\sa200\sl240\slmult1 [3]\'d0\'de\'b8\'c4sentinel\'d4\'b4\'c2\'eb\par
 }
  
