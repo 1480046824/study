@@ -1,2 +1,0 @@
- git commit --amend  修改最后一次注释
- git rebase -i HEAD~2  修改之前的某次注释

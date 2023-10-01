@@ -1,0 +1,28 @@
+ git commit --amend  修改最后一次注释
+ git rebase -i HEAD~2  修改之前的某次注释
+
+如果你已经将含有错误message的commit上传到远程仓库，你需要进行以下步骤来修改commit message：：
+
+1. 首先，使用以下命令查看需要修改的commit的哈希值：
+   ```
+   git log
+   ```
+   在命令行中，你将看到一系列commit信息，找到需要修改message的commit，并记录其哈希值（commit SHA）。
+
+2. 然后，使用以下命令进行修改commit message：
+   ```
+   git commit --amend -m "new message"
+   ```
+   将"new message"替换为你想要修改成的新message。
+
+   这个命令将会打开一个文本编辑器，显示当前commit的message。你可以编辑并保存新的message。
+
+3. 接下来，使用以下命令将修改后的commit上传到远程仓库：
+   ```
+   git push --force origin <branch-name>
+   ```
+   将<branch-name>替换为你的分支名称。
+
+   注意：使用--force选项是因为我们修改了一个已经上传到远程仓库的commit。需要谨慎使用--force选项，确保没有其他人依赖或使用了这个commit。
+
+通过上述步骤，你应该能够修改错误的commit message，并将修改后的commit上传到远程仓库。

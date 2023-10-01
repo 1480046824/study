@@ -1,5 +1,5 @@
 {\rtf1\ansi\ansicpg936\deff0\nouicompat{\fonttbl{\f0\fnil\fcharset134 \'cb\'ce\'cc\'e5;}{\f1\fnil JetBrains Mono;}{\f2\fnil\fcharset134 JetBrains Mono;}{\f3\fnil Courier New;}}
-{\colortbl ;\red128\green128\blue128;\red168\green192\blue35;\red232\green191\blue106;\red169\green183\blue198;\red204\green120\blue50;\red187\green181\blue41;\red255\green198\blue109;\red104\green151\blue187;\red152\green118\blue170;\red106\green135\blue89;\red98\green151\blue85;\red158\green124\blue124;}
+{\colortbl ;\red128\green128\blue128;\red168\green192\blue35;\red232\green191\blue106;\red169\green183\blue198;\red204\green120\blue50;\red98\green151\blue85;\red118\green154\blue165;\red187\green181\blue41;\red255\green198\blue109;\red104\green151\blue187;\red152\green118\blue170;\red106\green135\blue89;\red158\green124\blue124;}
 {\*\generator Riched20 10.0.19041}\viewkind4\uc1 
 \pard\sa200\sl276\slmult1\b\f0\fs28\lang2052 1Mybatis Plus\b0\fs22 :\'bc\'f2\'bb\'afmybatis\'bf\'aa\'b7\'a2\par
 \b\fs28 2Mybatis Plus\'bf\'ec\'cb\'d9\'c8\'eb\'c3\'c5\b0\fs22\par
@@ -11,7 +11,11 @@
 
 \pard\box\brdrdash\brdrw0 \sa200\sl276\slmult1\cf5\f1\fs20 public  interface \cf4 UserMapper \cf5 extends \cf4 BaseMapper<User> \{\line\}\cf0\f0\fs28\par
 
-\pard\sa200\sl276\slmult1\b 3\'b1\'ea\'d7\'bc\'ca\'fd\'be\'dd\'b2\'e3CRUD\'b9\'a6\'c4\'dc\b0\par
+\pard\sa200\sl276\slmult1\b\'a3\'a83\'a3\'a9\'bc\'c7\'c2\'bc\'c8\'d5\'d6\'be\par
+
+\pard\box\brdrdash\brdrw0 \sa200\sl276\slmult1\cf6\b0\i\f1\fs20 #mp\f2\'bf\'d8\'d6\'c6\'cc\'a8\'ca\'e4\'b3\'f6\f3\line\cf5\i0\f1 mybatis-plus\cf4 :\line   \cf5 configuration\cf4 :\line     \cf5 log-impl\cf4 : \cf7 org\cf4 .\cf7 apache\cf4 .\cf7 ibatis\cf4 .\cf7 logging\cf4 .\cf7 stdout\cf4 .\cf7 StdOutImpl\cf0\b\f0\fs28\par
+
+\pard\sa200\sl276\slmult1 3\'b1\'ea\'d7\'bc\'ca\'fd\'be\'dd\'b2\'e3CRUD\'b9\'a6\'c4\'dc\b0\par
 
 \pard\sa200\sl240\slmult1      {\pict{\*\picprop}\wmetafile8\picw27887\pich12083\picwgoal9410\pichgoal4000 
 0100090000032ccb1800000016cb18000000050000000b0200000000050000000c02332fef6c16
@@ -83344,7 +83348,7 @@ ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00030000000000
 }\par
 \b 3\'b7\'d6\'d2\'b3\'b2\'e9\'d1\'af\'ba\'cd2\'d6\'d6Wrapper\'b8\'f1\'ca\'bd\par
 
-\pard\box\brdrdash\brdrw0 \sa200\sl240\slmult1\cf1\b0\f1\fs20 //mp\f2\'b5\'c4\'b7\'d6\'d2\'b3\'b2\'e9\'d1\'af\f3\line\cf6\f1 @Test\line\cf5 public void \cf7 selectPackTest\cf4 ()\{\line\tab  IPage page=\cf5 new \cf4 Page(\cf8 1\cf5 ,\cf8 4\cf4 )\cf5 ;\line\tab\cf4 IPage pg = \cf9 userMapper\cf4 .selectPage(page\cf5 , null\cf4 )\cf5 ;\line\tab\cf4 System.\cf9\i out\cf4\i0 .println(\cf10 "\f2\'b5\'b1\'c7\'b0\'d2\'b3\'c2\'eb\f1 "\cf4 +pg.getCurrent())\cf5 ;\line\tab\cf4 System.\cf9\i out\cf4\i0 .println(\cf10 "\f2\'d7\'dc\'d2\'b3\'c2\'eb\f1 "\cf4 +pg.getPages())\cf5 ;\line\tab\cf4 System.\cf9\i out\cf4\i0 .println(\cf10 "\f2\'d2\'b3\'c2\'eb\'cc\'f5\'ca\'fd\f1 "\cf4 +pg.getSize())\cf5 ;\line\tab\cf4 System.\cf9\i out\cf4\i0 .println(\cf10 "\f2\'d7\'dc\'cc\'f5\'ca\'fd\f1 "\cf4 +pg.getTotal())\cf5 ;\line\tab\cf4 System.\cf9\i out\cf4\i0 .println(pg.getRecords())\cf5 ;\line\line\cf4\}\line\cf1 //mp\f2\'b5\'c4\'cc\'f5\'bc\'fe\'b2\'e9\'d1\'af\f3\line\cf6\f1 @Test\line\cf5 public void \cf7 selectWrapperTest\cf4 ()\{\line\tab\cf1 //\f2\'b2\'e9\'d1\'af\f1 age<20\line\tab\cf4 QueryWrapper queryWrapper = \cf5 new \cf4 QueryWrapper()\cf5 ;\line\tab\cf4 queryWrapper.lt(\cf10 "age"\cf5 ,\cf8 20\cf4 )\cf5 ;\line\tab\cf4 List list = \cf9 userMapper\cf4 .selectList(queryWrapper)\cf5 ;\line\tab\cf4 System.\cf9\i out\cf4\i0 .println(list)\cf5 ;\line\cf4\}\line\cf6 @Test\line\cf1 //lambda\f2\'b8\'f1\'ca\'bd\'cc\'f5\'bc\'fe\'b2\'e9\'d1\'af\f3\line\cf5\f1 public void \cf7 selectWrapperTest2\cf4 ()\{\line\tab\cf1 //\f2\'b2\'e9\'d1\'af\f1 10<age<50\line\tab\cf4 LambdaQueryWrapper<User> lqw = \cf5 new \cf4 LambdaQueryWrapper<>()\cf5 ;\line\tab\cf4 lqw.lt(User::getAge\cf5 ,\cf8 50\cf4 )\cf5 ;\line\tab\cf4 lqw.gt(User::getAge\cf5 ,\cf8 10\cf4 )\cf5 ;\line\tab\cf4 List<User> list = \cf9 userMapper\cf4 .selectList(lqw)\cf5 ;\line\tab\cf4 System.\cf9\i out\cf4\i0 .println(list)\cf5 ;\line\tab\cf1 //\f2\'b2\'e9\'d1\'af\f1 age<25,age>50\line\tab\cf4 LambdaQueryWrapper<User> lqw2 = \cf5 new \cf4 LambdaQueryWrapper<>()\cf5 ;\line\tab\cf4 lqw2.lt(User::getAge\cf5 ,\cf8 25\cf4 ).or().gt(User::getAge\cf5 ,\cf8 50\cf4 )\cf5 ;\line\tab\cf4 List<User> users = \cf9 userMapper\cf4 .selectList(lqw2)\cf5 ;\line\tab\cf4 System.\cf9\i out\cf4\i0 .println(users)\cf5 ;\line\cf4\}\cf0\b\f0\fs28\par
+\pard\box\brdrdash\brdrw0 \sa200\sl240\slmult1\cf1\b0\f1\fs20 //mp\f2\'b5\'c4\'b7\'d6\'d2\'b3\'b2\'e9\'d1\'af\f3\line\cf8\f1 @Test\line\cf5 public void \cf9 selectPackTest\cf4 ()\{\line\tab  IPage page=\cf5 new \cf4 Page(\cf10 1\cf5 ,\cf10 4\cf4 )\cf5 ;\line\tab\cf4 IPage pg = \cf11 userMapper\cf4 .selectPage(page\cf5 , null\cf4 )\cf5 ;\line\tab\cf4 System.\cf11\i out\cf4\i0 .println(\cf12 "\f2\'b5\'b1\'c7\'b0\'d2\'b3\'c2\'eb\f1 "\cf4 +pg.getCurrent())\cf5 ;\line\tab\cf4 System.\cf11\i out\cf4\i0 .println(\cf12 "\f2\'d7\'dc\'d2\'b3\'c2\'eb\f1 "\cf4 +pg.getPages())\cf5 ;\line\tab\cf4 System.\cf11\i out\cf4\i0 .println(\cf12 "\f2\'d2\'b3\'c2\'eb\'cc\'f5\'ca\'fd\f1 "\cf4 +pg.getSize())\cf5 ;\line\tab\cf4 System.\cf11\i out\cf4\i0 .println(\cf12 "\f2\'d7\'dc\'cc\'f5\'ca\'fd\f1 "\cf4 +pg.getTotal())\cf5 ;\line\tab\cf4 System.\cf11\i out\cf4\i0 .println(pg.getRecords())\cf5 ;\line\line\cf4\}\line\cf1 //mp\f2\'b5\'c4\'cc\'f5\'bc\'fe\'b2\'e9\'d1\'af\f3\line\cf8\f1 @Test\line\cf5 public void \cf9 selectWrapperTest\cf4 ()\{\line\tab\cf1 //\f2\'b2\'e9\'d1\'af\f1 age<20\line\tab\cf4 QueryWrapper queryWrapper = \cf5 new \cf4 QueryWrapper()\cf5 ;\line\tab\cf4 queryWrapper.lt(\cf12 "age"\cf5 ,\cf10 20\cf4 )\cf5 ;\line\tab\cf4 List list = \cf11 userMapper\cf4 .selectList(queryWrapper)\cf5 ;\line\tab\cf4 System.\cf11\i out\cf4\i0 .println(list)\cf5 ;\line\cf4\}\line\cf8 @Test\line\cf1 //lambda\f2\'b8\'f1\'ca\'bd\'cc\'f5\'bc\'fe\'b2\'e9\'d1\'af\f3\line\cf5\f1 public void \cf9 selectWrapperTest2\cf4 ()\{\line\tab\cf1 //\f2\'b2\'e9\'d1\'af\f1 10<age<50\line\tab\cf4 LambdaQueryWrapper<User> lqw = \cf5 new \cf4 LambdaQueryWrapper<>()\cf5 ;\line\tab\cf4 lqw.lt(User::getAge\cf5 ,\cf10 50\cf4 )\cf5 ;\line\tab\cf4 lqw.gt(User::getAge\cf5 ,\cf10 10\cf4 )\cf5 ;\line\tab\cf4 List<User> list = \cf11 userMapper\cf4 .selectList(lqw)\cf5 ;\line\tab\cf4 System.\cf11\i out\cf4\i0 .println(list)\cf5 ;\line\tab\cf1 //\f2\'b2\'e9\'d1\'af\f1 age<25,age>50\line\tab\cf4 LambdaQueryWrapper<User> lqw2 = \cf5 new \cf4 LambdaQueryWrapper<>()\cf5 ;\line\tab\cf4 lqw2.lt(User::getAge\cf5 ,\cf10 25\cf4 ).or().gt(User::getAge\cf5 ,\cf10 50\cf4 )\cf5 ;\line\tab\cf4 List<User> users = \cf11 userMapper\cf4 .selectList(lqw2)\cf5 ;\line\tab\cf4 System.\cf11\i out\cf4\i0 .println(users)\cf5 ;\line\cf4\}\cf0\b\f0\fs28\par
 
 \pard\sa200\sl240\slmult1 4\'cc\'f5\'bc\'fe\'b9\'b9\'d4\'ec\'c6\'f7\'a3\'a8Wrapper\'a3\'a9\b0\par
 \'a3\'a81\'a3\'a9\'b7\'b6\'ce\'a7\'b2\'e9\'d1\'af\'a3\'balt\'a1\'a2le\'a1\'a2qt\'a1\'a2qe\'a1\'a2between\par
@@ -83357,7 +83361,7 @@ ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00030000000000
 \pard\box\brdrdash\brdrw0 \sa200\sl240\slmult1\cf1\f2\fs20\tab\tab\f1 //\f2\'b2\'e9\'d1\'af\'d5\'b9\'ca\'be\f1 age\f2\'a3\'ac\f1 id\f2\'a3\'ac\f1 name\f2\'c1\'d0\cf0\f0\fs28\par
 \tab\tab\cf4\f1\fs20 lqw.select(User::getAge\cf5 ,\cf4 User::getId\cf5 ,\cf4 User::getName)\cf5 ;\par
 \f2\tab\tab //\'b2\'e9\'d1\'af\'d5\'b9\'ca\'be\'cb\'f9\'d3\'d0\'c1\'d0\'ca\'fd\'ba\'cdemails\'c1\'d0\f1\par
-\f2\tab\tab\cf4\f1 qw.select(\cf10 "count(*) as count"\cf5 ,\cf10 "email"\cf4 )\cf5 ;\cf0\f0\fs28\par
+\f2\tab\tab\cf4\f1 qw.select(\cf12 "count(*) as count"\cf5 ,\cf12 "email"\cf4 )\cf5 ;\cf0\f0\fs28\par
 
 \pard\sa200\sl240\slmult1\'a3\'a83\'a3\'a9\'b7\'d6\'d7\'e9\'b2\'e9\'d1\'af\'a3\'bagroupBy\par
 \fs22\tab\tab groupBy("id", "name")--->group by id,name\par
@@ -83368,39 +83372,39 @@ ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00030000000000
 \tab\tab like("name", "\'cd\'f5")--->name like '%\'cd\'f5%'\par
 \b\fs28 5\'d7\'a2\'d2\'e2\par
 \b0\'a3\'a81\'a3\'a9@TableName(value="\'ca\'fd\'be\'dd\'bf\'e2\'b1\'ed\'c3\'fb")\'bd\'e2\'be\'f6\'ca\'fd\'be\'dd\'bf\'e2\'b1\'ed\'c3\'fb\'d3\'ebpojo\'c0\'e0\'c3\'fb\'b2\'bb\'cd\'b3\'d2\'bb\par
-     \cf11\i\f2\fs20\'c5\'e4\'d6\'c3\'ce\'c4\'bc\'fe\cf2\'c9\'e8\'d6\'c3\'c8\'ab\'be\'d6\'b1\'e4\'c1\'bf\'a3\'ba\'b1\'ed\'c3\'fb\'c7\'b0\'d7\'ba\par
+     \cf6\i\f2\fs20\'c5\'e4\'d6\'c3\'ce\'c4\'bc\'fe\cf2\'c9\'e8\'d6\'c3\'c8\'ab\'be\'d6\'b1\'e4\'c1\'bf\'a3\'ba\'b1\'ed\'c3\'fb\'c7\'b0\'d7\'ba\par
 \tab\f3   \cf5\i0\f1 global-config\cf4 :\line     \f2\tab\tab\cf5\f1 db-config\cf4 :\line       \f2\tab\tab    \cf5\f1 table-prefix\cf4 : td_\cf0\f0\fs28\par
 \'a3\'a82\'a3\'a9@TableField\'a3\'a8value="\'ca\'fd\'be\'dd\'bf\'e2\'c1\'d0\'c3\'fb",select=false\'a3\'a9\'bd\'e2\'be\'f6\'ca\'fd\'be\'dd\'bf\'e2\'c1\'d0\'c3\'fb\'d3\'ebpojo\'c0\'e0\'ca\'f4\'d0\'d4\'c3\'fb\'b2\'bb\'cd\'b3\'d2\'bb,\'c9\'e8\'d6\'c3\'b2\'bb\'b2\'e9\'d1\'af\'b4\'cb\'c1\'d0\par
 \'a3\'a83\'a3\'a9@TableField(exist=false) \'bd\'e2\'be\'f6\'ca\'fd\'be\'dd\'bf\'e2\'b2\'bb\'b4\'e6\'d4\'da\'b4\'cb\'c1\'d0\'b5\'abpojo\'c0\'e0\'b6\'a8\'d2\'e5\'b4\'cb\'ca\'f4\'d0\'d4\par
-\'a3\'a84\'a3\'a9\fs22  \fs28 id\'c9\'fa\'b3\'c9\'b2\'df\'c2\'d4\'a3\'ba\cf9\i\f2\fs20\'bf\'d8\'d6\'c6id\'c9\'fa\'b3\'c9\cf0\i0\f0\fs28\par
+\'a3\'a84\'a3\'a9\fs22  \fs28 id\'c9\'fa\'b3\'c9\'b2\'df\'c2\'d4\'a3\'ba\cf11\i\f2\fs20\'bf\'d8\'d6\'c6id\'c9\'fa\'b3\'c9\cf0\i0\f0\fs28\par
    *  \fs22 @TableId(type= IdType.auto)\fs18  \par
 
-\pard\box\brdrdash\brdrw0 \sa200\sl276\slmult1\fs22\tab [1]\cf4\f1\fs20 IdType.\cf9\i\f2 AUTO   \'ca\'b9\'d3\'c3\'ca\'fd\'be\'dd\'bf\'e2id\'d7\'d4\'d4\'f6\'b2\'df\'c2\'d4\'bf\'d8\'d6\'c6id\'c9\'fa\'b3\'c9\cf0\i0\f0\fs22\par
-\tab [2]\cf4\f1\fs20 IdType.\cf9\i\f2 NONE    \'b2\'bb\'c9\'e8\'d6\'c3id\'c9\'fa\'b3\'c9\'b2\'df\'c2\'d4\cf0\i0\f0\fs22\par
-\tab [3]\cf4\f1\fs20 IdType.\cf9\i INPUT\f2     \'ca\'d6\'b6\'af\'ca\'e4\'c8\'ebid\cf0\i0\f0\fs22\par
-\tab [4]\cf4\f1\fs20 IdType.\cf9\i ASSIGN_ID\f2    \'d1\'a9\'bb\'a8\'cb\'e3\'b7\'a8\'c9\'fa\'b3\'c9id\f1\par
-\cf0\i0\f0\fs22\tab [5]\cf4\f1\fs20 IdType.\cf9\i ASSIGN_\f2 UU\f1 ID\f2     \'d2\'d4UUID\'c9\'fa\'b3\'c9\'cb\'e3\'b7\'a8\'d7\'f7\'ce\'aaid\'c9\'fa\'b3\'c9\'b2\'df\'c2\'d4\par
-\cf11     \fs24 *  \fs20\'c5\'e4\'d6\'c3\cf2\'c9\'e8\'d6\'c3\'c8\'ab\'be\'d6\'b1\'e4\'c1\'bf\'a3\'ba\'b1\'ed\'c3\'fb\'c7\'b0\'d7\'ba\'a1\'a2\f1 id\f2\'c9\'fa\'b3\'c9\'b2\'df\'c2\'d4\'a1\'a2\'c2\'df\'bc\'ad\'c9\'be\'b3\'fd\f3\line   \f2\tab\cf5\i0\f1 global-config\cf4 :\line     \f2\tab   \cf5\f1 db-config\cf4 :\line       \f2\tab     \cf5\f1 id-type\cf4 : \cf9\i assign_id\line\cf0\i0\f0\fs28\'a3\'a85\'a3\'a9\'c2\'df\'bc\'ad\'c9\'be\'b3\'fd\'a3\'ba\fs22\'ca\'b9\'d3\'c3\'d2\'bb\'b8\'f6\'c1\'d0\'b1\'ea\'bc\'c7\'ca\'fd\'be\'dd\'ca\'c7\'b7\'f1\'c9\'be\'b3\'fd\fs28\par
+\pard\box\brdrdash\brdrw0 \sa200\sl276\slmult1\fs22\tab [1]\cf4\f1\fs20 IdType.\cf11\i\f2 AUTO   \'ca\'b9\'d3\'c3\'ca\'fd\'be\'dd\'bf\'e2id\'d7\'d4\'d4\'f6\'b2\'df\'c2\'d4\'bf\'d8\'d6\'c6id\'c9\'fa\'b3\'c9\cf0\i0\f0\fs22\par
+\tab [2]\cf4\f1\fs20 IdType.\cf11\i\f2 NONE    \'b2\'bb\'c9\'e8\'d6\'c3id\'c9\'fa\'b3\'c9\'b2\'df\'c2\'d4\cf0\i0\f0\fs22\par
+\tab [3]\cf4\f1\fs20 IdType.\cf11\i INPUT\f2     \'ca\'d6\'b6\'af\'ca\'e4\'c8\'ebid\cf0\i0\f0\fs22\par
+\tab [4]\cf4\f1\fs20 IdType.\cf11\i ASSIGN_ID\f2    \'d1\'a9\'bb\'a8\'cb\'e3\'b7\'a8\'c9\'fa\'b3\'c9id\f1\par
+\cf0\i0\f0\fs22\tab [5]\cf4\f1\fs20 IdType.\cf11\i ASSIGN_\f2 UU\f1 ID\f2     \'d2\'d4UUID\'c9\'fa\'b3\'c9\'cb\'e3\'b7\'a8\'d7\'f7\'ce\'aaid\'c9\'fa\'b3\'c9\'b2\'df\'c2\'d4\par
+\cf6     \fs24 *  \fs20\'c5\'e4\'d6\'c3\cf2\'c9\'e8\'d6\'c3\'c8\'ab\'be\'d6\'b1\'e4\'c1\'bf\'a3\'ba\'b1\'ed\'c3\'fb\'c7\'b0\'d7\'ba\'a1\'a2\f1 id\f2\'c9\'fa\'b3\'c9\'b2\'df\'c2\'d4\'a1\'a2\'c2\'df\'bc\'ad\'c9\'be\'b3\'fd\f3\line   \f2\tab\cf5\i0\f1 global-config\cf4 :\line     \f2\tab   \cf5\f1 db-config\cf4 :\line       \f2\tab     \cf5\f1 id-type\cf4 : \cf11\i assign_id\line\cf0\i0\f0\fs28\'a3\'a85\'a3\'a9\'c2\'df\'bc\'ad\'c9\'be\'b3\'fd\'a3\'ba\fs22\'ca\'b9\'d3\'c3\'d2\'bb\'b8\'f6\'c1\'d0\'b1\'ea\'bc\'c7\'ca\'fd\'be\'dd\'ca\'c7\'b7\'f1\'c9\'be\'b3\'fd\fs28\par
       *  \fs22 @TableLogic(value="0",delval="1") \par
-\tab  \fs28 *   \cf11\i\f2\fs20\'c5\'e4\'d6\'c3\'ce\'c4\'bc\'fe\cf2\'c9\'e8\'d6\'c3\'c8\'ab\'be\'d6\'b1\'e4\'c1\'bf\'a3\'ba\'c2\'df\'bc\'ad\'c9\'be\'b3\'fd\f3\line   \f2\tab\tab\cf5\i0\f1 global-config\cf4 :\line     \f2\tab\tab  \cf5\f1 db-config\cf4 :\cf9\i\line     \f2\tab\tab\f1   \cf5\i0 logic-delete-field\cf4 : deleted\line     \f2\tab\tab\f1   \cf5 logic-delete-value\cf4 : 1\line       \f2\tab\tab   \cf5\f1 logic-not-delete-value\cf4 : 0\par
+\tab  \fs28 *   \cf6\i\f2\fs20\'c5\'e4\'d6\'c3\'ce\'c4\'bc\'fe\cf2\'c9\'e8\'d6\'c3\'c8\'ab\'be\'d6\'b1\'e4\'c1\'bf\'a3\'ba\'c2\'df\'bc\'ad\'c9\'be\'b3\'fd\f3\line   \f2\tab\tab\cf5\i0\f1 global-config\cf4 :\line     \f2\tab\tab  \cf5\f1 db-config\cf4 :\cf11\i\line     \f2\tab\tab\f1   \cf5\i0 logic-delete-field\cf4 : deleted\line     \f2\tab\tab\f1   \cf5 logic-delete-value\cf4 : 1\line       \f2\tab\tab   \cf5\f1 logic-not-delete-value\cf4 : 0\par
 \cf0\f0\fs28\'a3\'a86\'a3\'a9\fs22  \fs28\'c0\'d6\'b9\'db\'cb\'f8\'a3\'ba\fs22\'b4\'a6\'c0\'ed\'b2\'a2\'b7\'a2\'ce\'ca\'cc\'e2\par
-\tab [1]\cf6\f1\fs24 @Version\par
-\f2\tab [2]\cf1\fs20\'b8\'f8\f1 mp\f2\'c0\'b9\'bd\'d8\'c6\'f7\'cc\'ed\'bc\'d3\'c0\'d6\'b9\'db\'cb\'f8\'c0\'b9\'bd\'d8\'c6\'f7\cf6\fs24\par
-\fs20\tab\f1 @Bean\line\f2\tab\cf5\f1 public \cf4 MybatisPlusInterceptor \cf7 mybatisPlusInterceptor\cf4 ()\{\line    \f2\tab\tab\f1  \cf1 //\f2\'b4\'b4\'bd\'a8\f1 mp\f2\'b5\'c4\'c0\'b9\'bd\'d8\'c6\'f7\f3\line    \f2\tab\tab\f3  \cf4\f1 MybatisPlusInterceptor mybatisPlusInterceptor = \cf5 new \cf4 MybatisPlusInterceptor()\cf5 ;\par
+\tab [1]\cf8\f1\fs24 @Version\par
+\f2\tab [2]\cf1\fs20\'b8\'f8\f1 mp\f2\'c0\'b9\'bd\'d8\'c6\'f7\'cc\'ed\'bc\'d3\'c0\'d6\'b9\'db\'cb\'f8\'c0\'b9\'bd\'d8\'c6\'f7\cf8\fs24\par
+\fs20\tab\f1 @Bean\line\f2\tab\cf5\f1 public \cf4 MybatisPlusInterceptor \cf9 mybatisPlusInterceptor\cf4 ()\{\line    \f2\tab\tab\f1  \cf1 //\f2\'b4\'b4\'bd\'a8\f1 mp\f2\'b5\'c4\'c0\'b9\'bd\'d8\'c6\'f7\f3\line    \f2\tab\tab\f3  \cf4\f1 MybatisPlusInterceptor mybatisPlusInterceptor = \cf5 new \cf4 MybatisPlusInterceptor()\cf5 ;\par
   \f2\tab\f1  \f2\tab\f1  \cf1 //\f2\'b8\'f8\f1 mp\f2\'c0\'b9\'bd\'d8\'c6\'f7\'cc\'ed\'bc\'d3\'c0\'d6\'b9\'db\'cb\'f8\'c0\'b9\'bd\'d8\'c6\'f7\f3\line   \f2\tab\tab\f3   \cf4\f1 mybatisPlusInterceptor.addInnerInterceptor(\cf5 new \cf4 OptimisticLockerInnerInterceptor())\cf5 ;\line    \f2\tab\tab\f1  return \cf4 mybatisPlusInterceptor\cf5 ;\line\f2\tab\cf4\f1\}\par
-\cf0\f0\fs28\'a3\'a87)\'d7\'d4\'b6\'af\'cc\'ee\'b3\'e4\fs22\'a3\'a8\cf12 @TableField(file="FieldFill.INSERT")\cf0\'a3\'a9\par
+\cf0\f0\fs28\'a3\'a87)\'d7\'d4\'b6\'af\'cc\'ee\'b3\'e4\fs22\'a3\'a8\cf13 @TableField(file="FieldFill.INSERT")\cf0\'a3\'a9\par
 
 \pard\box\brdrdash\brdrw0 \li720\sa200\sl276\slmult1 [1]FileFill\'d6\'b5\'a3\'ba\par
 
 \pard\box\brdrdash\brdrw0 \li2160\sa200\sl276\slmult1 DEFAULT\tab\'c4\'ac\'c8\'cf\'b2\'bb\'b4\'a6\'c0\'ed\par
 INSERT\tab\'b2\'e5\'c8\'eb\'ca\'b1\'cc\'ee\'b3\'e4\'d7\'d6\'b6\'ce\par
 UPDATE\tab\'b8\'fc\'d0\'c2\'ca\'b1\'cc\'ee\'b3\'e4\'d7\'d6\'b6\'ce\par
-INSERT_UPDATE\tab\'b2\'e5\'c8\'eb\'ba\'cd\'b8\'fc\'d0\'c2\'ca\'b1\'cc\'ee\'b3\'e4\'d7\'d6\'b6\'ce\cf6\f2\fs24\par
+INSERT_UPDATE\tab\'b2\'e5\'c8\'eb\'ba\'cd\'b8\'fc\'d0\'c2\'ca\'b1\'cc\'ee\'b3\'e4\'d7\'d6\'b6\'ce\cf8\f2\fs24\par
 
 \pard\box\brdrdash\brdrw0 \sa200\sl276\slmult1\cf0\f0\fs22\tab [2]\'bf\'ec\'cb\'d9\'c8\'eb\'c3\'c5\par
 \tab\tab\'d7\'a2\'bd\'e2\'cc\'ee\'b3\'e4\'d7\'d6\'b6\'ce\'a3\'ba\par
 
-\pard\box\brdrdash\brdrw0 \li2160\sa200\sl276\slmult1\cf12 public class User \{\par
+\pard\box\brdrdash\brdrw0 \li2160\sa200\sl276\slmult1\cf13 public class User \{\par
     // \'d7\'a2\'d2\'e2\'a3\'a1\'d5\'e2\'c0\'ef\'d0\'e8\'d2\'aa\'b1\'ea\'bc\'c7\'ce\'aa\'cc\'ee\'b3\'e4\'d7\'d6\'b6\'ce\par
     @TableField(.. fill = FieldFill.INSERT)\par
     private String fillField\par
@@ -83408,7 +83412,7 @@ INSERT_UPDATE\tab\'b2\'e5\'c8\'eb\'ba\'cd\'b8\'fc\'d0\'c2\'ca\'b1\'cc\'ee\'b3\'e
 
 \pard\box\brdrdash\brdrw0 \li1440\sa200\sl276\slmult1\cf0\'ca\'b5\'cf\'d6\'d4\'aa\'b6\'d4\'cf\'f3\'b4\'a6\'c0\'ed\'c6\'f7\'bd\'d3\'bf\'da\'a3\'ba\par
 
-\pard\box\brdrdash\brdrw0 \li2160\sa200\sl276\slmult1\cf12 @Component\par
+\pard\box\brdrdash\brdrw0 \li2160\sa200\sl276\slmult1\cf13 @Component\par
 public class MyMetaObjectHandler implements MetaObjectHandler \{\par
 
 \pard\box\brdrdash\brdrw0 \li2880\sa200\sl276\slmult1  @Override\par
