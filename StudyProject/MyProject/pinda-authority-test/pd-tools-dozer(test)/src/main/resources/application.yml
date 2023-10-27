@@ -1,0 +1,7 @@
+server:
+  port: 8080
+#配置dozer映射文件
+dozer:
+  mapping-files:
+    - classpath:dozer/global.dozer.xml
+    - classpath:dozer/biz.dozer.xml

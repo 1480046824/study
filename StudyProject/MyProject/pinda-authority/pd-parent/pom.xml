@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <packaging>pom</packaging>
+
+    <!--继承父类-->
+    <parent>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <groupId>org.springframework.boot</groupId>
+        <version>2.7.10</version>
+    </parent>
+
+    <groupId>com.yq</groupId>
+    <artifactId>pd-parent</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <!--聚合-->
+    <modules>
+        <module>../pd-tooles</module>
+    </modules>
+    <!--统一管理版本号-->
+    <properties>
+        <java.version>1.8</java.version>
+        <antisamy.version>1.5.7</antisamy.version>
+        <jjwt.version>0.9.0</jjwt.version>
+        <swagger.version>2.0.2.RELEASE</swagger.version>
+        <myproject.version>1.0-SNAPSHOT</myproject.version>
+        <dozer.version>6.5.0</dozer.version>
+        <hibernate-validator>6.0.18.Final</hibernate-validator>
+        <spring-cloud-bootstrap.version>3.1.3</spring-cloud-bootstrap.version>
+    </properties>
+
+    <!--统一依赖-->
+    <dependencyManagement>
+        <dependencies>
+            <!--myproject-->
+            <dependency>
+                <groupId>com.yq</groupId>
+                <artifactId>pd-tooles</artifactId>
+                <version>${myproject.version}</version>
+            </dependency>
+
+            <!--swagger2-->
+            <dependency>
+                <groupId>com.spring4all</groupId>
+                <artifactId>swagger-spring-boot-starter</artifactId>
+                <version>${swagger.version}</version>
+            </dependency>
+            <!--lombok-->
+            <dependency>
+                <groupId>org.projectlombok</groupId>
+                <artifactId>lombok</artifactId>
+                <version>${lombok.version}</version>
+            </dependency>
+            <!--hibernate-validator-->
+            <dependency>
+                <groupId>org.hibernate</groupId>
+                <artifactId>hibernate-validator</artifactId>
+                <version>${hibernate-validator.version}</version>
+            </dependency>
+            <!--jjwt-->
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt</artifactId>
+                <version>${jjwt.version}</version>
+            </dependency>
+            <!--防止xxs-->
+            <dependency>
+                <groupId>org.owasp.antisamy</groupId>
+                <artifactId>antisamy</artifactId>
+                <version>${antisamy.version}</version>
+            </dependency>
+            <!--bootstrap-->
+            <dependency>
+                <groupId>org.springframework.cloud</groupId>
+                <artifactId>spring-cloud-starter-bootstrap</artifactId>
+                <version>${spring-cloud-bootstrap.version}</version>
+            </dependency>
+            <!--dozer-->
+            <dependency>
+                <groupId>com.github.dozermapper</groupId>
+                <artifactId>dozer-spring-boot-starter</artifactId>
+                <version>${dozer.version}</version>
+            </dependency>
+
+        </dependencies>
+    </dependencyManagement>
+
+    <!--统一管理插件-->
+    <build>
+        <pluginManagement>
+            <plugins>
+
+            </plugins>
+        </pluginManagement>
+    </build>
+
+
+</project>

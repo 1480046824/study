@@ -1,0 +1,6 @@
+#feign的性能优化：httpclient
+feign:
+  httpclient:
+    max-connections: 200 #最大连接数
+    max-connections-per-route: 50 #最大路由
+    enabled: true #使用httpclient

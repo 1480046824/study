@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE configuration
+        PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-config.dtd">
+<!--配置文件-->
+<configuration>
+    <!--给pojo类起别名-->
+    <typeAliases>
+        <package name="com.yq.pojo"/>
+    </typeAliases>
+    <environments default="development">
+        <environment id="development">
+            <!--JDBC 事务管理器-->
+            <transactionManager type="JDBC"/>
+            <!--数据库连接池-->
+            <dataSource type="POOLED">
+                <property name="driver" value="com.mysql.jdbc.Driver"/>
+                <property name="url" value="jdbc:mysql:///db3?useSSl=false&amp;useServerPrepStmts=true"/>
+                <property name="username" value="root"/>
+                <property name="password" value="021028bx"/>
+            </dataSource>
+        </environment>
+    </environments>
+
+    <!--映射器-->
+    <mappers>
+      <package name="com.yq.mapper"/>
+    </mappers>
+
+</configuration>

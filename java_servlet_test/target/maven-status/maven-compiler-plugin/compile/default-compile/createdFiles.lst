@@ -1,0 +1,7 @@
+com\yq\config\SpringConfig.class
+com\yq\controller\RegisterServlet.class
+com\yq\dao\UserMapper.class
+com\yq\config\JdbcConfig.class
+com\yq\service\UserService.class
+com\yq\pojo\User.class
+com\yq\config\MybatisConfig.class

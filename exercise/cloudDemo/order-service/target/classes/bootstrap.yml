@@ -1,0 +1,17 @@
+#注册服务
+spring:
+  application:
+    name: order-service
+  cloud:
+    nacos:
+      #服务注册发现
+      discovery:
+        namespace: d6857466-519b-4b46-857f-0fefa65e609a #命名空间
+        group: DEFAULT_GROUP #分组名称
+        server-addr: localhost:8848 #nacos地址
+      #配置管理
+      config:
+        server-addr: localhost:8848   #nacos地址
+        namespace: d6857466-519b-4b46-857f-0fefa65e609a #命名空间
+        file-extension: yaml #配置文件类型
+        group: DEFAULT_GROUP #分组名称

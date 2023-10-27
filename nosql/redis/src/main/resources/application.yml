@@ -1,0 +1,5 @@
+spring:
+  redis:
+    port: 6379
+    host: 192.168.13.130
+    password: 021028bx

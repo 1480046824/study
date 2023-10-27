@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/java-tomcat.iml" filepath="$PROJECT_DIR$/java-tomcat.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../java_ajax/java_ajax.iml" filepath="$PROJECT_DIR$/../java_ajax/java_ajax.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../java_cookie/java_cookie.iml" filepath="$PROJECT_DIR$/../java_cookie/java_cookie.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../java_filter/java_filter.iml" filepath="$PROJECT_DIR$/../java_filter/java_filter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../java_login/java_login.iml" filepath="$PROJECT_DIR$/../java_login/java_login.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../java_reflection/java_reflection.iml" filepath="$PROJECT_DIR$/../java_reflection/java_reflection.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../java_servlet_test/java_servlet_test.iml" filepath="$PROJECT_DIR$/../java_servlet_test/java_servlet_test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../java_sspdeo/java_sspdeo.iml" filepath="$PROJECT_DIR$/../java_sspdeo/java_sspdeo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../java_mybatis/mybatis_demo/mybatis_demo.iml" filepath="$PROJECT_DIR$/../java_mybatis/mybatis_demo/mybatis_demo.iml" />
+    </modules>
+  </component>
+</project>

@@ -1,0 +1,4 @@
+com\yq\utils\CheckCodeUtil.class
+com\yq\service\BrandService.class
+com\yq\utils\SqlSessionFactoryUtils.class
+com\yq\service\UserService.class

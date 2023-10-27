@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../design-pattern/design-pattern.iml" filepath="$PROJECT_DIR$/../design-pattern/design-pattern.iml" />
+      <module fileurl="file://$PROJECT_DIR$/java_jdbc.iml" filepath="$PROJECT_DIR$/java_jdbc.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../java_proxy/java_proxy.iml" filepath="$PROJECT_DIR$/../java_proxy/java_proxy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../java_thread/java_thread.iml" filepath="$PROJECT_DIR$/../java_thread/java_thread.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../java_throwable/java_throwable.iml" filepath="$PROJECT_DIR$/../java_throwable/java_throwable.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../nosql/redis/redis.iml" filepath="$PROJECT_DIR$/../nosql/redis/redis.iml" />
+    </modules>
+  </component>
+</project>

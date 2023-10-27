@@ -1,0 +1,8 @@
+com\yq\dao\UserMapper.class
+com\yq\proxy\StaticProxy.class
+com\yq\pojo\Jdk.class
+com\yq\proxy\JdkProxy.class
+com\yq\JdkProxyDemo.class
+com\yq\StaticProxyDemo.class
+com\yq\proxy\JdkProxy$1.class
+com\yq\pojo\Static.class

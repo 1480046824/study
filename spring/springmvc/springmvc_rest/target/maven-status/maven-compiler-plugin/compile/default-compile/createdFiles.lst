@@ -1,0 +1,5 @@
+com\yq\config\ServletContainerInitConfig.class
+com\yq\config\SpringMvcConfig.class
+com\yq\controller\Rest2Controller.class
+com\yq\controller\RestController.class
+com\yq\pojo\User.class

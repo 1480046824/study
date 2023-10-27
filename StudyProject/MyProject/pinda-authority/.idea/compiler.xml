@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="pd-tools-swagger2" />
+        <module name="pd-tools-jwt" />
+        <module name="pd-tools-core" />
+        <module name="pd-tools-log" />
+        <module name="pd-tools-xss(test)" />
+        <module name="pd-tools-dozer" />
+        <module name="pd-tools-databases" />
+        <module name="pd-tools-validator(test)" />
+        <module name="pd-tools-log(test)" />
+        <module name="pd-tools-dozer(test)" />
+        <module name="pd-tools-validator" />
+        <module name="pd-tools-user" />
+        <module name="pd-tools-common" />
+        <module name="pd-tools-xxs" />
+        <module name="pd-tools-jwt(test)" />
+        <module name="pd-tools-xss" />
+        <module name="untitled" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="pd-parent" target="1.8" />
+      <module name="pd-tooles" target="1.8" />
+      <module name="pd-tools-common" target="1.8" />
+      <module name="pd-tools-core" target="1.8" />
+      <module name="pd-tools-databases" target="1.8" />
+      <module name="pd-tools-dozer" target="1.8" />
+      <module name="pd-tools-dozer(test)" target="1.8" />
+      <module name="pd-tools-jwt" target="1.8" />
+      <module name="pd-tools-jwt(test)" target="1.8" />
+      <module name="pd-tools-log" target="1.8" />
+      <module name="pd-tools-log(test)" target="1.8" />
+      <module name="pd-tools-swagger2" target="1.8" />
+      <module name="pd-tools-user" target="1.8" />
+      <module name="pd-tools-validator" target="1.8" />
+      <module name="pd-tools-validator(test)" target="1.8" />
+      <module name="pd-tools-xss" target="1.8" />
+      <module name="pd-tools-xss(test)" target="1.8" />
+      <module name="pd-tools-xxs" target="1.8" />
+      <module name="pinda-authority" target="1.5" />
+      <module name="pinda-authority-test" target="1.8" />
+      <module name="untitled" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="pd-parent" options="-parameters" />
+      <module name="pd-tooles" options="-parameters" />
+      <module name="pd-tools-common" options="-parameters" />
+      <module name="pd-tools-core" options="-parameters" />
+      <module name="pd-tools-databases" options="-parameters" />
+      <module name="pd-tools-dozer" options="-parameters" />
+      <module name="pd-tools-dozer(test)" options="-parameters" />
+      <module name="pd-tools-jwt" options="-parameters" />
+      <module name="pd-tools-jwt(test)" options="-parameters" />
+      <module name="pd-tools-log" options="-parameters" />
+      <module name="pd-tools-log(test)" options="-parameters" />
+      <module name="pd-tools-swagger2" options="-parameters" />
+      <module name="pd-tools-user" options="-parameters" />
+      <module name="pd-tools-validator" options="-parameters" />
+      <module name="pd-tools-validator(test)" options="-parameters" />
+      <module name="pd-tools-xss" options="-parameters" />
+      <module name="pd-tools-xss(test)" options="-parameters" />
+      <module name="pd-tools-xxs" options="-parameters" />
+      <module name="untitled" options="-parameters" />
+    </option>
+  </component>
+</project>

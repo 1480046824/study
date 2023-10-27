@@ -1,0 +1,2 @@
+127.0.0.1 - - [16/Apr/2023:11:49:21 +0800] "GET /java-tomcat/demo1 HTTP/1.1" 200 - http-bio-8080-exec-1 22
+127.0.0.1 - - [16/Apr/2023:11:49:21 +0800] "GET /favicon.ico HTTP/1.1" 404 - http-bio-8080-exec-2 0

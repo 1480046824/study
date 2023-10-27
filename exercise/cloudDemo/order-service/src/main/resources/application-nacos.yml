@@ -1,0 +1,6 @@
+#负载均衡：权重模式
+spring:
+  cloud:
+    loadbalancer:
+      nacos:
+        enabled: true

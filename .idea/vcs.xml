@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/MyProject/pinda-authority-system" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/NetworkProgramming" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/StudyProject/MyProject/pinda-authority-system" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/StudyProject/reggie/reggie_take_out" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/StudyProject/xuecheng-plus-project" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/git_test" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/git_test2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/mybatis_plus/mybatisplus_quickstart" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/reggie/reggie_take_out" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework/bean_instantiation" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework/bean_instantiation/spring_-framework" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework/bean_instantiation_annotation" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework/bean_life" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework/di_annotation" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework/di_autowire" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework/di_constructor" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework/di_setter" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework/loc" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework/spring_annotation_demo1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework/spring_datasource" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework_aop" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework_aop/aop_demo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework_aop/aop_demo2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework_junit/spring_junit_demo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework_mybatis/jdbc_transaction" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/spring_framework_mybatis/spring_mybatis_demo1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/mybatisplus_genertaor" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot-dao" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_admin_client" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_admin_server" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_baseconfig" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_bean" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_cache" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_configuration" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_dao_nosql" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_environment" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_environment2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_hotdeploy" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_j2cache" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_jetcache" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_logback" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_mail" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_mq" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_mybatis" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_quickstart" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_ssm" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_ssm2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_starterDependency" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_task" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_test" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springboot/springboot_test2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springcloud" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springcloud/cloud-demo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springmvc/springmvc_interceptor" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springmvc/springmvc_paramter" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springmvc/springmvc_quickstart" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springmvc/springmvc_rest_bookdemo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/spring/springmvc/springmvc_ssm" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/xuecheng-plus-project" vcs="Git" />
+  </component>
+</project>

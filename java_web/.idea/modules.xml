@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../java-tomcat/java-tomcat.iml" filepath="$PROJECT_DIR$/../java-tomcat/java-tomcat.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../java_mybatis/mybatis_demo/mybatis_demo.iml" filepath="$PROJECT_DIR$/../java_mybatis/mybatis_demo/mybatis_demo.iml" />
+    </modules>
+  </component>
+</project>

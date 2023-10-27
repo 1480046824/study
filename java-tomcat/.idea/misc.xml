@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="FrameworkDetectionExcludesConfiguration">
+    <file type="web" url="file://$PROJECT_DIR$" />
+    <file type="web" url="file://$PROJECT_DIR$/../java_ajax" />
+    <file type="web" url="file://$PROJECT_DIR$/../java_cookie" />
+    <file type="web" url="file://$PROJECT_DIR$/../java_filter" />
+    <file type="web" url="file://$PROJECT_DIR$/../java_login" />
+    <file type="web" url="file://$PROJECT_DIR$/../java_servlet_test" />
+    <file type="web" url="file://$PROJECT_DIR$/../java_sspdeo" />
+  </component>
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/pom.xml" />
+        <option value="$PROJECT_DIR$/../java_mybatis/mybatis_demo/pom.xml" />
+        <option value="$PROJECT_DIR$/../java_reflection/pom.xml" />
+        <option value="$PROJECT_DIR$/../java_login/pom.xml" />
+        <option value="$PROJECT_DIR$/../java_sspdeo/pom.xml" />
+        <option value="$PROJECT_DIR$/../java_cookic/pom.xml" />
+        <option value="$PROJECT_DIR$/../java_cookie/pom.xml" />
+        <option value="$PROJECT_DIR$/../java_filter/pom.xml" />
+        <option value="$PROJECT_DIR$/../java_ajax/pom.xml" />
+        <option value="$PROJECT_DIR$/../java_servlet_test/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_1_8" default="false" project-jdk-name="1.8" project-jdk-type="JavaSDK" />
+</project>

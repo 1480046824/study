@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/../pinda-authority-test/pd-tools-dozer(test)/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../pinda-authority-test/pd-tools-validator(test)/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../pinda-authority-test/pd-tools-xss(test)/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../pinda-authority-test/untitled/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pd-tooles/pd-tools-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pd-tooles/pd-tools-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pd-tooles/pd-tools-databases/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pd-tooles/pd-tools-dozer/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pd-tooles/pd-tools-jwt/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pd-tooles/pd-tools-log/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pd-tooles/pd-tools-swagger2/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pd-tooles/pd-tools-user/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pd-tooles/pd-tools-validator/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/pd-tooles/pd-tools-xss/src/main/java" charset="UTF-8" />
+  </component>
+</project>

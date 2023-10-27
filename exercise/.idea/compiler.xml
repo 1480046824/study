@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="design-pattern" />
+        <module name="gateway" />
+        <module name="order-service" />
+        <module name="eureka-service" />
+        <module name="user-service" />
+        <module name="rabbitmq-workqueue" />
+        <module name="rabbitmq-fanout (1)" />
+        <module name="fegin" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="exercise" target="1.5" />
+      <module name="rabbitmq-fanout" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="design-pattern" options="-parameters" />
+      <module name="eureka-service" options="-parameters" />
+      <module name="fegin" options="-parameters" />
+      <module name="gateway" options="-parameters" />
+      <module name="messageQueue" options="-parameters" />
+      <module name="order-service" options="-parameters" />
+      <module name="rabbitmq-fanout" options="-parameters" />
+      <module name="rabbitmq-fanout (1)" options="-parameters" />
+      <module name="rabbitmq-workqueue" options="-parameters" />
+      <module name="user-service" options="-parameters" />
+    </option>
+  </component>
+</project>

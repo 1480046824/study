@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="java_sspdeo" />
+        <module name="java_login" />
+        <module name="java_ajax" />
+        <module name="mybatis_demo" />
+        <module name="java_servlet_test" />
+        <module name="java-tomcat" />
+        <module name="java_reflection" />
+        <module name="java_filter" />
+        <module name="java_cookie" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="java-tomcat" target="1.5" />
+      <module name="java_ajax" target="1.5" />
+      <module name="java_cookic" target="1.5" />
+      <module name="java_cookie" target="1.5" />
+      <module name="java_filter" target="1.5" />
+      <module name="java_login" target="1.5" />
+      <module name="java_maven" target="1.5" />
+      <module name="java_reflection" target="1.5" />
+      <module name="java_servlet_test" target="1.5" />
+      <module name="java_sspdeo" target="1.5" />
+      <module name="maven-senior" target="1.5" />
+      <module name="mybatis_demo" target="8" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="16171c8c-2fcd-4aa3-826d-f4515bc2b217" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="localRepository" value="E:\apache-maven-3.8.3\maven-repository" />
+        <option name="mavenHome" value="$PROJECT_DIR$/../../../apache-maven-3.8.3" />
+        <option name="userSettingsFile" value="E:\apache-maven-3.8.3\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectId" id="2PElG3fUW829mrDkmXhA8D5hujf" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="ExpandSpringBootJavaOptionsPanel" value="true" />
+    <property name="RequestMappingsPanelOrder0" value="0" />
+    <property name="RequestMappingsPanelOrder1" value="1" />
+    <property name="RequestMappingsPanelWidth0" value="75" />
+    <property name="RequestMappingsPanelWidth1" value="75" />
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="aspect.path.notification.shown" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/design-pattern/src/main/java/com/yq/factory/abstractfactory" />
+    <property name="node.js.detected.package.eslint" value="true" />
+    <property name="node.js.detected.package.tslint" value="true" />
+    <property name="node.js.path.for.package.eslint" value="project" />
+    <property name="node.js.path.for.package.tslint" value="project" />
+    <property name="node.js.selected.package.eslint" value="(autodetect)" />
+    <property name="node.js.selected.package.tslint" value="(autodetect)" />
+    <property name="project.structure.last.edited" value="Modules" />
+    <property name="project.structure.proportion" value="0.15" />
+    <property name="project.structure.side.proportion" value="0.2" />
+    <property name="run.code.analysis.last.selected.profile" value="pProject Default" />
+    <property name="settings.editor.selected.configurable" value="MavenSettings" />
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com.yq" />
+      <recent name="com" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.yq.singleton" />
+      <recent name="com.yq.gateway.common" />
+      <recent name="com.yq.fegin.commons" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\idea\idea_Problem\exercise\design-pattern\src\main\java\com\yq\factory\abstractfactory" />
+      <recent name="E:\idea\idea_Problem\exercise\design-pattern\src\main\java\com\yq\factory\factorymethod" />
+      <recent name="E:\idea\idea_Problem\exercise\messageQueue" />
+      <recent name="E:\idea\idea_Problem\exercise\cloudDemo\user-service\src\main\resources" />
+      <recent name="E:\idea\idea_Problem\exercise\cloudDemo\order-service\src\main\resources" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.OrderServiceApplication">
+    <configuration name="Client1.buyCoffee" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="design-pattern" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.yq.factory.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.yq.factory" />
+      <option name="MAIN_CLASS_NAME" value="com.yq.factory.Client1" />
+      <option name="METHOD_NAME" value="buyCoffee" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Client2.buyCoffee" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="design-pattern" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.yq.factory.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.yq.factory" />
+      <option name="MAIN_CLASS_NAME" value="com.yq.factory.Client2" />
+      <option name="METHOD_NAME" value="buyCoffee" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Client.buyCoffee" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="design-pattern" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.yq.factory.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.yq.factory" />
+      <option name="MAIN_CLASS_NAME" value="com.yq.factory.Client" />
+      <option name="METHOD_NAME" value="buyCoffee" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Demo6Test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="design-pattern" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.yq.singleton.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.yq.singleton" />
+      <option name="MAIN_CLASS_NAME" value="com.yq.singleton.Demo6Test" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrderServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="order-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.yq.orderservice.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.yq.orderservice.OrderServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserServiceApplication8082" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="user-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.yq.userservice.UserServiceApplication" />
+      <option name="VM_PARAMETERS" value="-Dserver.port=8082" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserServiceApplication8083" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="user-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.yq.userservice.UserServiceApplication" />
+      <option name="VM_PARAMETERS" value="-Dserver.port=8083" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="JUnit.Demo6Test" />
+      <item itemvalue="JUnit.Client.buyCoffee" />
+      <item itemvalue="JUnit.Client1.buyCoffee" />
+      <item itemvalue="JUnit.Client2.buyCoffee" />
+      <item itemvalue="Spring Boot.UserServiceApplication8082" />
+      <item itemvalue="Spring Boot.UserServiceApplication8083" />
+      <item itemvalue="Spring Boot.OrderServiceApplication" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.OrderServiceApplication" />
+        <item itemvalue="JUnit.Client2.buyCoffee" />
+        <item itemvalue="JUnit.Client1.buyCoffee" />
+        <item itemvalue="JUnit.Client.buyCoffee" />
+        <item itemvalue="JUnit.Demo6Test" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="16171c8c-2fcd-4aa3-826d-f4515bc2b217" name="Default Changelist" comment="" />
+      <created>1683030022309</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1683030022309</updated>
+      <workItem from="1683030023646" duration="7758000" />
+      <workItem from="1683079253858" duration="18634000" />
+      <workItem from="1683187282173" duration="9366000" />
+      <workItem from="1683199226876" duration="9000" />
+      <workItem from="1683375070021" duration="77000" />
+      <workItem from="1683709349948" duration="10178000" />
+      <workItem from="1683890345731" duration="20000" />
+      <workItem from="1685004042523" duration="19000" />
+      <workItem from="1685008271694" duration="1242000" />
+      <workItem from="1686053212896" duration="6085000" />
+      <workItem from="1686107430490" duration="8475000" />
+      <workItem from="1686406957862" duration="63000" />
+      <workItem from="1686659086628" duration="36000" />
+      <workItem from="1686662520904" duration="969000" />
+      <workItem from="1687226587763" duration="13000" />
+      <workItem from="1687227711459" duration="150000" />
+      <workItem from="1687870919407" duration="415000" />
+      <workItem from="1687880228777" duration="722000" />
+      <workItem from="1687883200474" duration="433000" />
+      <workItem from="1687916733037" duration="4137000" />
+      <workItem from="1689587844790" duration="1651000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="2" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="407" y="0" key="#Auto_Import" timestamp="1686061354431">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="407" y="0" key="#Auto_Import/0.0.1280.720@0.0.1280.720" timestamp="1686061354431" />
+    <state x="267" y="39" key="#Inspections" timestamp="1683712810430">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="267" y="39" key="#Inspections/0.0.1280.720@0.0.1280.720" timestamp="1683712810430" />
+    <state x="121" y="0" key="#Project_Structure" timestamp="1686060739256">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="121" y="0" key="#Project_Structure/0.0.1280.720@0.0.1280.720" timestamp="1686060739256" />
+    <state x="171" y="0" width="952" height="720" key="#UserServiceApplication" timestamp="1683085944754">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="171" y="0" width="952" height="720" key="#UserServiceApplication/0.0.1280.720@0.0.1280.720" timestamp="1683085944754" />
+    <state x="96" y="16" width="1159" height="689" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1683086411673">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="96" y="16" width="1159" height="689" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1280.720@0.0.1280.720" timestamp="1683086411673" />
+    <state x="446" y="66" key="#com.intellij.ide.util.MemberChooser" timestamp="1686147368410">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="446" y="66" key="#com.intellij.ide.util.MemberChooser/0.0.1280.720@0.0.1280.720" timestamp="1686147368410" />
+    <state x="406" y="150" key="#com.intellij.ide.util.TreeClassChooserDialog" timestamp="1683086321776">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="406" y="150" key="#com.intellij.ide.util.TreeClassChooserDialog/0.0.1280.720@0.0.1280.720" timestamp="1683086321776" />
+    <state x="337" y="228" width="606" height="272" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.classes" timestamp="1683722731653">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="337" y="228" width="606" height="272" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.classes/0.0.1280.720@0.0.1280.720" timestamp="1683722731653" />
+    <state x="371" y="107" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog" timestamp="1683099463172">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="371" y="107" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog/0.0.1280.720@0.0.1280.720" timestamp="1683099463172" />
+    <state x="397" y="207" key="ANALYSIS_DLG_com.intellij.analysis.BaseAnalysisAction$1" timestamp="1683096816421">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="397" y="207" key="ANALYSIS_DLG_com.intellij.analysis.BaseAnalysisAction$1/0.0.1280.720@0.0.1280.720" timestamp="1683096816421" />
+    <state x="400" y="110" key="FileChooserDialogImpl" timestamp="1683720808305">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="400" y="110" key="FileChooserDialogImpl/0.0.1280.720@0.0.1280.720" timestamp="1683720808305" />
+    <state width="942" height="348" key="GridCell.Tab.0.bottom" timestamp="1687944515647">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state width="942" height="348" key="GridCell.Tab.0.bottom/0.0.1280.720@0.0.1280.720" timestamp="1687944515647" />
+    <state width="942" height="348" key="GridCell.Tab.0.center" timestamp="1687944515646">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state width="942" height="348" key="GridCell.Tab.0.center/0.0.1280.720@0.0.1280.720" timestamp="1687944515646" />
+    <state width="942" height="348" key="GridCell.Tab.0.left" timestamp="1687944515646">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state width="942" height="348" key="GridCell.Tab.0.left/0.0.1280.720@0.0.1280.720" timestamp="1687944515646" />
+    <state width="942" height="348" key="GridCell.Tab.0.right" timestamp="1687944515646">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state width="942" height="348" key="GridCell.Tab.0.right/0.0.1280.720@0.0.1280.720" timestamp="1687944515646" />
+    <state width="942" height="348" key="GridCell.Tab.1.bottom" timestamp="1687944515647">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state width="942" height="348" key="GridCell.Tab.1.bottom/0.0.1280.720@0.0.1280.720" timestamp="1687944515647" />
+    <state width="942" height="348" key="GridCell.Tab.1.center" timestamp="1687944515647">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state width="942" height="348" key="GridCell.Tab.1.center/0.0.1280.720@0.0.1280.720" timestamp="1687944515647" />
+    <state width="942" height="348" key="GridCell.Tab.1.left" timestamp="1687944515647">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state width="942" height="348" key="GridCell.Tab.1.left/0.0.1280.720@0.0.1280.720" timestamp="1687944515647" />
+    <state width="942" height="348" key="GridCell.Tab.1.right" timestamp="1687944515647">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state width="942" height="348" key="GridCell.Tab.1.right/0.0.1280.720@0.0.1280.720" timestamp="1687944515647" />
+    <state x="121" y="0" key="SettingsEditor" timestamp="1687226596054">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="121" y="0" key="SettingsEditor/0.0.1280.720@0.0.1280.720" timestamp="1687226596054" />
+    <state x="362" y="102" width="576" height="524" key="StructurePopup" timestamp="1683196155576">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="362" y="102" width="576" height="524" key="StructurePopup/0.0.1280.720@0.0.1280.720" timestamp="1683196155576" />
+    <state x="28" y="21" key="new project wizard" timestamp="1686053360540">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="28" y="21" key="new project wizard/0.0.1280.720@0.0.1280.720" timestamp="1686053360540" />
+    <state x="500" y="237" key="save.project.as.template.dialog" timestamp="1683079621942">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="500" y="237" key="save.project.as.template.dialog/0.0.1280.720@0.0.1280.720" timestamp="1683079621942" />
+    <state x="303" y="41" width="672" height="678" key="search.everywhere.popup" timestamp="1686057806939">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="303" y="41" width="672" height="678" key="search.everywhere.popup/0.0.1280.720@0.0.1280.720" timestamp="1686057806939" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/messageQueue/rabbitmq-workqueue/src/test/java/com/yq/workqueue/Demo.java</url>
+          <line>15</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

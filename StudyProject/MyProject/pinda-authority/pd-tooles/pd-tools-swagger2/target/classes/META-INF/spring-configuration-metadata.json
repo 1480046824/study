@@ -1,0 +1,188 @@
+{
+  "groups": [
+    {
+      "name": "pinda.swagger",
+      "type": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties"
+    },
+    {
+      "name": "pinda.swagger.basic",
+      "type": "com.yq.pd.tools.swagger2.config.SwaggerProperties$Basic",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "sourceMethod": "getBasic()"
+    },
+    {
+      "name": "pinda.swagger.contact",
+      "type": "com.yq.pd.tools.swagger2.config.SwaggerProperties$Contact",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "sourceMethod": "getContact()"
+    },
+    {
+      "name": "pinda.swagger.markdown",
+      "type": "com.yq.pd.tools.swagger2.config.SwaggerProperties$Markdown",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "sourceMethod": "getMarkdown()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "pinda.swagger.base-package",
+      "type": "java.lang.String",
+      "description": "swagger会解析的包路径",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "defaultValue": "com.itheima.pinda"
+    },
+    {
+      "name": "pinda.swagger.base-path",
+      "type": "java.util.List<java.lang.String>",
+      "description": "swagger会解析的url规则",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties"
+    },
+    {
+      "name": "pinda.swagger.basic.enable",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties$Basic",
+      "defaultValue": false
+    },
+    {
+      "name": "pinda.swagger.basic.password",
+      "type": "java.lang.String",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties$Basic",
+      "defaultValue": "pinda"
+    },
+    {
+      "name": "pinda.swagger.basic.username",
+      "type": "java.lang.String",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties$Basic",
+      "defaultValue": "pinda"
+    },
+    {
+      "name": "pinda.swagger.contact.email",
+      "type": "java.lang.String",
+      "description": "联系人email",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties$Contact",
+      "defaultValue": ""
+    },
+    {
+      "name": "pinda.swagger.contact.name",
+      "type": "java.lang.String",
+      "description": "联系人",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties$Contact",
+      "defaultValue": "pinda"
+    },
+    {
+      "name": "pinda.swagger.contact.url",
+      "type": "java.lang.String",
+      "description": "联系人url",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties$Contact",
+      "defaultValue": ""
+    },
+    {
+      "name": "pinda.swagger.description",
+      "type": "java.lang.String",
+      "description": "描述",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "defaultValue": "在线文档"
+    },
+    {
+      "name": "pinda.swagger.docket",
+      "type": "java.util.Map<java.lang.String,com.yq.pd.tools.swagger2.config.SwaggerProperties$DocketInfo>",
+      "description": "分组文档",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties"
+    },
+    {
+      "name": "pinda.swagger.enabled",
+      "type": "java.lang.Boolean",
+      "description": "是否开启swagger",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "pinda.swagger.exclude-path",
+      "type": "java.util.List<java.lang.String>",
+      "description": "在basePath基础上需要排除的url规则",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties"
+    },
+    {
+      "name": "pinda.swagger.global-operation-parameters",
+      "type": "java.util.List<com.yq.pd.tools.swagger2.config.SwaggerProperties$GlobalOperationParameter>",
+      "description": "全局参数配置",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties"
+    },
+    {
+      "name": "pinda.swagger.group",
+      "type": "java.lang.String",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "defaultValue": ""
+    },
+    {
+      "name": "pinda.swagger.host",
+      "type": "java.lang.String",
+      "description": "host信息",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "defaultValue": ""
+    },
+    {
+      "name": "pinda.swagger.license",
+      "type": "java.lang.String",
+      "description": "许可证",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "defaultValue": ""
+    },
+    {
+      "name": "pinda.swagger.license-url",
+      "type": "java.lang.String",
+      "description": "许可证URL",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "defaultValue": ""
+    },
+    {
+      "name": "pinda.swagger.markdown.base-path",
+      "type": "java.lang.String",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties$Markdown",
+      "defaultValue": "classpath:markdown\/*"
+    },
+    {
+      "name": "pinda.swagger.markdown.enable",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties$Markdown",
+      "defaultValue": false
+    },
+    {
+      "name": "pinda.swagger.order",
+      "type": "java.lang.Integer",
+      "description": "排序",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "defaultValue": 1
+    },
+    {
+      "name": "pinda.swagger.production",
+      "type": "java.lang.Boolean",
+      "description": "是否生产环境",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "defaultValue": false
+    },
+    {
+      "name": "pinda.swagger.terms-of-service-url",
+      "type": "java.lang.String",
+      "description": "服务条款URL",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "defaultValue": ""
+    },
+    {
+      "name": "pinda.swagger.title",
+      "type": "java.lang.String",
+      "description": "标题",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "defaultValue": "在线文档"
+    },
+    {
+      "name": "pinda.swagger.version",
+      "type": "java.lang.String",
+      "description": "版本",
+      "sourceType": "com.yq.pd.tools.swagger2.config.SwaggerProperties",
+      "defaultValue": "1.0"
+    }
+  ],
+  "hints": []
+}

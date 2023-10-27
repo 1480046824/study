@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="pd-tools-xss" />
+        <module name="xuecheng-plus-feign" />
+        <module name="xuecheng-plus-search" />
+        <module name="pd-tools-jwt" />
+        <module name="pd-tools-core" />
+        <module name="xuecheng-message-sdk" />
+        <module name="pd-tools-log" />
+        <module name="reggie_take_out" />
+        <module name="pd-tools-dozer" />
+        <module name="pd-tools-databases" />
+        <module name="xuecheng-plus-base" />
+        <module name="xuecheng-plus-gateway" />
+        <module name="pd-tools-validator" />
+        <module name="xuecheng-plus-content" />
+        <module name="xuecheng-plus-media" />
+        <module name="pd-tools-common" />
+        <module name="pd-tools-user" />
+        <module name="pd-tools-swagger2" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="mybatis_demo" target="8" />
+      <module name="nio" target="1.5" />
+      <module name="pd-parent" target="1.8" />
+      <module name="pd-tooles" target="1.8" />
+      <module name="pd-tools-common" target="1.8" />
+      <module name="pd-tools-core" target="1.8" />
+      <module name="pd-tools-databases" target="1.8" />
+      <module name="pd-tools-dozer" target="1.8" />
+      <module name="pd-tools-jwt" target="1.8" />
+      <module name="pd-tools-log" target="1.8" />
+      <module name="pd-tools-swagger2" target="1.8" />
+      <module name="pd-tools-user" target="1.8" />
+      <module name="pd-tools-validator" target="1.8" />
+      <module name="pd-tools-xss" target="1.8" />
+      <module name="reggie_take_out" target="1.8" />
+      <module name="springboot-dao" target="1.8" />
+      <module name="xuecheng-message-sdk" target="1.8" />
+      <module name="xuecheng-plus-base" target="1.8" />
+      <module name="xuecheng-plus-content" target="1.8" />
+      <module name="xuecheng-plus-feign" target="1.8" />
+      <module name="xuecheng-plus-gateway" target="1.8" />
+      <module name="xuecheng-plus-media" target="1.8" />
+      <module name="xuecheng-plus-parent" target="1.8" />
+      <module name="xuecheng-plus-search" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="pd-tools-common" options="-parameters" />
+      <module name="pd-tools-core" options="-parameters" />
+      <module name="pd-tools-databases" options="-parameters" />
+      <module name="pd-tools-dozer" options="-parameters" />
+      <module name="pd-tools-jwt" options="-parameters" />
+      <module name="pd-tools-log" options="-parameters" />
+      <module name="pd-tools-swagger2" options="-parameters" />
+      <module name="pd-tools-user" options="-parameters" />
+      <module name="pd-tools-validator" options="-parameters" />
+      <module name="pd-tools-xss" options="-parameters" />
+      <module name="reggie_take_out" options="-parameters" />
+      <module name="springboot-dao" options="-parameters" />
+      <module name="xuecheng-message-sdk" options="-parameters" />
+      <module name="xuecheng-plus-base" options="-parameters" />
+      <module name="xuecheng-plus-content" options="-parameters" />
+      <module name="xuecheng-plus-feign" options="-parameters" />
+      <module name="xuecheng-plus-gateway" options="-parameters" />
+      <module name="xuecheng-plus-media" options="-parameters" />
+      <module name="xuecheng-plus-search" options="-parameters" />
+    </option>
+  </component>
+</project>

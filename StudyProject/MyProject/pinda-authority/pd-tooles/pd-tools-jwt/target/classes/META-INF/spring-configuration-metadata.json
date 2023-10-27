@@ -1,0 +1,58 @@
+{
+  "groups": [
+    {
+      "name": "authentication",
+      "type": "com.yq.pd.tools.jwt.client.properties.AuthClientProperties",
+      "sourceType": "com.yq.pd.tools.jwt.client.properties.AuthClientProperties"
+    },
+    {
+      "name": "authentication",
+      "type": "com.yq.pd.tools.jwt.server.properties.AuthServerProperties",
+      "sourceType": "com.yq.pd.tools.jwt.server.properties.AuthServerProperties"
+    },
+    {
+      "name": "authentication.user",
+      "type": "com.yq.pd.tools.jwt.client.properties.AuthClientProperties$TokenInfo",
+      "sourceType": "com.yq.pd.tools.jwt.client.properties.AuthClientProperties"
+    },
+    {
+      "name": "authentication.user",
+      "type": "com.yq.pd.tools.jwt.server.properties.AuthServerProperties$TokenInfo",
+      "sourceType": "com.yq.pd.tools.jwt.server.properties.AuthServerProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "authentication.user.expire",
+      "type": "java.lang.Integer",
+      "description": "过期时间",
+      "sourceType": "com.yq.pd.tools.jwt.server.properties.AuthServerProperties$TokenInfo",
+      "defaultValue": 7200
+    },
+    {
+      "name": "authentication.user.header-name",
+      "type": "java.lang.String",
+      "description": "请求头名称",
+      "sourceType": "com.yq.pd.tools.jwt.client.properties.AuthClientProperties$TokenInfo"
+    },
+    {
+      "name": "authentication.user.pri-key",
+      "type": "java.lang.String",
+      "description": "加密 服务使用",
+      "sourceType": "com.yq.pd.tools.jwt.server.properties.AuthServerProperties$TokenInfo"
+    },
+    {
+      "name": "authentication.user.pub-key",
+      "type": "java.lang.String",
+      "description": "解密 网关使用",
+      "sourceType": "com.yq.pd.tools.jwt.client.properties.AuthClientProperties$TokenInfo"
+    },
+    {
+      "name": "authentication.user.pub-key",
+      "type": "java.lang.String",
+      "description": "解密",
+      "sourceType": "com.yq.pd.tools.jwt.server.properties.AuthServerProperties$TokenInfo"
+    }
+  ],
+  "hints": []
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/pd-parent/pd-parent.iml" filepath="$PROJECT_DIR$/pd-parent/pd-parent.iml" />
+      <module fileurl="file://$PROJECT_DIR$/pd-tooles/pd-tooles.iml" filepath="$PROJECT_DIR$/pd-tooles/pd-tooles.iml" />
+      <module fileurl="file://$PROJECT_DIR$/pd-tooles/pd-tools-common/pd-tools-common.iml" filepath="$PROJECT_DIR$/pd-tooles/pd-tools-common/pd-tools-common.iml" />
+      <module fileurl="file://$PROJECT_DIR$/pd-tooles/pd-tools-core/pd-tools-core.iml" filepath="$PROJECT_DIR$/pd-tooles/pd-tools-core/pd-tools-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/pd-tooles/pd-tools-databases/pd-tools-databases.iml" filepath="$PROJECT_DIR$/pd-tooles/pd-tools-databases/pd-tools-databases.iml" />
+      <module fileurl="file://$PROJECT_DIR$/pd-tooles/pd-tools-dozer/pd-tools-dozer.iml" filepath="$PROJECT_DIR$/pd-tooles/pd-tools-dozer/pd-tools-dozer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../pinda-authority-test/pd-tools-dozer(test)/pd-tools-dozer(test).iml" filepath="$PROJECT_DIR$/../pinda-authority-test/pd-tools-dozer(test)/pd-tools-dozer(test).iml" />
+      <module fileurl="file://$PROJECT_DIR$/pd-tooles/pd-tools-jwt/pd-tools-jwt.iml" filepath="$PROJECT_DIR$/pd-tooles/pd-tools-jwt/pd-tools-jwt.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../pinda-authority-test/pd-tools-jwt(test)/pd-tools-jwt(test).iml" filepath="$PROJECT_DIR$/../pinda-authority-test/pd-tools-jwt(test)/pd-tools-jwt(test).iml" />
+      <module fileurl="file://$PROJECT_DIR$/pd-tooles/pd-tools-log/pd-tools-log.iml" filepath="$PROJECT_DIR$/pd-tooles/pd-tools-log/pd-tools-log.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../pinda-authority-test/pd-tools-log(test)/pd-tools-log(test).iml" filepath="$PROJECT_DIR$/../pinda-authority-test/pd-tools-log(test)/pd-tools-log(test).iml" />
+      <module fileurl="file://$PROJECT_DIR$/pd-tooles/pd-tools-swagger2/pd-tools-swagger2.iml" filepath="$PROJECT_DIR$/pd-tooles/pd-tools-swagger2/pd-tools-swagger2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/pd-tooles/pd-tools-user/pd-tools-user.iml" filepath="$PROJECT_DIR$/pd-tooles/pd-tools-user/pd-tools-user.iml" />
+      <module fileurl="file://$PROJECT_DIR$/pd-tooles/pd-tools-validator/pd-tools-validator.iml" filepath="$PROJECT_DIR$/pd-tooles/pd-tools-validator/pd-tools-validator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../pinda-authority-test/pd-tools-validator(test)/pd-tools-validator(test).iml" filepath="$PROJECT_DIR$/../pinda-authority-test/pd-tools-validator(test)/pd-tools-validator(test).iml" />
+      <module fileurl="file://$PROJECT_DIR$/pd-tooles/pd-tools-xss/pd-tools-xss.iml" filepath="$PROJECT_DIR$/pd-tooles/pd-tools-xss/pd-tools-xss.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../pinda-authority-test/pd-tools-xss(test)/pd-tools-xss(test).iml" filepath="$PROJECT_DIR$/../pinda-authority-test/pd-tools-xss(test)/pd-tools-xss(test).iml" />
+      <module fileurl="file://$PROJECT_DIR$/pd-tooles/pd-tools-xss/pd-tools-xxs.iml" filepath="$PROJECT_DIR$/pd-tooles/pd-tools-xss/pd-tools-xxs.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/pinda-authority.iml" filepath="$PROJECT_DIR$/.idea/pinda-authority.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../pinda-authority-test/pinda-authority-test.iml" filepath="$PROJECT_DIR$/../pinda-authority-test/pinda-authority-test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../pinda-authority-test/untitled/untitled.iml" filepath="$PROJECT_DIR$/../pinda-authority-test/untitled/untitled.iml" />
+    </modules>
+  </component>
+</project>

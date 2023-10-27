@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/StudyProblem.iml" filepath="$PROJECT_DIR$/.idea/StudyProblem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-parent/pd-parent.iml" filepath="$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-parent/pd-parent.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tooles.iml" filepath="$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tooles.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-common/pd-tools-common.iml" filepath="$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-common/pd-tools-common.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-core/pd-tools-core.iml" filepath="$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-core/pd-tools-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-databases/pd-tools-databases.iml" filepath="$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-databases/pd-tools-databases.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-dozer/pd-tools-dozer.iml" filepath="$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-dozer/pd-tools-dozer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-jwt/pd-tools-jwt.iml" filepath="$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-jwt/pd-tools-jwt.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-log/pd-tools-log.iml" filepath="$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-log/pd-tools-log.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-swagger2/pd-tools-swagger2.iml" filepath="$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-swagger2/pd-tools-swagger2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-user/pd-tools-user.iml" filepath="$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-user/pd-tools-user.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-validator/pd-tools-validator.iml" filepath="$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-validator/pd-tools-validator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-xss/pd-tools-xss.iml" filepath="$PROJECT_DIR$/StudyProject/MyProject/pinda-authority/pd-tooles/pd-tools-xss/pd-tools-xss.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/reggie/reggie_take_out/reggie_take_out.iml" filepath="$PROJECT_DIR$/StudyProject/reggie/reggie_take_out/reggie_take_out.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-message-sdk/xuecheng-message-sdk.iml" filepath="$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-message-sdk/xuecheng-message-sdk.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-plus-base/xuecheng-plus-base.iml" filepath="$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-plus-base/xuecheng-plus-base.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-plus-content/xuecheng-plus-content.iml" filepath="$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-plus-content/xuecheng-plus-content.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-plus-feign/xuecheng-plus-feign.iml" filepath="$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-plus-feign/xuecheng-plus-feign.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-plus-gateway/xuecheng-plus-gateway.iml" filepath="$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-plus-gateway/xuecheng-plus-gateway.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-plus-media/xuecheng-plus-media.iml" filepath="$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-plus-media/xuecheng-plus-media.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-plus-parent/xuecheng-plus-parent.iml" filepath="$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-plus-parent/xuecheng-plus-parent.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-plus-search/xuecheng-plus-search.iml" filepath="$PROJECT_DIR$/StudyProject/xuecheng-plus-project/xuecheng-plus-search/xuecheng-plus-search.iml" />
+    </modules>
+  </component>
+</project>

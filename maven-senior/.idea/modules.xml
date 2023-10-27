@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../git_test/git_test.iml" filepath="$PROJECT_DIR$/../git_test/git_test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/maven-senior.iml" filepath="$PROJECT_DIR$/.idea/maven-senior.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ssp/ssp.iml" filepath="$PROJECT_DIR$/ssp/ssp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ssp_mapper/ssp_mapper.iml" filepath="$PROJECT_DIR$/ssp_mapper/ssp_mapper.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ssp_pojo/ssp_pojo.iml" filepath="$PROJECT_DIR$/ssp_pojo/ssp_pojo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ssp_controller/ssp_servlet.iml" filepath="$PROJECT_DIR$/ssp_controller/ssp_servlet.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ssp_sevice/ssp_sevice.iml" filepath="$PROJECT_DIR$/ssp_sevice/ssp_sevice.iml" />
+    </modules>
+  </component>
+</project>

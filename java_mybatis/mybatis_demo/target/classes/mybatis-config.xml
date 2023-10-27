@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE configuration
+        PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-config.dtd">
+<configuration>
+    <settings>
+        <setting name="logImpl" value="STDOUT_LOGGING"/>
+    </settings>
+    <typeAliases>
+        <package name="com.yq.mybatis"/>
+    </typeAliases>
+    <environments default="development">
+        <environment id="development">
+            <transactionManager type="JDBC"/>
+            <dataSource type="POOLED">
+                <property name="driver" value="com.mysql.cj.jdbc.Driver"/>
+                <property name="url" value="jdbc:mysql:///db2?serverTimezone=UTC"/>
+                <property name="username" value="root"/>
+                <property name="password" value="021028bx"/>
+            </dataSource>
+        </environment>
+    </environments>
+    <mappers>
+        <!--
+        <mapper resource="com\yq\mapper\UserMapper.xml"/>
+        -->
+        <package name="com.yq.mapper"/>
+    </mappers>
+</configuration>

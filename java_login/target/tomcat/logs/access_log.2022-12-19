@@ -1,0 +1,6 @@
+0:0:0:0:0:0:0:1 - - [19/Dec/2022:16:05:54 +0800] "GET /java_login HTTP/1.1" 302 - http-bio-8080-exec-1 0
+0:0:0:0:0:0:0:1 - - [19/Dec/2022:16:05:54 +0800] "GET /java_login/ HTTP/1.1" 404 973 http-bio-8080-exec-3 10
+0:0:0:0:0:0:0:1 - - [19/Dec/2022:16:07:18 +0800] "GET /java_login/register.html HTTP/1.1" 304 - http-bio-8080-exec-5 13
+0:0:0:0:0:0:0:1 - - [19/Dec/2022:16:07:18 +0800] "GET /java_login/css/register.css HTTP/1.1" 304 - http-bio-8080-exec-6 4
+0:0:0:0:0:0:0:1 - - [19/Dec/2022:16:07:27 +0800] "GET /java_login/imgs/reg_bg_min.jpg HTTP/1.1" 304 - http-bio-8080-exec-7 9
+0:0:0:0:0:0:0:1 - - [19/Dec/2022:16:07:39 +0800] "GET /java_login/register?username=%E8%A7%84%E8%8C%83&password=5634 HTTP/1.1" 200 21 http-bio-8080-exec-9 709

@@ -1,0 +1,13 @@
+com\yq\pd\tools\swagger2\config\Knife4jAutoConfiguration.class
+com\yq\pd\tools\swagger2\config\SwaggerProperties$DocketInfo.class
+com\yq\pd\tools\swagger2\pojo\Account.class
+com\yq\pd\tools\swagger2\controller\account\AccoutController.class
+com\yq\pd\tools\swagger2\config\SwaggerProperties$Contact.class
+com\yq\pd\tools\swagger2\config\Swagger2AutoConfiguration.class
+com\yq\pd\tools\swagger2\config\SwaggerProperties$GlobalOperationParameter.class
+com\yq\pd\tools\swagger2\config\SwaggerProperties$Basic.class
+com\yq\pd\tools\swagger2\pojo\User.class
+com\yq\pd\tools\swagger2\config\SwaggerProperties$Markdown.class
+com\yq\pd\tools\swagger2\controller\user\UserController.class
+com\yq\pd\tools\swagger2\Swagger2Application.class
+com\yq\pd\tools\swagger2\config\SwaggerProperties.class

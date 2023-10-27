@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JavaScriptSettings">
+    <option name="languageLevel" value="ES6" />
+  </component>
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/pd-parent/pom.xml" />
+        <option value="$PROJECT_DIR$/pd-tooles/pom.xml" />
+        <option value="$PROJECT_DIR$/../pinda-authority-test/pom.xml" />
+        <option value="$PROJECT_DIR$/pd-tooles/pd-tools-xxs/pom.xml" />
+        <option value="$PROJECT_DIR$/pd-tooles/pd-tools-xss/pom.xml" />
+        <option value="$PROJECT_DIR$/pd-tooles/pd-tools-core/pom.xml" />
+        <option value="$PROJECT_DIR$/pd-tooles/pd-tools-common/pom.xml" />
+        <option value="$PROJECT_DIR$/pd-tooles/pd-tools-databases/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_1_8" default="false" project-jdk-name="1.8" project-jdk-type="JavaSDK" />
+</project>

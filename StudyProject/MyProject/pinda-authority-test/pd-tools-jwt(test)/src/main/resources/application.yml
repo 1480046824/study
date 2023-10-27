@@ -1,0 +1,6 @@
+#jwt相关配置
+authentication:
+  user:
+    pri-key: key/pri.key #私钥
+    pub-key: key/pub.key #公钥
+    expire: 3600 #令牌失效时间

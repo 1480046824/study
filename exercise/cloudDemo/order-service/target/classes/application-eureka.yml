@@ -1,0 +1,5 @@
+#eureka服务注册发现
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:80/eureka
