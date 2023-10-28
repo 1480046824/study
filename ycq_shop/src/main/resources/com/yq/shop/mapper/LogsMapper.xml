@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yq.shop.mapper.LogsMapper">
+    <resultMap id="result" type="com.yq.shop.pojo.Logs">
+        <result column="log_level" property="logLevel"/>
+    </resultMap>
+
+
+    <!-- 记录日志 -->
+    <insert id="addLogs" parameterType="com.yq.shop.pojo.User">
+        insert into
+        `s_logs`
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="timestamp!=null ">`timestamp`,</if>
+            <if test="logLevel!=null and logLevel!='' ">`log_level`,</if>
+            <if test="message!=null and message!='' ">`message`,</if>
+        </trim>
+        values
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="timestamp!=null ">#{timestamp},</if>
+            <if test="logLevel!=null and logLevel!='' ">#{logLevel},</if>
+            <if test="message!=null and message!='' ">#{message},</if>
+        </trim>
+    </insert>
+
+    <!--查询日志-->
+    <select id="selectLogs" parameterType="com.yq.shop.pojo.Logs" resultMap="result" >
+		select
+			`id`,`timestamp`,`log_level`,`message`
+		from
+			`s_logs`
+		<if test = "logLevel != null and logLevel!='' ">where `log_level` = #{logLevel}</if>
+	</select>
+
+    <!--操作日志 -->
+    <update id="updateLogs" parameterType="com.yq.shop.pojo.Logs">
+        update `s_logs`
+        <set>
+            <if test="timestamp!=null and timestamp!='' ">`timestamp` = #{timestamp},</if>
+            <if test="logLevel!=null and logLevel!='' ">`log_level` = #{logLevel},</if>
+            <if test="message!=null and message!='' ">`message` = #{message},</if>
+        </set>
+        <if test="id!=null">where `id` = #{id}</if>
+    </update>
+    
+    <!--删除日志-->
+    <delete id="removeLogs" parameterType = "java.lang.Integer">
+        delete from `s_logs`
+        <if test=" id!=null">where `id` = #{id}</if>
+    </delete>
+</mapper>

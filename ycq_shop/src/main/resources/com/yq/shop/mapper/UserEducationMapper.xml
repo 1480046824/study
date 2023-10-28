@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yq.shop.mapper.UserEducationMapper">
+	<!-- 保存学历信息 -->
+	<insert id="save" parameterType="com.yq.shop.pojo.UserEducation">
+		insert into
+		`user_education`
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="userId!=null">`user_id`,</if>
+			<if test="degree!=null and degree!='' ">`degree`,</if>
+			<if test="major!=null and major!='' ">`major`,</if>
+			<if test="university!=null and university!='' ">`university`,</if>
+			<if test="graduationYear!=null and graduationYear!='' ">`graduation_year`,</if>
+		</trim>
+		values
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="userId!=null">#{userId},</if>
+			<if test="degree!=null and degree!='' ">#{degree},</if>
+			<if test="major!=null and major!='' ">#{major},</if>
+			<if test="university!=null and university!='' ">#{university},</if>
+			<if test="graduationYear!=null and graduationYear!='' ">#{graduationYear},</if>
+		</trim>
+	</insert>
+	
+	<!--更新信息根据-->
+	<update id="updateByUserId" parameterType="com.yq.shop.pojo.UserEducation">
+		update `user_education`
+		<set>
+			<if test="degree!=null and degree!='' ">`degree` = #{degree},</if>
+			<if test="major!=null and major!='' ">`major` = #{major},</if>
+			<if test="university!=null and university!='' ">`university` = #{university},</if>
+			<if test="graduationYear!=null and graduationYear!='' ">`graduation_year` = #{graduationYear},</if>
+		</set>
+		where `user_id` = #{userId};
+	</update>
+</mapper>

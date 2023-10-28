@@ -1,0 +1,504 @@
+2023-09-30 00:48:40.464 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2023-09-30 17:36:27.997 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 17:36:27.999 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 15732 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 17:36:28.000 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 17:36:29.630 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 17:36:29.638 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 17:36:29.638 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 17:36:29.639 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 17:36:29.815 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 17:36:29.816 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1764 ms
+2023-09-30 17:36:31.358 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 17:36:31.374 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 17:36:31.398 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 3.885 seconds (JVM running for 5.037)
+2023-09-30 17:36:50.491 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 17:36:50.492 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 17:36:50.493 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 17:36:50.694 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 17:36:50.813 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 17:37:44.413 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 17:37:44.429 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 30768 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 17:37:44.429 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 17:37:45.557 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 17:37:45.572 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 17:37:45.572 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 17:37:45.572 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 17:37:45.693 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 17:37:45.693 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1233 ms
+2023-09-30 17:37:46.966 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 17:37:46.966 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 17:37:46.988 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.868 seconds (JVM running for 4.189)
+2023-09-30 17:37:53.470 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 17:37:53.470 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 17:37:53.470 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-09-30 17:40:23.868 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 17:40:23.995 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 17:40:26.362 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 17:40:26.362 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 17:40:30.566 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 17:40:30.566 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 25648 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 17:40:30.566 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 17:40:31.718 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 17:40:31.718 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 17:40:31.718 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 17:40:31.718 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 17:40:31.847 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 17:40:31.847 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1227 ms
+2023-09-30 17:40:33.020 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 17:40:33.029 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 17:40:33.045 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.852 seconds (JVM running for 3.77)
+2023-09-30 17:40:36.935 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 17:40:36.935 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 17:40:36.937 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2023-09-30 17:55:36.947 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 17:55:37.067 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 17:55:39.360 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 17:55:39.361 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 17:55:43.762 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 17:55:43.762 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 27412 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 17:55:43.778 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 17:55:44.915 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 17:55:44.931 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 17:55:44.931 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 17:55:44.931 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 17:55:45.053 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 17:55:45.053 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1244 ms
+2023-09-30 17:55:46.232 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 17:55:46.248 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 17:55:46.248 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.871 seconds (JVM running for 3.715)
+2023-09-30 17:55:53.032 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 17:55:53.032 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 17:55:53.032 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-09-30 17:56:41.100 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 17:56:41.224 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 17:56:43.576 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 17:56:43.576 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 17:56:45.568 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 17:56:45.568 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 17044 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 17:56:45.568 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 17:56:46.702 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 17:56:46.702 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 17:56:46.702 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 17:56:46.702 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 17:56:46.827 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 17:56:46.827 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1209 ms
+2023-09-30 17:56:48.005 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 17:56:48.020 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 17:56:48.036 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.817 seconds (JVM running for 3.67)
+2023-09-30 17:56:53.514 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 17:56:53.514 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 17:56:53.515 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 17:57:32.243 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 17:57:32.375 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 17:57:34.681 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 17:57:34.682 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 17:57:36.862 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 17:57:36.862 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 21792 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 17:57:36.862 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 17:57:38.015 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 17:57:38.023 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 17:57:38.023 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 17:57:38.023 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 17:57:38.151 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 17:57:38.151 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1251 ms
+2023-09-30 17:57:39.493 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 17:57:39.509 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 17:57:39.523 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 3.012 seconds (JVM running for 3.895)
+2023-09-30 17:57:45.254 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 17:57:45.254 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 17:57:45.255 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 17:57:51.653 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 17:57:51.760 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 17:57:54.059 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 17:57:54.065 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 18:02:10.785 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 18:02:10.795 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 32612 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 18:02:10.796 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 18:02:12.095 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 18:02:12.104 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 18:02:12.104 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 18:02:12.104 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 18:02:12.229 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 18:02:12.229 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1400 ms
+2023-09-30 18:02:13.622 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 18:02:13.639 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 18:02:13.654 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 3.313 seconds (JVM running for 4.305)
+2023-09-30 18:02:21.852 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 18:02:21.853 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 18:02:21.853 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-09-30 18:03:36.080 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 18:03:36.207 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 18:03:38.508 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 18:03:38.508 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 18:03:42.557 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 18:03:42.557 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 25988 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 18:03:42.557 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 18:03:43.678 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 18:03:43.678 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 18:03:43.678 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 18:03:43.678 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 18:03:43.809 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 18:03:43.809 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1201 ms
+2023-09-30 18:03:45.096 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 18:03:45.112 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 18:03:45.128 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.936 seconds (JVM running for 3.777)
+2023-09-30 18:03:52.806 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 18:03:52.807 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 18:03:52.807 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-09-30 18:05:51.760 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2023-09-30 18:05:56.986 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 18:05:56.986 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 19712 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 18:05:56.993 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 18:05:58.110 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 18:05:58.126 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 18:05:58.126 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 18:05:58.126 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 18:05:58.267 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 18:05:58.267 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1233 ms
+2023-09-30 18:05:59.458 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 18:05:59.474 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 18:05:59.490 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.903 seconds (JVM running for 3.789)
+2023-09-30 18:06:03.529 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 18:06:03.529 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 18:06:03.530 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 18:08:01.995 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 18:08:02.115 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 18:08:04.417 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 18:08:04.417 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 18:08:09.217 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 18:08:09.233 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 21652 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 18:08:09.233 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 18:08:10.360 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 18:08:10.360 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 18:08:10.360 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 18:08:10.360 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 18:08:10.486 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 18:08:10.486 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1222 ms
+2023-09-30 18:08:11.784 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 18:08:11.805 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 18:08:11.821 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.972 seconds (JVM running for 3.78)
+2023-09-30 18:08:41.016 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 18:08:41.016 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 18:08:41.017 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 18:11:30.752 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 18:11:30.854 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 18:11:33.159 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 18:11:33.161 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 18:28:35.011 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 18:28:35.011 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 23528 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 18:28:35.011 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 18:28:36.181 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 18:28:36.181 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 18:28:36.181 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 18:28:36.181 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 18:28:36.306 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 18:28:36.306 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1264 ms
+2023-09-30 18:28:37.479 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 18:28:37.501 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 18:28:37.501 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.871 seconds (JVM running for 3.729)
+2023-09-30 18:29:46.070 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 18:29:46.070 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 18:29:46.071 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 20:38:24.570 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2023-09-30 20:38:31.113 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 25480 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 20:38:31.115 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 20:38:31.116 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 20:38:32.322 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 20:38:32.328 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:38:32.328 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 20:38:32.328 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 20:38:32.445 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 20:38:32.445 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1285 ms
+2023-09-30 20:38:33.634 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:38:33.650 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 20:38:33.665 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.918 seconds (JVM running for 3.763)
+2023-09-30 20:38:41.922 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 20:38:41.922 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 20:38:41.923 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 20:38:42.094 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 20:38:42.197 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 20:39:37.853 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 27896 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 20:39:37.853 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 20:39:37.853 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 20:39:38.852 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 20:39:38.868 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:39:38.868 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 20:39:38.868 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 20:39:38.967 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 20:39:38.967 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1083 ms
+2023-09-30 20:39:40.005 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:39:40.021 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 20:39:40.037 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.491 seconds (JVM running for 3.133)
+2023-09-30 20:39:49.174 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 20:39:49.174 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 20:39:49.175 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 20:39:49.342 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 20:39:49.448 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 20:42:55.429 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 20:42:55.429 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 27776 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 20:42:55.429 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 20:42:56.614 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 20:42:56.629 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:42:56.629 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 20:42:56.629 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 20:42:56.739 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 20:42:56.739 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1257 ms
+2023-09-30 20:42:57.952 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:42:57.968 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 20:42:57.984 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.865 seconds (JVM running for 3.566)
+2023-09-30 20:43:06.587 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 20:43:06.587 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 20:43:06.588 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 20:44:48.530 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 20:44:48.547 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 18972 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 20:44:48.547 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 20:44:49.738 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 20:44:49.746 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:44:49.746 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 20:44:49.746 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 20:44:49.872 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 20:44:49.872 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1293 ms
+2023-09-30 20:44:51.252 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:44:51.278 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 20:44:51.301 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 3.13 seconds (JVM running for 3.955)
+2023-09-30 20:44:58.171 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 20:44:58.172 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 20:44:58.172 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-09-30 20:44:58.381 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 20:44:58.491 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 20:45:09.244 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 20:45:09.246 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 20:46:38.680 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 20:46:38.695 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 1636 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 20:46:38.695 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 20:46:39.695 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 20:46:39.711 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:46:39.711 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 20:46:39.711 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 20:46:39.823 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 20:46:39.823 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1077 ms
+2023-09-30 20:46:41.160 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:46:41.188 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 20:46:41.211 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.846 seconds (JVM running for 3.576)
+2023-09-30 20:46:47.665 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 20:46:47.666 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 20:46:47.666 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-09-30 20:46:47.865 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 20:46:47.962 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 20:48:07.082 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 20:48:07.090 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 26912 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 20:48:07.091 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 20:48:08.229 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 20:48:08.229 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:48:08.229 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 20:48:08.229 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 20:48:08.359 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 20:48:08.359 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1231 ms
+2023-09-30 20:48:09.662 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:48:09.694 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 20:48:09.712 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 3.016 seconds (JVM running for 3.866)
+2023-09-30 20:48:32.848 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 20:48:32.848 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 20:48:32.849 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 20:48:33.022 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 20:48:33.148 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 20:48:42.505 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 20:48:42.505 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 20:48:50.455 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 20:48:50.455 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 23720 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 20:48:50.455 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 20:48:51.583 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 20:48:51.583 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:48:51.583 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 20:48:51.583 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 20:48:51.708 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 20:48:51.708 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1217 ms
+2023-09-30 20:48:52.888 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:48:52.904 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 20:48:52.919 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.839 seconds (JVM running for 3.669)
+2023-09-30 20:48:57.858 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 20:48:57.858 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 20:48:57.860 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2023-09-30 20:48:58.029 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 20:48:58.145 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 20:49:04.945 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 20:49:04.946 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 20:49:06.891 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 20:49:06.891 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 16448 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 20:49:06.891 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 20:49:08.006 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 20:49:08.006 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:49:08.022 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 20:49:08.022 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 20:49:08.124 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 20:49:08.124 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1186 ms
+2023-09-30 20:49:09.326 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:49:09.342 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 20:49:09.358 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.842 seconds (JVM running for 3.682)
+2023-09-30 20:49:24.255 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 20:49:24.255 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 20:49:24.256 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 20:49:24.432 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 20:49:24.549 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 20:49:38.468 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 20:49:38.468 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 20:50:49.904 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 20:50:49.904 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 9036 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 20:50:49.904 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 20:50:51.028 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 20:50:51.028 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:50:51.028 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 20:50:51.028 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 20:50:51.153 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 20:50:51.153 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1200 ms
+2023-09-30 20:50:52.342 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:50:52.358 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 20:50:52.374 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.864 seconds (JVM running for 3.903)
+2023-09-30 20:51:04.029 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 20:51:04.029 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 20:51:04.030 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 20:51:04.188 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 20:51:04.299 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 20:51:13.341 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 20:51:13.343 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 20:53:51.950 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 20:53:51.950 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 21308 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 20:53:51.950 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 20:53:53.146 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 20:53:53.146 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:53:53.146 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 20:53:53.146 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 20:53:53.264 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 20:53:53.264 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1262 ms
+2023-09-30 20:53:54.476 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:53:54.502 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 20:53:54.518 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.921 seconds (JVM running for 3.735)
+2023-09-30 20:54:09.782 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 20:54:09.782 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 20:54:09.783 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 20:54:28.696 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 20:54:28.785 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 20:54:52.525 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 20:54:52.526 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 20:54:54.568 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 20:54:54.576 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 14304 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 20:54:54.577 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 20:54:55.696 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 20:54:55.696 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:54:55.696 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 20:54:55.696 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 20:54:55.829 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 20:54:55.829 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1214 ms
+2023-09-30 20:54:57.168 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:54:57.192 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 20:54:57.208 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 3.012 seconds (JVM running for 3.876)
+2023-09-30 20:55:07.190 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 20:55:07.190 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 20:55:07.191 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 20:55:23.362 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 20:55:23.468 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 20:56:31.140 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 20:56:31.141 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 20:56:33.149 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 20:56:33.149 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 29152 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 20:56:33.149 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 20:56:34.299 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 20:56:34.299 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:56:34.299 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 20:56:34.299 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 20:56:34.433 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 20:56:34.433 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1237 ms
+2023-09-30 20:56:35.599 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 20:56:35.615 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 20:56:35.631 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.856 seconds (JVM running for 3.708)
+2023-09-30 20:56:45.867 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 20:56:45.868 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 20:56:45.869 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 20:57:27.576 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 20:57:27.679 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 20:57:33.050 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 20:57:33.051 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 21:08:39.786 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 30260 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 21:08:39.786 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 21:08:39.802 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 21:08:40.986 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 21:08:40.986 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 21:08:40.986 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 21:08:40.986 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 21:08:41.120 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 21:08:41.120 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1264 ms
+2023-09-30 21:08:42.370 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 21:08:42.390 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 21:08:42.406 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.966 seconds (JVM running for 3.743)
+2023-09-30 21:08:48.733 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 21:08:48.733 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 21:08:48.734 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 21:08:49.064 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 21:08:49.207 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 21:09:47.320 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 21:09:47.320 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 31736 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 21:09:47.320 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 21:09:48.414 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 21:09:48.430 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 21:09:48.430 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 21:09:48.430 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 21:09:48.556 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 21:09:48.556 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1187 ms
+2023-09-30 21:09:49.738 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 21:09:49.751 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 21:09:49.763 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.755 seconds (JVM running for 3.453)
+2023-09-30 21:09:52.132 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 21:09:52.133 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 21:09:52.136 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2023-09-30 21:10:42.042 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 21:10:42.053 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 29880 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 21:10:42.055 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 21:10:43.233 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 21:10:43.240 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 21:10:43.240 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 21:10:43.240 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 21:10:43.361 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 21:10:43.361 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1259 ms
+2023-09-30 21:10:44.665 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 21:10:44.681 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 21:10:44.703 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 3.121 seconds (JVM running for 4.09)
+2023-09-30 21:10:47.107 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 21:10:47.107 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 21:10:47.108 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 21:12:16.805 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2023-09-30 21:12:20.943 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 21:12:20.952 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 16080 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 21:12:20.953 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 21:12:22.075 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 21:12:22.075 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 21:12:22.075 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 21:12:22.075 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 21:12:22.231 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 21:12:22.231 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1247 ms
+2023-09-30 21:12:23.392 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 21:12:23.408 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 21:12:23.408 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.817 seconds (JVM running for 3.704)
+2023-09-30 21:12:29.909 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 21:12:29.909 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 21:12:29.910 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 21:12:34.501 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 21:12:34.604 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true
+2023-09-30 21:13:12.202 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-30 21:13:12.203 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-30 21:13:14.221 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-30 21:13:14.223 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 18552 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-09-30 21:13:14.224 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-30 21:13:15.460 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-30 21:13:15.470 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-30 21:13:15.470 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-30 21:13:15.470 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-30 21:13:15.617 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-30 21:13:15.618 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1349 ms
+2023-09-30 21:13:17.130 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-30 21:13:17.146 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-30 21:13:17.165 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 3.332 seconds (JVM running for 4.194)
+2023-09-30 21:13:18.295 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-30 21:13:18.295 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-30 21:13:18.296 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-30 21:16:14.184 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-30 21:16:14.300 INFO  com.alibaba.druid.pool.DruidAbstractDataSource - {dataSource-1} failContinuous is true

@@ -1,0 +1,1003 @@
+2023-09-28 08:47:57.179 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 08:47:57.179 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 7696 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 08:47:57.179 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 08:47:59.570 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 08:47:59.585 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 08:47:59.586 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 08:47:59.586 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 08:47:59.757 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 08:47:59.758 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2454 ms
+2023-09-28 08:48:00.940 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 08:48:00.956 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 08:48:00.956 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 4.337 seconds (JVM running for 5.59)
+2023-09-28 08:48:03.490 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 08:48:03.490 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 08:48:03.491 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 08:48:03.494 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo4
+2023-09-28 08:48:07.842 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 08:48:08.137 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 08:48:08.517 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 08:48:11.168 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo4
+2023-09-28 08:49:59.636 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo4
+2023-09-28 08:50:03.409 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 08:50:03.467 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 08:50:12.758 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo4
+2023-09-28 08:50:22.046 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo4
+2023-09-28 08:51:35.445 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo4
+2023-09-28 08:57:45.973 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 08:57:45.973 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 6696 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 08:57:45.973 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 08:57:47.019 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 08:57:47.035 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 08:57:47.035 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 08:57:47.035 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 08:57:47.191 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 08:57:47.191 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1172 ms
+2023-09-28 08:57:48.128 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 08:57:48.144 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 08:57:48.160 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.475 seconds (JVM running for 3.994)
+2023-09-28 08:57:52.581 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 08:57:52.581 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 08:57:52.582 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-09-28 08:57:52.588 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 08:57:52.798 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 08:57:57.944 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 08:58:03.518 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo4
+2023-09-28 09:04:17.579 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo4
+2023-09-28 09:04:22.773 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 09:04:28.181 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 09:04:33.011 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo4
+2023-09-28 09:35:25.085 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 09:35:25.121 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 09:35:28.384 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo4
+2023-09-28 09:37:10.785 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo4
+2023-09-28 09:43:08.555 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo4
+2023-09-28 09:50:28.085 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 09:50:28.101 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 09:50:33.970 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 09:50:33.970 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 7740 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 09:50:33.970 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 09:50:35.001 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 09:50:35.016 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 09:50:35.016 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 09:50:35.016 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 09:50:35.126 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 09:50:35.126 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1094 ms
+2023-09-28 09:50:36.022 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 09:50:36.041 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 09:50:36.058 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.466 seconds (JVM running for 3.293)
+2023-09-28 09:50:42.282 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 09:50:42.282 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 09:50:42.284 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2023-09-28 09:50:42.289 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo4
+2023-09-28 09:50:45.712 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 09:50:45.996 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 09:50:46.311 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 09:50:48.391 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo4
+2023-09-28 09:54:14.779 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 09:54:17.674 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 09:54:17.715 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 09:54:23.371 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 09:54:30.491 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 09:56:46.492 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 09:56:46.492 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 09:56:51.479 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 09:56:51.487 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 13028 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 09:56:51.488 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 09:56:52.435 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 09:56:52.442 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 09:56:52.442 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 09:56:52.443 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 09:56:52.602 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 09:56:52.603 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1069 ms
+2023-09-28 09:56:53.615 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 09:56:53.644 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 09:56:53.644 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.558 seconds (JVM running for 3.589)
+2023-09-28 09:56:59.355 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 09:56:59.356 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 09:56:59.356 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-09-28 09:56:59.361 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 09:57:02.603 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 09:57:02.826 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 09:57:03.131 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 09:57:07.186 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 09:59:18.749 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 09:59:18.749 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 09:59:22.738 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 09:59:22.738 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 11828 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 09:59:22.738 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 09:59:23.738 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 09:59:23.754 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 09:59:23.754 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 09:59:23.754 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 09:59:23.879 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 09:59:23.879 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1094 ms
+2023-09-28 09:59:24.769 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 09:59:24.785 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 09:59:24.800 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.418 seconds (JVM running for 3.188)
+2023-09-28 09:59:33.700 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 09:59:33.700 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 09:59:33.701 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-09-28 09:59:33.705 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 09:59:36.731 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 09:59:36.952 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 09:59:37.252 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 09:59:39.105 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 10:02:51.594 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 10:02:54.626 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 10:02:54.662 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 10:02:56.901 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 10:03:24.380 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 10:03:40.278 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 10:03:45.293 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 10:03:58.479 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 10:04:26.870 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 10:10:04.666 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 10:10:04.666 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 10:10:08.767 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 10:10:08.767 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 13092 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 10:10:08.767 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 10:10:09.901 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 10:10:09.907 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 10:10:09.908 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 10:10:09.908 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 10:10:10.050 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 10:10:10.050 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1221 ms
+2023-09-28 10:10:11.099 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 10:10:11.126 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 10:10:11.140 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.8 seconds (JVM running for 3.541)
+2023-09-28 10:10:16.574 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 10:10:16.574 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 10:10:16.575 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 10:10:16.579 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 10:10:19.657 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 10:10:19.853 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 10:10:20.212 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 10:10:23.527 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 10:10:35.013 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 10:10:42.932 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 10:10:52.868 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 10:12:27.607 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 10:12:27.639 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 10:12:33.508 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 10:12:43.091 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 10:12:52.307 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 10:13:56.136 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 10:14:06.195 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 10:14:06.206 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 10:14:10.048 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/auth/userInfo5
+2023-09-28 10:19:41.533 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/logout
+2023-09-28 10:19:45.758 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 10:19:45.784 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 10:19:48.744 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/logout
+2023-09-28 10:19:55.662 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/logout
+2023-09-28 10:20:08.110 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 10:20:08.121 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 10:20:16.049 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 10:20:24.134 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 10:23:57.370 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 10:23:57.370 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 10:24:01.680 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 10:24:01.680 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 11920 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 10:24:01.680 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 10:24:02.679 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 10:24:02.679 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 10:24:02.679 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 10:24:02.679 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 10:24:02.820 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 10:24:02.820 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1094 ms
+2023-09-28 10:24:03.710 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 10:24:03.726 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 10:24:03.742 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.421 seconds (JVM running for 3.172)
+2023-09-28 10:24:58.682 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 10:24:58.682 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 10:24:58.683 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 10:24:58.687 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 10:24:58.914 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 10:24:59.243 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 10:25:11.386 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 10:32:31.625 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 10:32:31.625 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 10:32:36.011 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 10:32:36.017 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 10724 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 10:32:36.018 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 10:32:37.189 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 10:32:37.196 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 10:32:37.196 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 10:32:37.197 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 10:32:37.340 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 10:32:37.340 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1267 ms
+2023-09-28 10:32:38.238 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 10:32:38.253 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 10:32:38.253 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.71 seconds (JVM running for 3.609)
+2023-09-28 10:32:49.737 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 10:32:49.737 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 10:32:49.739 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2023-09-28 10:32:49.744 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 10:32:52.294 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 10:32:57.773 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 10:33:35.075 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2023-09-28 10:33:39.263 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 10:33:39.263 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 10864 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 10:33:39.263 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 10:33:40.278 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 10:33:40.294 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 10:33:40.294 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 10:33:40.294 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 10:33:40.434 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 10:33:40.434 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1109 ms
+2023-09-28 10:33:41.434 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 10:33:41.450 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 10:33:41.481 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.632 seconds (JVM running for 3.513)
+2023-09-28 10:33:46.930 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 10:33:46.930 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 10:33:46.931 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 10:33:46.935 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 10:33:47.159 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 10:33:47.486 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 10:33:50.790 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 10:37:33.169 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 10:37:36.135 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 10:37:36.168 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 10:37:38.666 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 10:37:43.175 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 10:38:33.640 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 10:38:37.399 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 10:39:03.055 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 10:43:42.749 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 10:43:42.783 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 10:44:02.540 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 10:54:33.198 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 10:54:33.198 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 10:54:38.348 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 10:54:38.364 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 5508 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 10:54:38.364 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 10:54:39.489 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 10:54:39.489 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 10:54:39.489 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 10:54:39.489 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 10:54:39.645 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 10:54:39.645 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1218 ms
+2023-09-28 10:54:40.707 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 10:54:40.728 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 10:54:40.766 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.824 seconds (JVM running for 3.644)
+2023-09-28 10:54:49.127 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 10:54:49.127 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 10:54:49.128 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 10:54:49.133 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 10:54:49.357 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 10:54:49.657 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 10:54:54.932 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 10:57:57.036 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 10:57:57.069 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 10:58:04.182 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 10:58:18.945 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 10:58:31.356 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 10:58:46.780 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 10:58:59.493 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:19:17.345 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 14:19:17.379 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 14:19:24.545 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 14:19:24.572 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 11684 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 14:19:24.573 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 14:19:26.096 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 14:19:26.104 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:19:26.104 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 14:19:26.104 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 14:19:26.317 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 14:19:26.318 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1666 ms
+2023-09-28 14:19:27.367 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:19:27.379 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 14:19:27.392 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 3.422 seconds (JVM running for 4.446)
+2023-09-28 14:19:31.637 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 14:19:31.637 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 14:19:31.638 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 14:19:31.642 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 14:19:31.925 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 14:19:32.283 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 14:19:46.430 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:21:55.061 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:21:59.025 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 14:21:59.063 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 14:22:01.839 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:22:09.102 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 14:22:17.733 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:23:20.099 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 14:23:20.101 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 14:23:25.115 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 14:23:25.123 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 10300 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 14:23:25.124 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 14:23:26.126 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 14:23:26.133 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:23:26.133 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 14:23:26.133 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 14:23:26.299 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 14:23:26.299 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1126 ms
+2023-09-28 14:23:27.223 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:23:27.238 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 14:23:27.252 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.552 seconds (JVM running for 3.33)
+2023-09-28 14:23:31.635 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 14:23:31.635 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 14:23:31.637 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2023-09-28 14:23:31.642 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 14:23:31.928 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 14:23:32.265 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 14:23:36.652 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:23:41.307 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 14:23:49.341 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:25:51.752 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 14:25:51.754 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 14:25:54.949 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 16276 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 14:25:54.950 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 14:25:54.951 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 14:25:56.079 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 14:25:56.085 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:25:56.086 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 14:25:56.086 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 14:25:56.223 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 14:25:56.224 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1219 ms
+2023-09-28 14:25:57.202 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:25:57.216 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 14:25:57.229 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.691 seconds (JVM running for 3.556)
+2023-09-28 14:26:01.701 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 14:26:01.701 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 14:26:01.702 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 14:26:01.706 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 14:26:01.943 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 14:26:02.335 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 14:26:04.105 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 14:26:12.976 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:29:37.966 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 14:29:37.968 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 14:29:41.198 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 14:29:41.200 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 13516 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 14:29:41.201 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 14:29:42.215 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 14:29:42.222 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:29:42.223 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 14:29:42.223 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 14:29:42.371 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 14:29:42.371 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1129 ms
+2023-09-28 14:29:43.345 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:29:43.359 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 14:29:43.376 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.628 seconds (JVM running for 3.459)
+2023-09-28 14:29:51.292 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 14:29:51.292 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 14:29:51.292 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-09-28 14:29:51.296 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 14:29:51.555 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 14:29:51.929 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 14:29:56.821 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:30:00.434 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 14:30:13.103 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:31:22.066 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 14:31:22.068 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 14:31:26.143 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 14:31:26.149 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 17400 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 14:31:26.150 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 14:31:27.189 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 14:31:27.209 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:31:27.209 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 14:31:27.209 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 14:31:27.350 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 14:31:27.351 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1157 ms
+2023-09-28 14:31:28.371 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:31:28.387 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 14:31:28.400 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.639 seconds (JVM running for 3.461)
+2023-09-28 14:31:42.465 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 14:31:42.465 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 14:31:42.466 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 14:31:42.471 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 14:31:42.788 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 14:31:43.127 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 14:31:46.186 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 14:31:54.156 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:32:38.879 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 14:32:38.881 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 14:32:42.066 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 14:32:42.069 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 6376 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 14:32:42.070 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 14:32:43.207 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 14:32:43.215 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:32:43.216 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 14:32:43.216 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 14:32:43.385 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 14:32:43.385 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1256 ms
+2023-09-28 14:32:44.466 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:32:44.502 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 14:32:44.524 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.994 seconds (JVM running for 3.831)
+2023-09-28 14:32:45.863 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 14:32:45.863 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 14:32:45.864 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 14:32:45.870 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 14:32:46.106 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 14:32:46.418 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 14:32:49.051 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 14:32:56.067 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:36:07.366 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 14:36:07.368 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 14:36:10.497 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 14:36:10.502 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 4736 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 14:36:10.503 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 14:36:11.617 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 14:36:11.635 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:36:11.635 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 14:36:11.636 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 14:36:11.784 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 14:36:11.784 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1236 ms
+2023-09-28 14:36:12.912 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:36:12.927 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 14:36:12.940 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.863 seconds (JVM running for 3.695)
+2023-09-28 14:36:15.982 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 14:36:15.982 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 14:36:15.983 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 14:36:15.986 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 14:36:16.208 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 14:36:16.556 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 14:36:20.271 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 14:36:28.610 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:39:14.188 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 14:39:14.190 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 14:39:18.876 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 14:39:18.893 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 16948 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 14:39:18.895 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 14:39:19.969 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 14:39:19.976 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:39:19.977 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 14:39:19.977 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 14:39:20.130 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 14:39:20.131 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1171 ms
+2023-09-28 14:39:21.059 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:39:21.075 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 14:39:21.092 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.684 seconds (JVM running for 3.405)
+2023-09-28 14:39:26.623 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 14:39:26.623 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 14:39:26.624 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 14:39:26.628 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 14:39:26.808 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 14:39:27.136 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 14:39:34.610 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 14:39:46.109 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:40:38.528 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:41:06.901 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:43:32.088 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 14:43:32.090 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 14:43:37.218 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 14:43:37.233 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 5688 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 14:43:37.234 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 14:43:38.312 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 14:43:38.320 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:43:38.320 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 14:43:38.320 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 14:43:38.483 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 14:43:38.483 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1204 ms
+2023-09-28 14:43:39.444 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 14:43:39.458 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 14:43:39.472 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.711 seconds (JVM running for 3.459)
+2023-09-28 14:43:45.615 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 14:43:45.615 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 14:43:45.616 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 14:43:45.621 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 14:43:45.888 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 14:43:46.210 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 14:43:48.370 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 14:43:54.771 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 14:44:14.971 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 14:44:14.979 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 15:04:01.031 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 15:04:01.111 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 15:04:03.685 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 15:04:15.246 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 15:07:06.824 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 15:07:06.826 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 15:07:11.940 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 15:07:11.958 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 7552 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 15:07:11.959 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 15:07:13.255 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 15:07:13.261 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 15:07:13.261 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 15:07:13.262 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 15:07:13.415 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 15:07:13.415 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1371 ms
+2023-09-28 15:07:14.384 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 15:07:14.398 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 15:07:14.411 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.917 seconds (JVM running for 3.659)
+2023-09-28 15:07:19.193 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 15:07:19.193 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 15:07:19.195 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2023-09-28 15:07:19.200 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 15:07:19.486 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 15:07:19.821 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 15:07:22.383 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/sendMsg
+2023-09-28 15:07:29.174 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 15:07:39.117 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 15:07:45.152 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 15:07:52.117 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 15:09:05.226 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 15:09:08.421 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 15:09:08.457 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 15:09:11.888 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/update
+2023-09-28 15:54:35.641 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 15:54:35.647 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 15:54:43.600 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 15:54:43.601 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 3612 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 15:54:43.603 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 15:54:45.280 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 15:54:45.288 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 15:54:45.289 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 15:54:45.289 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 15:54:45.484 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 15:54:45.484 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1820 ms
+2023-09-28 15:54:46.006 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2023-09-28 15:54:46.009 INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2023-09-28 15:55:39.940 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 15:55:39.943 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 16988 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 15:55:39.945 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 15:55:41.085 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 15:55:41.091 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 15:55:41.092 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 15:55:41.092 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 15:55:41.250 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 15:55:41.251 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1245 ms
+2023-09-28 15:55:42.356 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 15:55:42.399 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 15:55:42.417 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.959 seconds (JVM running for 3.875)
+2023-09-28 15:55:47.795 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 15:55:47.795 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 15:55:47.796 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 15:55:47.800 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 15:55:48.013 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 15:55:48.338 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 15:55:54.224 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 15:56:49.840 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 15:57:21.084 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 15:57:23.704 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 15:57:23.758 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 15:57:26.028 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 16:12:26.765 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 16:12:26.767 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 16:12:31.526 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 16:12:31.529 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 10940 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 16:12:31.530 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 16:12:32.576 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 16:12:32.582 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:12:32.583 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 16:12:32.583 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 16:12:32.687 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 16:12:32.687 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1120 ms
+2023-09-28 16:12:34.185 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:12:34.204 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 16:12:34.223 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 3.128 seconds (JVM running for 4.021)
+2023-09-28 16:13:00.721 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2023-09-28 16:13:04.948 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 16:13:04.952 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 16736 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 16:13:04.963 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 16:13:05.964 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 16:13:05.970 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:13:05.971 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 16:13:05.971 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 16:13:06.119 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 16:13:06.119 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1099 ms
+2023-09-28 16:13:07.054 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:13:07.070 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 16:13:07.086 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.514 seconds (JVM running for 3.277)
+2023-09-28 16:13:21.225 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 16:13:21.225 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 16:13:21.226 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 16:13:21.243 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:13:21.423 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 16:13:21.761 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 16:13:32.328 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 16:16:20.868 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 16:16:21.141 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 16:18:11.372 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 16:18:11.527 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 16:19:03.883 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 16:19:07.494 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:19:07.503 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 16:19:11.227 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 16:19:38.868 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 16:19:38.870 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 16:19:43.260 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 13668 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 16:19:43.261 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 16:19:43.262 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 16:19:44.296 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 16:19:44.301 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:19:44.301 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 16:19:44.301 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 16:19:44.444 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 16:19:44.444 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1138 ms
+2023-09-28 16:19:45.453 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:19:45.466 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 16:19:45.481 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.644 seconds (JVM running for 3.465)
+2023-09-28 16:19:50.251 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 16:19:50.251 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 16:19:50.252 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 16:19:50.258 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:19:50.484 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 16:19:50.818 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 16:19:52.758 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 16:20:34.398 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 16:20:34.400 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 16:20:38.619 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 16:20:38.626 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 5944 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 16:20:38.628 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 16:20:39.707 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 16:20:39.715 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:20:39.715 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 16:20:39.715 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 16:20:39.858 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 16:20:39.858 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1173 ms
+2023-09-28 16:20:40.837 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:20:40.853 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 16:20:40.882 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.777 seconds (JVM running for 3.507)
+2023-09-28 16:20:45.311 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 16:20:45.311 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 16:20:45.312 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 16:20:45.316 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:20:45.559 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 16:20:45.896 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 16:20:48.015 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 16:21:54.464 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 16:21:54.467 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 16:21:59.444 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 16:21:59.447 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 14852 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 16:21:59.459 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 16:22:00.526 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 16:22:00.532 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:22:00.533 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 16:22:00.533 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 16:22:00.700 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 16:22:00.700 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1178 ms
+2023-09-28 16:22:01.684 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:22:01.699 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 16:22:01.714 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.664 seconds (JVM running for 3.424)
+2023-09-28 16:22:06.157 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 16:22:06.157 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 16:22:06.158 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 16:22:06.163 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:22:06.416 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 16:22:06.746 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 16:22:08.985 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 16:23:49.621 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 16:24:58.101 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 16:24:58.103 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 16:25:08.017 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 16:25:08.020 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 17212 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 16:25:08.021 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 16:25:08.907 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 16:25:08.913 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:25:08.913 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 16:25:08.913 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 16:25:09.001 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 16:25:09.002 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 939 ms
+2023-09-28 16:25:09.947 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:25:09.958 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 16:25:09.969 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.268 seconds (JVM running for 2.978)
+2023-09-28 16:25:19.414 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 16:25:19.414 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 16:25:19.415 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 16:25:19.418 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:25:19.611 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 16:25:19.891 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 16:25:22.105 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 16:27:14.740 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 16:27:14.742 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 10612 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 16:27:14.743 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 16:27:15.720 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 16:27:15.726 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:27:15.726 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 16:27:15.726 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 16:27:15.850 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 16:27:15.850 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1071 ms
+2023-09-28 16:27:16.855 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:27:16.868 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 16:27:16.882 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.592 seconds (JVM running for 3.344)
+2023-09-28 16:27:18.382 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 16:27:18.382 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 16:27:18.384 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2023-09-28 16:27:18.388 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:27:18.594 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 16:27:18.926 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 16:27:21.503 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 16:29:35.239 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 16:29:35.240 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 16936 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 16:29:35.242 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 16:29:36.348 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 16:29:36.355 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:29:36.355 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 16:29:36.355 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 16:29:36.443 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 16:29:36.443 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1158 ms
+2023-09-28 16:29:37.362 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:29:37.375 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 16:29:37.387 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.694 seconds (JVM running for 3.312)
+2023-09-28 16:29:37.711 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 16:29:37.711 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 16:29:37.712 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 16:29:37.717 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:29:37.936 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 16:29:38.385 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 16:29:41.057 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 16:30:40.701 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 16:30:40.701 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 14032 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 16:30:40.702 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 16:30:41.730 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 16:30:41.737 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:30:41.737 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 16:30:41.737 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 16:30:41.827 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 16:30:41.827 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1082 ms
+2023-09-28 16:30:42.733 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:30:42.745 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 16:30:42.758 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.404 seconds (JVM running for 3.031)
+2023-09-28 16:30:51.851 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 16:30:51.851 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 16:30:51.852 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 16:30:51.855 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:30:52.032 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 16:30:52.319 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 16:30:54.885 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 16:32:47.431 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/remove
+2023-09-28 16:33:04.330 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/remove
+2023-09-28 16:33:09.389 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/remove
+2023-09-28 16:33:11.757 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/remove
+2023-09-28 16:35:02.628 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/remove
+2023-09-28 16:35:08.893 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 17480 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 16:35:08.893 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 16:35:08.895 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 16:35:10.106 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 16:35:10.111 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:35:10.111 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 16:35:10.111 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 16:35:10.195 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 16:35:10.195 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1257 ms
+2023-09-28 16:35:11.284 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:35:11.297 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 16:35:11.312 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.74 seconds (JVM running for 3.255)
+2023-09-28 16:35:12.792 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 16:35:12.792 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 16:35:12.793 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-09-28 16:35:12.796 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:35:12.948 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 16:35:13.228 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 16:35:15.798 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:35:15.807 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 16:35:26.994 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/remove
+2023-09-28 16:36:04.254 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 16:37:19.434 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/remove
+2023-09-28 16:38:08.517 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 16:38:08.523 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 2164 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 16:38:08.525 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 16:38:09.718 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 16:38:09.723 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:38:09.724 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 16:38:09.724 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 16:38:09.830 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 16:38:09.831 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1258 ms
+2023-09-28 16:38:10.861 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:38:10.874 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 16:38:10.888 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.697 seconds (JVM running for 3.273)
+2023-09-28 16:38:16.307 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 16:38:16.307 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 16:38:16.307 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-09-28 16:38:16.311 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:38:16.497 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 16:38:16.813 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 16:38:24.042 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/remove
+2023-09-28 16:38:52.028 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/info
+2023-09-28 16:39:11.147 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/info
+2023-09-28 16:42:19.186 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 16:42:19.189 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 15408 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 16:42:19.190 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 16:42:20.272 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 16:42:20.282 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:42:20.286 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 16:42:20.286 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 16:42:20.542 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 16:42:20.542 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1315 ms
+2023-09-28 16:42:21.623 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:42:21.640 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 16:42:21.655 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.858 seconds (JVM running for 3.697)
+2023-09-28 16:42:25.072 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 16:42:25.072 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 16:42:25.073 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 16:42:25.077 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:42:25.283 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 16:42:25.592 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 16:42:31.867 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/remove
+2023-09-28 16:42:47.928 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/remove
+2023-09-28 16:44:21.984 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add
+2023-09-28 16:44:30.556 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/remove
+2023-09-28 16:44:43.266 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/info
+2023-09-28 16:58:19.108 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 16:58:19.110 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 16:58:24.756 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 16:58:24.758 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 14920 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 16:58:24.759 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 16:58:25.831 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 16:58:25.837 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:58:25.838 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 16:58:25.838 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 16:58:25.930 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 16:58:25.930 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1133 ms
+2023-09-28 16:58:26.967 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 16:58:26.980 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 16:58:26.993 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.536 seconds (JVM running for 3.199)
+2023-09-28 16:59:27.590 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 16:59:27.590 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 16:59:27.591 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 16:59:27.594 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:59:27.744 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 16:59:38.792 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 16:59:38.794 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 17:02:07.423 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 17:02:07.425 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 17:03:57.999 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:03:58.011 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:04:34.289 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:04:34.325 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:04:46.664 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:04:46.665 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:05:37.903 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:05:37.904 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:06:51.984 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:06:52.023 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 17:06:52.352 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:07:09.467 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:07:27.375 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:07:27.518 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:07:53.478 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 17:07:53.479 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 17:08:18.229 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 17:08:18.242 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 17:09:16.308 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add/userDepartment
+2023-09-28 17:09:28.633 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add/userDepartment
+2023-09-28 17:10:41.041 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add/userDepartment
+2023-09-28 17:13:54.391 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 17:13:54.394 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 17888 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 17:13:54.395 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 17:13:55.566 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 17:13:55.571 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 17:13:55.571 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 17:13:55.571 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 17:13:55.670 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 17:13:55.671 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1233 ms
+2023-09-28 17:13:56.682 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 17:13:56.695 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 17:13:56.710 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.633 seconds (JVM running for 3.188)
+2023-09-28 17:14:10.197 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 17:14:10.198 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 17:14:10.198 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-09-28 17:14:10.202 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 17:14:10.393 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 17:14:10.716 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 17:14:14.308 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add/userDepartment
+2023-09-28 17:26:30.820 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add/userDepartment
+2023-09-28 17:26:34.311 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 17:26:34.395 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 17:29:13.053 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 17:29:13.056 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 19164 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 17:29:13.058 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 17:29:14.540 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 17:29:14.555 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 17:29:14.556 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 17:29:14.556 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 17:29:14.644 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 17:29:14.644 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1535 ms
+2023-09-28 17:29:15.715 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 17:29:15.726 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 17:29:15.738 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.997 seconds (JVM running for 3.665)
+2023-09-28 17:29:17.507 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 17:29:17.507 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 17:29:17.508 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 17:29:17.511 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 17:29:17.704 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 17:29:17.998 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 17:29:23.424 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add/userDepartment
+2023-09-28 17:29:37.165 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add/userDepartment
+2023-09-28 17:31:15.111 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/info
+2023-09-28 17:32:03.995 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/info
+2023-09-28 17:33:14.505 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/info
+2023-09-28 17:34:43.253 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/son/people
+2023-09-28 17:35:05.762 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/son/people
+2023-09-28 17:35:11.966 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 17:35:11.993 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 17:35:14.822 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/son/people
+2023-09-28 17:35:44.565 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/son/people
+2023-09-28 17:39:13.908 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 17:39:13.912 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 19420 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 17:39:13.913 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 17:39:15.213 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 17:39:15.227 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 17:39:15.227 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 17:39:15.227 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 17:39:15.404 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 17:39:15.404 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1454 ms
+2023-09-28 17:39:16.763 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 17:39:16.780 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 17:39:16.796 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 3.278 seconds (JVM running for 4.122)
+2023-09-28 17:39:18.270 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 17:39:18.270 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 17:39:18.271 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 17:39:18.278 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 17:39:18.498 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 17:39:18.838 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 17:39:21.861 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/son/people
+2023-09-28 17:39:29.933 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/son/people
+2023-09-28 17:40:21.173 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/son/people
+2023-09-28 17:42:21.598 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 17:42:21.599 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 17:42:26.078 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 17:42:26.080 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 15840 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 17:42:26.081 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 17:42:27.171 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 17:42:27.180 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 17:42:27.180 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 17:42:27.180 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 17:42:27.348 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 17:42:27.348 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1227 ms
+2023-09-28 17:42:28.480 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 17:42:28.497 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 17:42:28.514 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 2.869 seconds (JVM running for 3.843)
+2023-09-28 17:42:40.018 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 17:42:40.018 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 17:42:40.019 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 17:42:40.026 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 17:42:40.288 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 17:42:40.628 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 17:42:44.681 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/son/people
+2023-09-28 17:44:49.762 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/son/people
+2023-09-28 17:45:25.963 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closing ...
+2023-09-28 17:45:25.966 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} closed
+2023-09-28 17:45:31.885 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-09-28 17:45:31.889 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on MS-NUSNCHNSWQDK with PID 7640 (E:\idea\idea_project\exercise\shop\target\classes started by Administrator in E:\idea\idea_project\exercise\shop)
+2023-09-28 17:45:31.890 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-09-28 17:45:33.323 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-09-28 17:45:33.330 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-09-28 17:45:33.330 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-09-28 17:45:33.330 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-09-28 17:45:33.505 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-09-28 17:45:33.506 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1570 ms
+2023-09-28 17:45:34.835 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-09-28 17:45:34.853 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-09-28 17:45:34.869 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 3.603 seconds (JVM running for 4.804)
+2023-09-28 17:45:39.079 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-09-28 17:45:39.079 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-09-28 17:45:39.080 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-09-28 17:45:39.084 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 17:45:39.326 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-09-28 17:45:39.668 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 17:45:46.278 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/son/people
+2023-09-28 17:52:07.338 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add/userDepartment
+2023-09-28 17:52:14.046 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-09-28 17:52:14.089 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-09-28 17:52:17.949 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/add/userDepartment
+2023-09-28 17:54:20.344 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:54:20.526 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:54:46.498 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:54:46.641 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:55:10.482 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:55:33.678 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:55:51.143 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:56:02.800 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:56:02.960 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:56:18.841 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:56:18.979 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:56:33.183 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:56:43.237 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:56:53.232 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:56:53.361 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:57:09.744 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:57:09.869 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:57:39.494 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:57:39.622 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:57:56.757 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:57:56.884 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:58:16.657 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:58:24.284 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:58:24.414 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:58:47.681 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:58:47.808 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register
+2023-09-28 17:59:23.746 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/register
+2023-09-28 17:59:23.875 INFO  com.yq.shop.controller.UserController - 放行请求： /user/register

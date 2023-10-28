@@ -1,0 +1,19 @@
+#数据源配置
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/shop_update?useUnicode=true&characterEncoding=utf-8&serverTimezone=UTC
+    username: root
+    password: 1023942420
+    type: com.alibaba.druid.pool.DruidDataSource
+  #配置redis
+  redis:
+    host: localhost
+    port: 6379
+#mp控制台输出
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+# 配置logback日志文件
+logging:
+  config: classpath:logback.xml

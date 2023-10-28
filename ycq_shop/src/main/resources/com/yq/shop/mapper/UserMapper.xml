@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yq.shop.mapper.UserMapper">
+	<resultMap id="result" type="com.yq.shop.pojo.dto.UserDto">
+		<result column="user_id" property="userId" />
+		<result column="user_account" property="userAccount" />
+		<result column="user_name" property="userName" />
+		<result column="device_number" property="deviceNumber" />
+		<result column="ip_addr" property="ipAddr" />
+		<result column="iphone_num" property="iphoneNum" />
+		<result column="user_category" property="userCategory" />
+		<result column="user_image" property="userImage" />
+		<result column="identity_card" property="identityCard" />
+		<result column="criminal_record" property="criminalRecord" />
+		<result column="entry_date" property="entryDate" />
+		<result column="bank_card_number" property="bankCardNumber" />
+	</resultMap>
+
+
+	<!-- 保存user -->
+	<insert id="save" parameterType="com.yq.shop.pojo.User">
+		insert into
+		`s_user`
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="userAccount!=null and userAccount!='' ">`user_account`,</if>
+			<if test="userName!=null and userName!='' ">`user_name`,</if>
+			<if test="deviceNumber!=null and deviceNumber!='' ">`device_number`,</if>
+			<if test="ipAddr!=null and ipAddr!='' ">`ip_addr`,</if>
+			<if test="email!=null and email!='' ">`email`,</if>
+			<if test="password!=null and password!='' ">`password`,</if>
+			<if test="iphoneNum!=null">`iphone_num`,</if>
+			<if test="userCategory!=null and userCategory!='' ">`user_category`,</if>
+			<if test="userImage!=null and userImage!='' ">`user_image`,</if>
+			<if test="identityCard!=null and identityCard!='' "> `identity_card`,</if>
+			<if test="criminalRecord!=null and criminalRecord!='' ">`criminal_record`,</if>
+			<if test="entryDate!=null">`entry_date`,</if>
+			<if test="bankCardNumber!=null and bankCardNumber!='' ">`bank_card_number`,</if>
+		</trim>
+		values
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="userAccount!=null and userAccount!='' ">#{userAccount},</if>
+			<if test="userName!=null and userName!='' ">#{userName},</if>
+			<if test="deviceNumber!=null and deviceNumber!='' ">#{deviceNumber},</if>
+			<if test="ipAddr!=null and ipAddr!='' ">#{ipAddr},</if>
+			<if test="email!=null and email!='' ">#{email},</if>
+			<if test="password!=null and password!='' ">#{password},</if>
+			<if test="iphoneNum!=null">#{iphoneNum},</if>
+			<if test="userCategory!=null and userCategory!='' ">#{userCategory},</if>
+			<if test="userImage!=null and userImage!='' ">#{userImage},</if>
+			<if test="identityCard!=null and identityCard!='' "> #{identityCard},</if>
+			<if test="criminalRecord!=null and criminalRecord!='' ">#{criminalRecord},</if>
+			<if test="entryDate!=null">#{entryDate},</if>
+			<if test="bankCardNumber!=null and bankCardNumber!='' ">#{bankCardNumber},</if>
+		</trim>
+	</insert>
+
+
+
+	<!--根据账号查询user "select * from `user` where `account` = #{account}" -->
+	<select id="selectByAccount" parameterType="java.lang.String"
+		resultMap="result">
+		select
+		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`,`identity_card`,`criminal_record`,`entry_date`,`bank_card_number`
+		from
+		`s_user`
+		where
+		`user_account` = #{userAccount};
+	</select>
+
+	<!--根据id查询user -->
+	<select id="selectById" parameterType="java.lang.Long"
+		resultMap="result">
+		select
+		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`,`identity_card`,`criminal_record`,`entry_date`,`bank_card_number`
+		from
+		`user`
+		where
+		`user_id` = #{id};
+	</select>
+
+	<!--根据userName查询user -->
+	<select id="selectByUserName" parameterType="java.lang.String"
+		resultMap="result">
+		select
+		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`,`identity_card`,`criminal_record`,`entry_date`,`bank_card_number`
+		from
+		`s_user`
+		where
+		`user_name` = #{userName};
+	</select>
+
+	<!--分页查询 -->
+	<select id="findUserByPage"
+		resultMap="result">
+		select
+		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`,`identity_card`,`criminal_record`,`entry_date`,`bank_card_number`
+		from
+		`s_user`
+		limit #{page},#{size}
+	</select>
+	<!--查询User表总条数 -->
+	<select id="findUserCount" resultType="long">
+		select count(1) from `user`
+	</select>
+
+
+	<!--更新信息根据id "update `user` set user_image = #{userImage},nickname = #{nickname},device_number
+		= #{deviceNumber},ip_addr = #{ipAddr},password = #{password} , iphone_num
+		= #{iphoneNum} where user_id = #{userId}" -->
+	<update id="updateById"
+		parameterType="com.yq.shop.pojo.User">
+		update `s_user`
+		<set>
+			<if test="userImage!=null and userImage!='' ">`user_image` = #{userImage},</if>
+			<if test="userCategory!=null and userCategory!='' ">`user_category` = #{userCategory},</if>
+			<if test="deviceNumber!=null and deviceNumber!='' ">`device_number`= #{deviceNumber},</if>
+			<if test="ipAddr!=null and ipAddr!='' ">`ip_addr` = #{ipAddr},</if>
+			<if test="password!=null and password!='' ">password = #{password},</if>
+			<if test="iphoneNum!=null">`iphone_num` = #{iphoneNum},</if>
+			<if test="bankCardNumber!=null and bankCardNumber!='' ">`bank_card_number` = #{bankCardNumber},</if>
+			<if test="entryDate!=null ">`entry_date` = #{entryDate},</if>
+			<if test="identityCard!=null and identityCard!='' "> `identity_card` = #{identityCard},</if>
+		</set>
+		where `user_id` = #{userId};
+	</update>
+</mapper>

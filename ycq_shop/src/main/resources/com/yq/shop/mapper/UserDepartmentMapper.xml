@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yq.shop.mapper.UserDepartmentMapper">
+	<resultMap id="result"
+		type="com.yq.shop.pojo.UserDepartment">
+		<result column="user_department_id" property="userDepartmentId" />
+		<result column="user_account" property="userAccount" />
+		<result column="user_parent_account"
+			property="userParentAccount" />
+		<result column="department_id" property="departmentId" />
+		<result column="user_position" property="userPosition" />
+		<result column="department_manager_account" property="departmentManagerAccount" />
+
+	</resultMap>
+
+
+	<!-- 添加部员 -->
+	<insert id="add"
+		parameterType="com.yq.shop.pojo.UserDepartment">
+		insert into
+		`user_department`
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="userDepartmentId!=null">`user_department_id`,</if>
+			<if test="userAccount!=null and userAccount!=''">`user_account`,</if>
+			<if test="userParentAccount!=null and userParentAccount!= '' ">`user_parent_account`,</if>
+			<if test="userPosition!=null and userPosition!= '' ">`user_position`,</if>
+			<if test="departmentId!=null">`department_id`,</if>
+			<if test="departmentManagerAccount != null and departmentManagerAccount != ''">`department_manager_account`,</if>
+		</trim>
+		values
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="userDepartmentId!=null">#{userDepartmentId},</if>
+			<if test="userAccount!=null and userAccount!=''">#{userAccount},</if>
+			<if test="userParentAccount!=null and userParentAccount!= '' ">#{userParentAccount},</if>
+			<if test="userPosition!=null and userPosition!= '' ">#{userPosition},</if>
+			<if test="departmentId!=null">#{departmentId},</if>
+			<if test="departmentManagerAccount != null and departmentManagerAccount != ''">#{departmentManagerAccount},</if>
+		</trim>
+	</insert>
+
+	<!--删除部员 -->
+	<delete id="deleteByDepartmentId" parameterType="java.lang.Long">
+		delete from
+		`user_department` where `department_id` = #{departmentId}
+	</delete>
+	
+	<!--查询同上司部门基本信息 -->
+	<select id="selectIsUPA" parameterType="java.lang.String"
+		resultMap="result">
+		select
+		 `department_id`
+		from
+		`user_department`
+		where
+		`user_parent_account` = #{userParentAccount}
+	</select>
+	
+	<!--  根据部门id查找-->
+	<select id="selectByDepartmentId" parameterType="java.lang.Long"
+		resultMap="result">
+		select
+		 `user_department_id`,`user_account`,`user_parent_account`,`user_position`,`department_id`,`departemnt_manager_account`
+		from
+		`user_department`
+		where
+		`department_id` = #{departmentId}
+	</select>
+	
+	<!--  根据用户账号查找-->
+	<select id="selectByUserAccount" parameterType="com.yq.shop.pojo.UserDepartment"
+		resultMap="result">
+		select
+		 `user_department_id`,`user_account`,`user_parent_account`,`user_position`,`department_id`,`departemnt_manager_account`
+		from
+		`user_department`
+		where
+		`user_account`= #{userAccount}
+	</select>
+	
+	<!-- 更新部员 -->
+	<update id="updateByAccount" parameterType="com.yq.shop.pojo.UserDepartment">
+		update `user_department` 
+		<set>
+			<if test="userDepartmentId!=null">`user_department_id`= #{userDepartmentId},</if>
+			<if test="userParentAccount!=null and userParentAccount!= '' ">`user_parent_account`= #{userParentAccount},</if>
+			<if test="userPosition!=null and userPosition!= '' ">`user_position` = #{userPosition},</if>
+			<if test="departmentId!=null">`department_id` = #{departmentId},</if>
+			<if test="departmentManagerAccount!=null and departmentManagerAccount != '' ">`department_mananger_account` = #{departmentManagerAccount}</if>
+		</set>
+		<if test="userAccount!=null and userAccount!='' ">where `user_account` = #{userAccount}</if>
+	</update>
+	
+	
+</mapper>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yq.shop.mapper.DepartmentMapper">
+    <resultMap id="result"
+               type="com.yq.shop.pojo.dto.DepartmentDto">
+        <result column="department_id" property="departmentId"/>
+        <result column="department_father_id"
+                property="departmentFatherId"/>
+        <result column="department_name" property="departmentName"/>
+        <result column="department_description"
+                property="departmentDescription"/>
+        <result column="department_state" property="departmentState"/>
+        <result column="created_date" property="createdDate"/>
+        <result column="department_level" property="departmentLevel"/>
+    </resultMap>
+
+
+    <!-- 添加部门 并设置返回主键 -->
+    <insert id="add"
+            parameterType="com.yq.shop.pojo.Department"
+            useGeneratedKeys="true" keyProperty="departmentId"
+            keyColumn="department_id">
+        insert into
+        `s_department`
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="departmentId!=null">`department_id`,</if>
+            <if test="departmentFatherId!=null">`department_father_id`,</if>
+            <if test="departmentName!=null and departmentName!='' ">`department_name`,</if>
+            <if test="departmentDescription!=null and departmentDescription!='' ">`department_description`,</if>
+            <if test="departmentLevel!=null and departmentLevel!='' ">`department_level`,</if>
+            <if test="departmentState!=null and departmentState!='' ">`department_state`,</if>
+            <if test="createdDate!=null and createdDate!='' ">`created_date`,</if>
+        </trim>
+        values
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="departmentId!=null">#{departmentId},</if>
+            <if test="departmentFatherId!=null">#{departmentFatherId},</if>
+            <if test="departmentName!=null and departmentName!='' ">#{departmentName},</if>
+            <if test="departmentDescription!=null and departmentDescription!='' ">#{departmentDescription},</if>
+            <if test="departmentLevel!=null and departmentLevel!='' ">#{departmentLevel},</if>
+            <if test="departmentState!=null and departmentState!='' ">#{departmentState},</if>
+            <if test="createdDate!=null and createdDate!='' ">#{createdDate},</if>
+        </trim>
+    </insert>
+    <!-- 删除部门 -->
+    <delete id="deleteByDepartmentId"
+            parameterType="com.yq.shop.pojo.Department">
+		delete from `s_department` where `department_id` = #{departmentId}
+	</delete>
+
+
+    <!-- 查询同级部门基本信息 -->
+    <select id="selectBaseInfo" resultMap="result">
+        select
+        `department_id`,`department_name`,`department_description`,`department_father_id`,`department_level`,`created_date`
+        from
+        `s_department`
+        where
+        `department_level` = #{departmentLevel}
+        <if test="list != null and list.size()!=0 ">
+            and `department_id` in
+            <foreach collection="list" item="id" index="index" open="("
+                     close=")" separator=",">
+                #{id}
+            </foreach>
+            and `department_state` = '1'
+        </if>
+
+    </select>
+
+    <!-- 根据父级id查询 -->
+    <select id="selectByDepartmentFatherId" resultMap="result">
+		select
+		`department_id`,`department_father_id`,`department_name`,`department_description`,`department_level`,`department_state`,`created_date`
+		from
+		`s_department`
+		where
+		`department_father_id` = #{departmentId} and
+		`department_state` = '1'
+	</select>
+
+	<!--根据部门id查询部门条数-->
+    <select id="selectCountByDepartmentId" parameterType="com.yq.shop.pojo.Department">
+        select count(*) from `s_department`
+        <if test="departmentId != null">where `department_id`=#{departmentId}</if>
+    </select>
+
+</mapper>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yq.shop.mapper.TaskMapper">
+    <resultMap id="result" type="com.yq.shop.pojo.Task">
+        <result column="task_id" property="taskId"/>
+        <result column="task_name" property="taskName"/>
+        <result column="title" property="title"/>
+        <result column="department_id" property="departmentId"/>
+        <result column="user_account" property="userAccount"/>
+        <result column="task_description" property="taskDescription"/>
+        <result column="task_share" property="taskShare"/>
+        <result column="task_remind" property="taskRemind"/>
+        <result column="create_time" property="createTime"/>
+        <result column="finish_time" property="finishTime"/>
+        <result column="task_state" property="taskState"/>
+    </resultMap>
+
+
+    <!-- 保存任务 -->
+    <insert id="add" parameterType="com.yq.shop.pojo.Task">
+        insert into
+        `s_task`
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="taskId!=null  ">`task_id`,</if>
+            <if test="taskName!=null and taskName!='' ">`task_name`,</if>
+            <if test="title!=null and title!='' ">`title`,</if>
+            <if test="taskDescription!=null and taskDescription!='' ">`task_description`,</if>
+            <if test="departmentId!=null and departmentId!='' ">`department_id`,</if>
+            <if test="userAccount!=null and userAccount!='' ">`user_account`,</if>
+            <if test="taskRemind!=null ">`task_remind`,</if>
+            <if test="taskState!=null ">`task_state`,</if>
+            <if test="finishTime!=null">`finish_time`,</if>
+            <if test="createTime!=null ">`create_time`,</if>
+        </trim>
+        values
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="taskId!=null  ">#{taskId},</if>
+            <if test="taskName!=null and taskName!='' ">#{taskName},</if>
+            <if test="title!=null and title!='' ">#{title},</if>
+            <if test="taskDescription!=null and taskDescription!='' ">#{taskDescription},</if>
+            <if test="departmentId!=null and departmentId!='' ">#{departmentId},</if>
+            <if test="userAccount!=null and userAccount!='' ">#{userAccount},</if>
+            <if test="taskRemind!=null ">#{taskRemind},</if>
+            <if test="taskState!=null ">#{taskState},</if>
+            <if test="finishTime!=null">#{finishTime},</if>
+            <if test="createTime!=null ">#{createTime},</if>
+        </trim>
+    </insert>
+    <!--更新任务 -->
+    <update id="updateById" parameterType="com.yq.shop.pojo.Task">
+        update `s_task`
+        <set>
+            <if test="taskName!=null and taskName!='' ">`task_name` = #{taskName},</if>
+            <if test="title!=null and title!='' ">`title` = #{title},</if>
+            <if test="taskDescription!=null and taskDescription!='' ">`task_description` = #{taskDescription},</if>
+            <if test="taskDepartment!=null and taskDepartment!='' ">`task_department` = #{taskDepartment},</if>
+            <if test="departmentId!=null and departmentId!='' ">`department_id` = #{departmentId},</if>
+            <if test="userAccount!=null and userAccount!='' ">`user_account` = #{userAccount},</if>
+            <if test="taskRemind!=null ">`task_remind` = #{taskRemind},</if>
+            <if test="taskState!=null ">`task_state` = #{taskState},</if>
+            <if test="finishTime!=null">`finish_time` =#{finishTime},</if>
+            <if test="createTime!=null ">`create_time`=#{createTime},</if>
+        </set>
+        <trim prefix="where" prefixOverrides="and">
+            <if test="taskId!=null ">`task_id` = #{taskId}</if>
+            and `task_state` = 1
+        </trim>
+
+    </update>
+    <!--根据用户查询task -->
+    <select id="selectByUser" parameterType="com.yq.shop.pojo.Task"
+            resultMap="result">
+        select
+        `task_id`,`task_name`,`title`,`task_description`,`department_id`,`user_account`,`task_remind`,`create_time`,`finish_time`,`task_state`
+        from
+        `s_task`
+        <trim prefix="where" prefixOverrides="and">
+            <if test=" userAccount!=null and userAccount!='' ">`user_account` = #{userAccount}</if>
+            and `task_state` = 1
+        </trim>
+
+    </select>
+    <!--根据部门查询task  -->
+    <select id="selectByDepartment" parameterType="com.yq.shop.pojo.Task"
+            resultMap="result">
+        select
+        `task_id`,`task_name`,`title`,`task_description`,`department_id`,`user_account`,`task_remind`,`create_time`,`finish_time`,`task_state`
+        from
+        `s_task`
+        <trim prefix="where" prefixOverrides="and">
+            <if test=" departmentId!=null and departmentId!=''">`department_id` = #{departmentId}</if>
+            <if test="userAccount != null and userAccount != ''">and `user_account`= #{userAccount}</if>
+            and `task_state` = 1
+        </trim>
+    </select>
+
+    <!-- 查询task -->
+    <select id="selectAll" parameterType="com.yq.shop.pojo.Task"
+            resultMap="result">
+		select
+		`task_id`,`task_name`,`title`,`task_description`,`department_id`,`user_account`,`task_remind`,`create_time`,`finish_time`,`task_state`
+		from
+		`s_task`
+	</select>
+
+
+</mapper>
