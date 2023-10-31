@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yq.luckdraw.mapper.PrizeMapper">
+	<resultMap id="result" type="com.yq.luckdraw.pojo.dto.PrizeDto">
+		<result column="prize_id" property="prizeId" />
+		<result column="prize_name" property="prizeName" />
+		<result column="prize_url" property="prizeUrl" />
+		<result column="prize_type" property="prizeType" />
+		<result column="prize_status" property="prizeStatus" />
+		<result column="position" property="position" />
+		<result column="prize_phase" property="prizePhase" />
+		<result column="create_time" property="createTime" />
+		<result column="update_time" property="updateTime" />
+	</resultMap>
+
+	<!--分页查询 -->
+	<select id="selectPager"
+			resultMap="result">
+		select
+		`prize_id`,`prize_name`,`prize_url`,`prize_type`,`prize_status`,`position`,`prize_phase`,`create_time`,`update_time`
+		from
+		`luck_draw_prize`
+		limit #{page},#{size}
+	</select>
+	<!--查询User表总条数 -->
+	<select id="selectCountAll" resultType="long">
+		select count(1) from `luck_draw_prize`
+	</select>
+
+	<!--根据奖品id修改-->
+	<update id="updateByPrizeId"
+			parameterType="java.lang.Long">
+		update `luck_draw_prize`
+		<set>
+			<if test="prizeName!=null and prizeName!='' ">`prize_name` = #{prizeName},</if>
+			<if test="prizeUrl!=null and prizeUrl!='' ">`prize_url` = #{prizeUrl},</if>
+			<if test="prizeType!=null and prizeType!='' ">`prize_type`= #{prizeType},</if>
+			<if test="prizeStatus!=null and prizeStatus!='' ">`prize_status` = #{prizeStatus},</if>
+			<if test="position!=null and position!=''  ">`position`= #{position},</if>
+			<if test="prizePhase!=null and prizePhase!='' ">`prize_phase` = #{prizePhase},</if>
+			<if test="createTime!=null ">`create_time` = #{createTime},</if>
+			<if test="updateTime!=null "> `update_time` = #{updateTime},</if>
+		</set>
+		<trim prefix = "where" prefixOverrides = "and">
+			<if test="prizeId!=null and prizeId!='' ">`prize_id` = #{prizeId}</if>
+		</trim >
+	</update>
+
+	<!--根据奖品名称查询 -->
+	<select id="selectByPrizeName" parameterType="java.lang.String"
+			resultMap="result">
+		select
+		`prize_id`,`prize_name`,`prize_url`,`prize_type`,`prize_status`,`position`,`prize_phase`,`create_time`,`update_time`
+		from
+		`luck_draw_prize`
+		<trim prefix = "where" prefixOverrides = "and">
+			<if test="prizeName!=null and prizeName!='' ">`prize_name` = #{prizeName}</if>
+		</trim>
+	</select>
+
+	<!-- 添加奖品 -->
+	<insert id="addPrize" parameterType="com.yq.luckdraw.pojo.dto.PrizeDto" useGeneratedKeys="true" keyProperty="prizeId">
+		insert into
+		`luck_draw_prize`
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="prizeId!=null and prizeId!='' ">`prize_id`,</if>
+			<if test="prizeName!=null and prizeName!='' ">`prize_name`,</if>
+			<if test="prizeUrl!=null and prizeUrl!='' ">`prize_url`,</if>
+			<if test="prizeType!=null and prizeType!='' ">`prize_type`,</if>
+			<if test="prizeStatus!=null and prizeStatus!='' ">`prize_status`,</if>
+			<if test="position!=null and position!=''  ">`position`,</if>
+			<if test="prizePhase!=null and prizePhase!='' ">`prize_phase`,</if>
+			<if test="createTime!=null ">`create_time`,</if>
+			<if test="updateTime!=null "> `update_time`,</if>
+		</trim>
+		values
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="prizeId!=null and prizeId!='' ">#{prizeId},</if>
+			<if test="prizeName!=null and prizeName!='' ">#{prizeName},</if>
+			<if test="prizeUrl!=null and prizeUrl!='' ">#{prizeUrl},</if>
+			<if test="prizeType!=null and prizeType!='' ">#{prizeType},</if>
+			<if test="prizeStatus!=null and prizeStatus!='' ">#{prizeStatus},</if>
+			<if test="position!=null and position!=''  "> #{position},</if>
+			<if test="prizePhase!=null and prizePhase!='' ">  #{prizePhase},</if>
+			<if test="createTime!=null ">#{createTime},</if>
+			<if test="updateTime!=null "> #{updateTime},</if>
+		</trim>
+	</insert>
+
+	<!--删除奖品	-->
+	<delete id = "deleteByPrizeId">
+		delete from
+		`luck_draw_prize`
+		<trim prefix = "where">
+			<if test="array != null and array.length > 0 ">`prize_id`  in
+				<foreach collection="array" item="id" index="index" open="(" close=")" separator=","> #{id}
+				</foreach>
+			</if>
+		</trim>
+	</delete>
+
+
+	<!--模糊匹配user -->
+	<select id="selectLikeMatching" parameterType="com.yq.luckdraw.pojo.dto.PrizeDto"
+			resultMap="result">
+		select
+		`prize_id`,`prize_name`,`prize_url`,`prize_type`,`prize_status`,`position`,`prize_phase`,`create_time`,`update_time`
+		from
+		`luck_draw_prize`
+		<trim prefix = "where" prefixOverrides = "and">
+			<if test="prizeName!=null and prizeName!='' ">`prize_name` like '%${prizeName}%' </if>
+			<if test="prizeType!=null and prizeType!='' "> and `prize_type` = #{prizeType} </if>
+		</trim>
+	</select>
+
+
+	<!--查询全部 -->
+	<select id="selectAll"
+			resultMap="result">
+		select
+		`prize_id`,`prize_name`,`prize_url`,`prize_type`,`prize_status`,`position`,`prize_phase`,`create_time`,`update_time`
+		from
+		`luck_draw_prize`
+	</select>
+</mapper>

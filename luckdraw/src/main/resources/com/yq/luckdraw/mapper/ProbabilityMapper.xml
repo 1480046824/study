@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yq.luckdraw.mapper.ProbabilityMapper">
+	<resultMap id="result" type="com.yq.luckdraw.pojo.Probability">
+		<result column="probability_id" property="probabilityId" />
+		<result column="prize_id" property="prizeId" />
+		<result column="prize_phase" property="prizePhase" />
+		<result column="probability" property="probability" />
+		<result column="prize_day_max_times" property="prizeDayMaxTimes" />
+		<result column="user_prize_month_max_times" property="userPrizeMonthMaxTimes" />
+		<result column="create_time" property="createTime" />
+		<result column="update_time" property="updateTime" />
+	</resultMap>
+
+	<!--根据id查询user -->
+	<select id="selectByPrizeId" parameterType="java.lang.Long"
+			resultMap="result">
+		select
+		`probability_id`,`prize_id`,`prize_phase`,`probability`,`prize_day_max_times`,`user_prize_month_max_times`,`create_time`,`update_time`
+		from
+		`luck_draw_probability`
+		<trim prefix = "where" prefixOverrides = "and">
+			<if test="prizeId != null"> `prize_id` = #{prizeId}</if>
+		</trim>
+	</select>
+
+	<!--根据奖品id和用户类别修改-->
+	<update id="updateByPrizeIdAndUserCateory"
+			parameterType="com.yq.luckdraw.pojo.dto.PrizeDto">
+		update `luck_draw_probability`
+		<set>
+			<if test="probabilityId!=null and probabilityId!='' ">`probability_id` = #{probabilityId},</if>
+			<if test="prizePhase!=null and prizePhase!='' ">`prize_phase` = #{prizePhase},</if>
+			<if test="probability!=null and probability!='' ">`probability` = #{probability},</if>
+			<if test="prizeDayMaxTimes!=null and prizeDayMaxTimes!='' ">`prize_day_max_times`= #{prizeDayMaxTimes},</if>
+			<if test="userPrizeMonthMaxTimes!=null and userPrizeMonthMaxTimes!='' ">`user_prize_month_max_times` = #{userPrizeMonthMaxTimes},</if>
+			<if test="createTime!=null ">`create_time`= #{createTime},</if>
+			<if test="updateTime!=null ">`update_time` = #{updateTime},</if>
+		</set>
+		<trim prefix = "where" prefixOverrides = "and">
+			<if test="prizeId!=null and prizeId!='' ">and `prize_id` = #{prizeId}</if>
+			<if test="userCategory!=null and userCategory!='' ">and `user_category` = #{userCategory}</if>
+		</trim >
+	</update>
+
+
+	<!-- 添加奖品概率-->
+	<insert id="addProbability" parameterType="com.yq.luckdraw.pojo.dto.PrizeDto">
+		insert into
+		`luck_draw_probability`
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="probabilityId!=null and probabilityId!='' ">`probability_id`,</if>
+			<if test="prizeId!=null and prizeId!='' ">`prize_id`,</if>
+			<if test="prizePhase!=null and prizePhase!='' ">`prize_phase`,</if>
+			<if test="userCategory!=null and userCategory!='' ">`user_category`,</if>
+			<if test="probability!=null and probability!='' ">`probability`,</if>
+			<if test="prizeDayMaxTimes!=null and prizeDayMaxTimes!='' ">`prize_day_max_times`,</if>
+			<if test="userPrizeMonthMaxTimes!=null and userPrizeMonthMaxTimes!='' ">`user_prize_month_max_times`,</if>
+			<if test="createTime!=null ">`create_time`,</if>
+			<if test="updateTime!=null ">`update_time`,</if>
+		</trim>
+		values
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="probabilityId!=null and probabilityId!='' ">#{probabilityId},</if>
+			<if test="prizeId!=null and prizeId!='' ">#{prizeId},</if>
+			<if test="prizePhase!=null and prizePhase!='' "> #{prizePhase},</if>
+			<if test="userCategory!=null and userCategory!='' "> #{userCategory},</if>
+			<if test="probability!=null and probability!='' ">#{probability},</if>
+			<if test="prizeDayMaxTimes!=null and prizeDayMaxTimes!='' ">#{prizeDayMaxTimes},</if>
+			<if test="userPrizeMonthMaxTimes!=null and userPrizeMonthMaxTimes!='' "> #{userPrizeMonthMaxTimes},</if>
+			<if test="createTime!=null ">#{createTime},</if>
+			<if test="updateTime!=null ">#{updateTime},</if>
+		</trim>
+	</insert>
+
+	<!--删除奖品概率	-->
+	<delete id = "deleteByPrizeId" >
+		delete from
+		`luck_draw_probability`
+		<trim prefix = "where">
+			<if test="array != null and array.length > 0 ">`prize_id`  in
+				<foreach collection="array" item="id" index="index" open="(" close=")" separator=","> #{id}
+				</foreach>
+			</if>
+		</trim>
+	</delete>
+
+	<!--根据人员类别和奖品id查找 -->
+	<select id="selectByPrizeIdAndUserCategory" parameterType="com.yq.luckdraw.pojo.dto.PrizeDto"
+			resultMap="result">
+		select
+		`probability_id`,`prize_id`,`prize_phase`,`probability`,`prize_day_max_times`,`user_prize_month_max_times`,`create_time`,`update_time`
+		from
+		`luck_draw_probability`
+		<trim prefix = "where" prefixOverrides = "and">
+			<if test="prizeId != null"> `prize_id` = #{prizeId}</if>
+			<if test="userCategory != null and userCategory != '' ">and  `user_category` = #{userCategory}</if>
+		</trim>
+	</select>
+</mapper>
