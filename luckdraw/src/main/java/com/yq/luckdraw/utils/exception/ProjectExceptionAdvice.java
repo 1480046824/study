@@ -35,6 +35,7 @@ public class ProjectExceptionAdvice {
         for (FieldError fieldError : fieldErrors) {
             list.append(fieldError.getDefaultMessage()+";");
         }
+        log.info("数据校验异常(MethodArgumentNotValidException): {}",list.toString());
         return Result.fail(list.toString());
     }
     @ExceptionHandler(ConstraintViolationException.class)
@@ -42,7 +43,7 @@ public class ProjectExceptionAdvice {
 
         Set<ConstraintViolation<?>> violations = e.getConstraintViolations();
         String message = violations.stream().map(ConstraintViolation::getMessage).collect(Collectors.joining(";"));
-        log.debug("全局异常捕获ConstraintViolationException：{}",message);
+        log.info("数据校验异常(ConstraintViolationException)：{}",message);
         return Result.fail(message);
     }
 
@@ -53,7 +54,7 @@ public class ProjectExceptionAdvice {
      */
     @ExceptionHandler(UnauthorizedException.class)
     public Result exception(UnauthorizedException e){
-        log.debug("{}",e.getStackTrace());
+        log.info("权限异常：{}",e.getStackTrace());
         return Result.fail(e.getMessage());
     }
 
@@ -62,7 +63,7 @@ public class ProjectExceptionAdvice {
      */
     @ExceptionHandler(BusinessException.class)
     public Result exception(BusinessException e){
-        log.debug("业务异常：{}",e.getStackTrace());
+        log.info("业务异常：{}",e.getStackTrace());
         return Result.fail(e.getMessage());
     }
 
@@ -73,7 +74,7 @@ public class ProjectExceptionAdvice {
 //     */
 //    @ExceptionHandler(RuntimeException.class)
 //    public Result exception(RuntimeException e){
-//        log.debug("未知异常：{}",e.getStackTrace());
-//        return Result.fail("系统异常，清稍后再试",e.getCause());
+//        log.info("未知异常：{}",e.getStackTrace());
+//        return Result.fail("系统异常，请稍后再试");
 //    }
 }

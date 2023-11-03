@@ -5,7 +5,6 @@ import com.yq.luckdraw.service.PrizeService;
 import com.yq.luckdraw.utils.Result;
 import com.yq.luckdraw.utils.valid.group.AddGroup;
 import com.yq.luckdraw.utils.valid.group.UpdateGroup;
-import io.swagger.annotations.Api;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
@@ -22,7 +21,6 @@ import javax.validation.constraints.NotNull;
  */
 @RestController
 @RequestMapping("/prize")
-@Api(value = "奖品接口类", tags = "抽奖")
 @Validated
 public class PrizeController {
     @Autowired

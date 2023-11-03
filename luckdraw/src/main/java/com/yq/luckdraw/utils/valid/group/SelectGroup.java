@@ -33,6 +33,7 @@ public interface SelectGroup {
 
     /**
      *<P>检验类别：
+     * com.yq.luckdraw.controller.UserController#luckDraw(com.yq.luckdraw.pojo.User)
      * </P>
      */
     @GroupSequence(value = {

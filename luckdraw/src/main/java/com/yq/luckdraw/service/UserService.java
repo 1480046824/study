@@ -1,6 +1,9 @@
 package com.yq.luckdraw.service;
 
+import com.yq.luckdraw.pojo.Prize;
 import com.yq.luckdraw.pojo.User;
+
+import javax.servlet.http.HttpServletRequest;
 
 /**
  * @Classname UserService
@@ -14,5 +17,19 @@ public interface UserService {
      * @param user 用户类
      * @return 返回true则登录成功，返回false则登录失败
      */
-    boolean login(User user);
+    boolean login(User user, HttpServletRequest request);
+
+    /**
+     * 用户更新
+     * @param user 用户对象
+     * @return 返回true则用户更新成功，返回false则用户更新失败
+     */
+    boolean updateByUserAccount(User user);
+
+    /**
+     * 用户抽奖
+     * @param user 用户对象
+     * @return 返回奖品对象
+     */
+    Prize luckDraw(User user);
 }

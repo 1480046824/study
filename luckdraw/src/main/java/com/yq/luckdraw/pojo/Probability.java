@@ -2,7 +2,7 @@ package com.yq.luckdraw.pojo;
 
 import lombok.Data;
 
-import java.sql.Timestamp;
+import java.time.LocalDateTime;
 
 /**
  * @Classname Probability
@@ -43,9 +43,9 @@ public class Probability {
     /**
      * 创建日期
      */
-    private Timestamp createTime;
+    private LocalDateTime createTime;
     /**
      * 修改日期
      */
-    private Timestamp updateTime;
+    private LocalDateTime updateTime;
 }

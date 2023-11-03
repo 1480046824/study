@@ -6,7 +6,7 @@ import lombok.Data;
 
 import javax.validation.constraints.NotBlank;
 import javax.validation.constraints.NotNull;
-import java.sql.Timestamp;
+import java.time.LocalDateTime;
 
 /**
  * @Classname Prize
@@ -60,10 +60,10 @@ public class Prize {
     /**
      * 创建日期
      */
-    private Timestamp createTime;
+    private LocalDateTime createTime;
     /**
      * 修改日期
      */
-    private Timestamp updateTime;
+    private LocalDateTime updateTime;
 
 }

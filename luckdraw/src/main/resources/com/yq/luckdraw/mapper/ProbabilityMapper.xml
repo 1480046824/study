@@ -99,4 +99,16 @@
 			<if test="userCategory != null and userCategory != '' ">and  `user_category` = #{userCategory}</if>
 		</trim>
 	</select>
+
+	<!--根据人员类别和奖品id查找 -->
+	<select id="selectByUserCategory" parameterType="com.yq.luckdraw.pojo.dto.PrizeDto"
+			resultMap="result">
+		select
+		`probability_id`,`prize_id`,`prize_phase`,`probability`,`prize_day_max_times`,`user_prize_month_max_times`,`create_time`,`update_time`
+		from
+		`luck_draw_probability`
+		<trim prefix = "where" prefixOverrides = "and">
+			<if test="userCategory != null and userCategory != '' ">and  `user_category` = #{userCategory}</if>
+		</trim>
+	</select>
 </mapper>

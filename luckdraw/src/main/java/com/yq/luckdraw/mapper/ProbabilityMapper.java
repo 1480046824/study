@@ -48,4 +48,11 @@ public interface ProbabilityMapper {
      * @return 返回奖品概率对象
      */
     Probability selectByPrizeIdAndUserCategory(PrizeDto prizeDto);
+
+    /**
+     *根据人员类别查找
+     * @param prizeDto 奖品dto对象
+     * @return 返回奖品概率对象
+     */
+    List<Probability> selectByUserCategory(PrizeDto prizeDto);
 }

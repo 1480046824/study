@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yq.luckdraw.mapper.RecordMapper">
+	<resultMap id="result" type="com.yq.luckdraw.pojo.Record">
+		<result column="record_id" property="recordId" />
+		<result column="user_id" property="userId" />
+		<result column="member_mobile" property="memberMobile" />
+		<result column="prize_id" property="prizeId" />
+		<result column="result" property="result" />
+		<result column="daily" property="daily" />
+		<result column="create_time" property="createTime" />
+		<result column="update_time" property="updateTime" />
+	</resultMap>
+
+	<!-- 保存user -->
+	<insert id="addRecord" parameterType="com.yq.luckdraw.pojo.Record">
+		insert into
+		`luck_draw_record`
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="recordId!=null and recordId!='' ">`record_id`,</if>
+			<if test="userId!=null and userId!='' ">`user_id`,</if>
+			<if test="memberMobile!=null and memberMobile!='' ">`member_mobile`,</if>
+			<if test="prizeId!=null and prizeId!='' ">`prize_id`,</if>
+			<if test="result!=null and result!='' ">`result`,</if>
+			<if test="daily!=null ">`daily`,</if>
+			<if test="createTime!=null ">`create_time`,</if>
+			<if test="updateTime!=null ">`update_time`,</if>
+		</trim>
+		values
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="recordId!=null and recordId!='' ">#{recordId},</if>
+			<if test="userId!=null and userId!='' ">#{userId},</if>
+			<if test="memberMobile!=null and memberMobile!='' ">#{memberMobile},</if>
+			<if test="prizeId!=null and prizeId!='' ">#{prizeId},</if>
+			<if test="result!=null and result!='' ">#{result},</if>
+			<if test="daily!=null  ">#{daily},</if>
+			<if test="createTime!=null ">#{createTime},</if>
+			<if test="updateTime!=null  ">#{updateTime},</if>
+		</trim>
+	</insert>
+</mapper>

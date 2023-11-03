@@ -25,4 +25,11 @@ public interface UserMapper {
      * @return 返回p_user表条数改变
      */
     int addUser(User user);
+
+    /**
+     * 根据用户账号更新
+     * @param user 用户对象
+     * @return 返回p_user表条数改变
+     */
+    int updateByUserAccount(User user);
 }

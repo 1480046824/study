@@ -3,7 +3,7 @@
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
 <mapper namespace="com.yq.luckdraw.mapper.UserMapper">
-	<resultMap id="result" type="com.yq.shop.pojo.dto.UserDto">
+	<resultMap id="result" type="com.yq.luckdraw.pojo.User">
 		<result column="user_id" property="userId" />
 		<result column="user_account" property="userAccount" />
 		<result column="user_name" property="userName" />
@@ -16,7 +16,7 @@
 
 
 	<!-- 保存user -->
-	<insert id="save" parameterType="com.yq.shop.pojo.User">
+	<insert id="addUser" parameterType="com.yq.luckdraw.pojo.User">
 		insert into
 		`p_user`
 		<trim prefix="(" suffix=")" suffixOverrides=",">
@@ -48,139 +48,35 @@
 
 
 	<!--根据账号查询user "select * from `user` where `account` = #{account}" -->
-	<select id="selectByAccount" parameterType="java.lang.String"
+	<select id="selectByAccount" parameterType="com.yq.luckdraw.pojo.User"
 		resultMap="result">
 		select
-		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`,`identity_card`,`criminal_record`,`entry_date`,`bank_card_number`
+		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`
 		from
-		`s_user`
+		`p_user`
 		where
 		`user_account` = #{userAccount};
 	</select>
 
-	<!--根据id查询user -->
-	<select id="selectById" parameterType="java.lang.Long"
-		resultMap="result">
-		select
-		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`,`identity_card`,`criminal_record`,`entry_date`,`bank_card_number`
-		from
-		`s_user`
-		where
-		`user_id` = #{id};
-	</select>
-
-	<!--根据userName查询user -->
-	<select id="selectByUserName" parameterType="java.lang.String"
-		resultMap="result">
-		select
-		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`,`identity_card`,`criminal_record`,`entry_date`,`bank_card_number`
-		from
-		`s_user`
-		where
-		`user_name` = #{userName};
-	</select>
-
-	<!--分页查询 -->
-	<select id="findUserByPage"
-		resultMap="result">
-		select
-		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`,`identity_card`,`criminal_record`,`entry_date`,`bank_card_number`
-		from
-		`s_user`
-		limit #{page},#{size}
-	</select>
-	<!--查询User表总条数 -->
-	<select id="findUserCount" resultType="long">
-		select count(1) from `s_user`
-	</select>
-
-	<!--更新信息根据id "update `user` set user_image = #{userImage},nickname = #{nickname},device_number
-		= #{deviceNumber},ip_addr = #{ipAddr},password = #{password} , iphone_num
-		= #{iphoneNum} where user_id = #{userId}" -->
+      <!--更新信息-->
 	<update id="updateByUserAccount"
-		parameterType="com.yq.shop.pojo.User">
-		update `s_user`
+		parameterType="com.yq.luckdraw.pojo.User">
+		update `p_user`
 		<set>
-		    <if test="email!=null and email!='' ">`email` = #{email},</if>
-		    <if test="userName!=null and userName!='' ">`user_name` = #{userName},</if>
-			<if test="userImage!=null and userImage!='' ">`user_image` = #{userImage},</if>
-			<if test="userCategory!=null and userCategory!='' ">`user_category` = #{userCategory},</if>
-			<if test="deviceNumber!=null and deviceNumber!='' ">`device_number`= #{deviceNumber},</if>
-			<if test="ipAddr!=null and ipAddr!='' ">`ip_addr` = #{ipAddr},</if>
-			<if test="password!=null and password!='' ">password = #{password},</if>
-			<if test="iphoneNum!=null and iphoneNum != ''.toString() ">`iphone_num` = #{iphoneNum},</if>
-			<if test="bankCardNumber!=null and bankCardNumber!='' ">`bank_card_number` = #{bankCardNumber},</if>
-			<if test="entryDate!=null ">`entry_date` = #{entryDate},</if>
-			<if test="identityCard!=null and identityCard!='' "> `identity_card` = #{identityCard},</if>
-			<if test="criminalRecord !=null ">`criminal_record` = #{criminalRecord},</if>
+		    <if test="userId!=null and userId!='' ">`user_id` = #{userId},</if>
+            <if test="userName!=null and userName!='' ">`user_name` = #{userName},</if>
+            <if test="deviceNumber!=null and deviceNumber!='' ">`device_number` = #{deviceNumber},</if>
+            <if test="ipAddr!=null and ipAddr!='' ">`ip_addr` = #{ipAddr},</if>
+            <if test="email!=null and email!='' ">`email` = #{email},</if>
+            <if test="password!=null and password!='' ">`password` = #{password},</if>
+            <if test="iphoneNum!=null and iphoneNum!=''.toString() ">`iphone_num` = #{iphoneNum},</if>
+            <if test="userCategory!=null and userCategory!='' ">`user_category` = #{userCategory},</if>
+            <if test="userImage!=null and userImage!='' ">`user_image` = #{userImage},</if>
 		</set>
 		<trim prefix = "where" prefixOverrides = "and">
 			 `user_account` = #{userAccount};
 		</trim >
 
-	</update>
-
-	<!--模糊匹配user -->
-    	<select id="selectLikeMatching" parameterType="com.yq.shop.pojo.User"
-    		resultMap="result">
-    		select
-    		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`,`identity_card`,`criminal_record`,`entry_date`,`bank_card_number`
-    		from
-    		`s_user`
-    		<trim prefix = "where" prefixOverrides = "and">
-    		    <if test="userName!=null and userName!='' ">`user_name` like '%${userName}%' </if>
-                <if test="userAccount!=null and userAccount!='' "> and `user_account` = #{userAccount} </if>
-                <if test="userCategory!=null and userCategory!='' ">and `user_category` = #{userCategory}</if>
-            </trim>
-    	</select>
-    	<!--删除用户	-->
-        <delete id = "deleteByIds" >
-            delete from
-                `s_user`
-            <trim prefix = "where">
-                <if test="ids != null and ids.length > 0 ">`user_id`  in
-                    <foreach collection="ids" item="id" index="index" open="(" close=")" separator=","> #{id}
-                   </foreach>
-                </if>
-            </trim>
-        </delete>
-        <!--根据id查询user -->
-        	<select id="selectByIds"
-        		resultMap="result">
-        		select
-        		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`,`identity_card`,`criminal_record`,`entry_date`,`bank_card_number`
-        		from
-        		`s_user`
-        		<trim prefix = "where">
-                    <if test="array != null and array.length > 0 ">`user_id`  in
-                        <foreach collection="array" item="id" index="index" open="(" close=")" separator=","> #{id}
-                       </foreach>
-                    </if>
-                </trim>
-        	</select>
-
-
-    <update id="updateById"
-		parameterType="com.yq.shop.pojo.User">
-		update `s_user`
-		<set>
-		    <if test="userAccount!=null and userAccount!='' ">`user_account` = #{userAccount},</if>
-		    <if test="email!=null and email!='' ">`email` = #{email},</if>
-		    <if test="userName!=null and userName!='' ">`user_name` = #{userName},</if>
-			<if test="userImage!=null and userImage!='' ">`user_image` = #{userImage},</if>
-			<if test="userCategory!=null and userCategory!='' ">`user_category` = #{userCategory},</if>
-			<if test="deviceNumber!=null and deviceNumber!='' ">`device_number`= #{deviceNumber},</if>
-			<if test="ipAddr!=null and ipAddr!='' ">`ip_addr` = #{ipAddr},</if>
-			<if test="password!=null and password!='' ">password = #{password},</if>
-			<if test="iphoneNum!=null and iphoneNum != ''.toString() ">`iphone_num` = #{iphoneNum},</if>
-			<if test="bankCardNumber!=null and bankCardNumber!='' ">`bank_card_number` = #{bankCardNumber},</if>
-			<if test="entryDate!=null ">`entry_date` = #{entryDate},</if>
-			<if test="identityCard!=null and identityCard!='' "> `identity_card` = #{identityCard},</if>
-			<if test="criminalRecord !=null ">`criminal_record` = #{criminalRecord},</if>
-		</set>
-		<trim prefix = "where" prefixOverrides = "and">
-			 `user_id` = #{userId};
-		</trim >
 	</update>
 
 </mapper>

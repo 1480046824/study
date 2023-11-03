@@ -1,9 +1,11 @@
 package com.yq.luckdraw.pojo;
 
+import lombok.AllArgsConstructor;
 import lombok.Data;
+import lombok.NoArgsConstructor;
 
-import java.sql.Date;
 import java.sql.Timestamp;
+import java.time.LocalDateTime;
 
 /**
  * @Classname Record
@@ -12,6 +14,8 @@ import java.sql.Timestamp;
  * @Created by Administrator
  */
 @Data
+@AllArgsConstructor
+@NoArgsConstructor
 public class Record {
     /**
      * 奖品记录id
@@ -35,19 +39,22 @@ public class Record {
      */
     private Integer result;
     /**
-     * 中奖月份
-     */
-    private String month;
-    /**
      * 中奖日期（不包括时间）
      */
-    private Date daily;
+    private Timestamp daily;
     /**
      * 创建日期
      */
-    private Timestamp createTime;
+    private LocalDateTime createTime;
     /**
      * 修改日期
      */
-    private Timestamp updateTime;
+    private LocalDateTime updateTime;
+
+    public Record(Long userId, String memberMobile, Long prizeId, Timestamp daily) {
+        this.userId = userId;
+        this.memberMobile = memberMobile;
+        this.prizeId = prizeId;
+        this.daily = daily;
+    }
 }

@@ -9,6 +9,9 @@ spring:
     pathmatch:
       matching-strategy: ant_path_matcher
 
+  main:
+    allow-circular-references: true
+
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
     url: jdbc:mysql://localhost:3306/prize_sys?useUnicode=true&characterEncoding=utf-8&serverTimezone=UTC&zeroDateTimeBehavior=convertToNull
@@ -16,6 +19,31 @@ spring:
     password: 1023942420
     type: com.alibaba.druid.pool.DruidDataSource
 
+  rabbitmq:
+    username: guest
+    password: guest
+    host: localhost
+    port: 5672
+    publisher-confirm-type: correlated
+    publisher-returns: true
+    template:
+      mandatory: true
+    listener:
+      simple:
+        prefetch: 1
+        acknowledge-mode: auto
+        retry:
+          enabled: true
+          initial-interval: 1000
+          multiplier: 1
+          max-attempts: 3
+          stateless: true
+
+
 mybatis-plus:
   configuration:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+common:
+  path:  "\\image\\user\\"
+

@@ -124,4 +124,16 @@
 		from
 		`luck_draw_prize`
 	</select>
+
+	<!--根据奖品id查询 -->
+	<select id="selectByPrizeId" parameterType="java.lang.Long"
+			resultMap="result">
+		select
+		`prize_id`,`prize_name`,`prize_url`,`prize_type`,`prize_status`,`position`,`prize_phase`,`create_time`,`update_time`
+		from
+		`luck_draw_prize`
+		<trim prefix = "where" prefixOverrides = "and">
+			<if test="prizeId!=null and prizeId!='' ">`prize_id` = #{prizeId}</if>
+		</trim>
+	</select>
 </mapper>

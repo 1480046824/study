@@ -8,6 +8,7 @@ import com.yq.luckdraw.pojo.Probability;
 import com.yq.luckdraw.pojo.dto.PrizeDto;
 import com.yq.luckdraw.service.PrizeService;
 import com.yq.luckdraw.utils.exception.BusinessException;
+import com.yq.luckdraw.utils.exception.SystemException;
 import org.springframework.beans.BeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -25,6 +26,12 @@ import java.util.List;
 @Service
 @Transactional
 public class PrizeServiceImpl implements PrizeService {
+    public  static final String RED_PACKAGE_PRIZE = "RedPackageSendPrizeProcessor";
+    public  static final String POINT_PRIZE = "PointSendPrizeProcessor";
+    public  static final String TRIAL_FEE_PRIZE = "TrialFeeSendPrizeProcessor";
+    public  static final String BALANCE_PRIZE = "BalanceSendPrizeProcessor";
+    public  static final String FREEBIE_PRIZE = "FreebieSendPrizeProcessor";
+
 
     @Autowired
     private PrizeMapper prizeMapper;
@@ -33,7 +40,6 @@ public class PrizeServiceImpl implements PrizeService {
 
     @Override
     public Pager<PrizeDto> selectPager(Integer page, Integer size) {
-
         //数据处理
         List<PrizeDto> result = new ArrayList<>();
         List<PrizeDto> result1 = prizeMapper.selectAll();
@@ -43,8 +49,8 @@ public class PrizeServiceImpl implements PrizeService {
             total += probabilities.size();
             for (Probability probability : probabilities) {
                 PrizeDto prizeDto1 = new PrizeDto();
-                BeanUtils.copyProperties(prizeDto,prizeDto1);
-                BeanUtils.copyProperties(probability,prizeDto1);
+                BeanUtils.copyProperties(prizeDto, prizeDto1);
+                BeanUtils.copyProperties(probability, prizeDto1);
                 result.add(prizeDto1);
             }
         }
@@ -60,35 +66,43 @@ public class PrizeServiceImpl implements PrizeService {
 
     @Override
     public boolean updatePrize(PrizeDto prizeDto) {
-        if(prizeMapper.updateByPrizeId(prizeDto)<=0){
+        if (prizeMapper.updateByPrizeId(prizeDto) <= 0) {
             throw new BusinessException("修改奖品异常");
         }
-       if(probabilityMapper.updateByPrizeIdAndUserCateory(prizeDto)<=0){
-           throw new BusinessException("修改奖品概率异常");
-       }
+        if (probabilityMapper.updateByPrizeIdAndUserCateory(prizeDto) <= 0) {
+            throw new BusinessException("修改奖品概率异常");
+        }
         return true;
     }
 
     @Override
     public boolean addPrize(PrizeDto prizeDto) {
         Prize prize = prizeMapper.selectByPrizeName(prizeDto.getPrizeName());
-        //添加奖品
-        if(prize == null){
-            prizeMapper.addPrize(prizeDto);
-        }else{
-            prizeDto.setPrizeId(prize.getPrizeId());
+        try {
+            //添加奖品
+            if (prize == null) {
+                prizeMapper.addPrize(prizeDto);
+            } else {
+                prizeDto.setPrizeId(prize.getPrizeId());
+            }
+            //添加奖品概率
+            probabilityMapper.addProbability(prizeDto);
+        } catch (Exception e) {
+            if (e.getCause().toString().contains("Duplicate entry")) {
+                throw new BusinessException("奖品名称已经被使用了或当前人员类别对应奖品概率已存在");
+            } else {
+                throw new SystemException("业务繁忙，请稍后重试");
+            }
         }
-        //添加奖品概率
-        probabilityMapper.addProbability(prizeDto);
         return true;
     }
 
     @Override
     public boolean deletePrize(long[] ids) {
-        if(prizeMapper.deleteByPrizeId(ids)<=0){
+        if (prizeMapper.deleteByPrizeId(ids) <= 0) {
             throw new BusinessException("奖品删除异常");
         }
-        if(probabilityMapper.deleteByPrizeId(ids) <=0){
+        if (probabilityMapper.deleteByPrizeId(ids) <= 0) {
             throw new BusinessException("奖品概率删除异常");
         }
         return true;
@@ -100,7 +114,7 @@ public class PrizeServiceImpl implements PrizeService {
         List<PrizeDto> result = new ArrayList<>();
         List<PrizeDto> prizeDtos = prizeMapper.selectLikeMatching(prizeDto);
         //根据人员类别模糊匹配
-        if(prizeDto.getUserCategory()!= null) {
+        if (prizeDto.getUserCategory() != null) {
             for (PrizeDto dto : prizeDtos) {
                 dto.setUserCategory(prizeDto.getUserCategory());
                 Probability probability = probabilityMapper.selectByPrizeIdAndUserCategory(dto);
@@ -110,19 +124,19 @@ public class PrizeServiceImpl implements PrizeService {
 
         for (PrizeDto dto : prizeDtos) {
             //当userCategory ！= null时 需要1对1处理数据
-            if(prizeDto.getUserCategory()!= null) {
-            dto.setUserCategory(prizeDto.getUserCategory());
-            Probability probability = probabilityMapper.selectByPrizeIdAndUserCategory(dto);
-            BeanUtils.copyProperties(probability, dto);
-            result.add(dto);
-            }else{
+            if (prizeDto.getUserCategory() != null) {
+                dto.setUserCategory(prizeDto.getUserCategory());
+                Probability probability = probabilityMapper.selectByPrizeIdAndUserCategory(dto);
+                BeanUtils.copyProperties(probability, dto);
+                result.add(dto);
+            } else {
                 //当userCategory= null时 需要1对多 处理数据
                 List<Probability> probabilities = probabilityMapper.selectByPrizeId(dto.getPrizeId());
                 for (Probability probability : probabilities) {
                     PrizeDto prizeDto1 = new PrizeDto();
-                    BeanUtils.copyProperties(dto,prizeDto1);
-                    BeanUtils.copyProperties(probability,prizeDto1);
-                    result.add( prizeDto1);
+                    BeanUtils.copyProperties(dto, prizeDto1);
+                    BeanUtils.copyProperties(probability, prizeDto1);
+                    result.add(prizeDto1);
                 }
             }
         }

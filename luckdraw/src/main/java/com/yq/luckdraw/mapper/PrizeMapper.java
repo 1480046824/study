@@ -1,5 +1,6 @@
 package com.yq.luckdraw.mapper;
 
+import com.yq.luckdraw.pojo.Prize;
 import com.yq.luckdraw.pojo.dto.PrizeDto;
 import org.apache.ibatis.annotations.Mapper;
 
@@ -68,4 +69,11 @@ public interface PrizeMapper {
      * @return 返回奖品dto对象
      */
     List<PrizeDto> selectAll();
+
+    /**
+     * 根据奖品id查询
+     * @param prizeId 奖品id
+     * @return 返回奖品对象
+     */
+    Prize selectByPrizeId(Long prizeId);
 }
