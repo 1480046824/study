@@ -1,7 +1,5 @@
 package com.yq.binarytree;
 
-import org.omg.CORBA.INTERNAL;
-
 /**
  * @Classname TreeSymmetry
  * @Description 检查二叉树是否对称
@@ -9,10 +7,18 @@ import org.omg.CORBA.INTERNAL;
  * @Created by Administrator
  */
 public class TreeSymmetry {
+    public static void main(String[] args) {
+        TreeNode<Integer> tn = new TreeNode<>(new TreeNode<>(
+                new TreeNode<>(
+                        new TreeNode<>(new TreeNode<>(2), 2, new TreeNode<>(2)), 2, null), 2, null), 5, new TreeNode<>(null, 2, new TreeNode<>(null, 2, new TreeNode<>(new TreeNode<>(2), 2, new TreeNode<>(2)))));
+        System.out.println(check(tn.left, tn.right));
+
+    }
 
     /**
-     *  检查二叉树是否对称
-     * @param left 左节点
+     * 检查二叉树是否对称
+     *
+     * @param left  左节点
      * @param right 右节点
      * @return 返回true则二叉树对称，返回false则二叉树不对称
      */
