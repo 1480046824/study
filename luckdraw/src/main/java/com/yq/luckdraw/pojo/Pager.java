@@ -4,6 +4,7 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import java.io.Serializable;
 import java.util.List;
 
 /**
@@ -13,7 +14,8 @@ import java.util.List;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
-public class Pager<T> {
+public class Pager<T>  implements Serializable {
+    private static final long serialVersionUID = -2722974856386365295L;
     private Integer page;//分页起始页
     private Integer size;//每页记录数
     private List<T> data;//返回的记录集合

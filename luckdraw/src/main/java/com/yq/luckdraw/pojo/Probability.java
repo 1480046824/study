@@ -2,6 +2,7 @@ package com.yq.luckdraw.pojo;
 
 import lombok.Data;
 
+import java.io.Serializable;
 import java.time.LocalDateTime;
 
 /**
@@ -11,7 +12,8 @@ import java.time.LocalDateTime;
  * @Created by Administrator
  */
 @Data
-public class Probability {
+public class Probability implements Serializable {
+    private static final long serialVersionUID = 909302989790458564L;
     /**
      * 奖品概率id
      */

@@ -11,6 +11,9 @@ import com.yq.luckdraw.utils.exception.BusinessException;
 import com.yq.luckdraw.utils.exception.SystemException;
 import org.springframework.beans.BeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.cache.annotation.CacheEvict;
+import org.springframework.cache.annotation.CachePut;
+import org.springframework.cache.annotation.Cacheable;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -39,6 +42,7 @@ public class PrizeServiceImpl implements PrizeService {
     private ProbabilityMapper probabilityMapper;
 
     @Override
+    @Cacheable(value = "prize",key = "'prize_selectPage'")
     public Pager<PrizeDto> selectPager(Integer page, Integer size) {
         //数据处理
         List<PrizeDto> result = new ArrayList<>();
@@ -54,7 +58,7 @@ public class PrizeServiceImpl implements PrizeService {
                 result.add(prizeDto1);
             }
         }
-        result = result.subList(((page - 1) * size), ((page) * size));
+        result =  new ArrayList<>(result.subList(((page - 1) * size), ((page) * size)));
         //构建分页参数
         Pager<PrizeDto> pager = new Pager<>();
         pager.setPage(page);
@@ -65,6 +69,8 @@ public class PrizeServiceImpl implements PrizeService {
     }
 
     @Override
+    @CachePut(value = "prize", key = "'prize_'+#prizeDto.getPrizeId()")
+    @CacheEvict(value = "prize",key = "'prize_selectPage'")
     public boolean updatePrize(PrizeDto prizeDto) {
         if (prizeMapper.updateByPrizeId(prizeDto) <= 0) {
             throw new BusinessException("修改奖品异常");
@@ -76,6 +82,8 @@ public class PrizeServiceImpl implements PrizeService {
     }
 
     @Override
+    @CachePut(value = "prize", key = "'prize_'+#prizeDto.getPrizeId()")
+    @CacheEvict(value = "prize",key = "'prize_selectPage'")
     public boolean addPrize(PrizeDto prizeDto) {
         Prize prize = prizeMapper.selectByPrizeName(prizeDto.getPrizeName());
         try {
@@ -98,6 +106,8 @@ public class PrizeServiceImpl implements PrizeService {
     }
 
     @Override
+     @CacheEvict(value = "prize",allEntries = true)
+/*    @CacheEvict(value = "prize",key = "'prize_selectPage'")*/
     public boolean deletePrize(long[] ids) {
         if (prizeMapper.deleteByPrizeId(ids) <= 0) {
             throw new BusinessException("奖品删除异常");
@@ -118,7 +128,9 @@ public class PrizeServiceImpl implements PrizeService {
             for (PrizeDto dto : prizeDtos) {
                 dto.setUserCategory(prizeDto.getUserCategory());
                 Probability probability = probabilityMapper.selectByPrizeIdAndUserCategory(dto);
-                BeanUtils.copyProperties(probability, dto);
+                if(probability != null) {
+                    BeanUtils.copyProperties(probability, dto);
+                }
             }
         }
 
@@ -127,8 +139,10 @@ public class PrizeServiceImpl implements PrizeService {
             if (prizeDto.getUserCategory() != null) {
                 dto.setUserCategory(prizeDto.getUserCategory());
                 Probability probability = probabilityMapper.selectByPrizeIdAndUserCategory(dto);
-                BeanUtils.copyProperties(probability, dto);
-                result.add(dto);
+                if(probability != null) {
+                    BeanUtils.copyProperties(probability, dto);
+                    result.add(dto);
+                }
             } else {
                 //当userCategory= null时 需要1对多 处理数据
                 List<Probability> probabilities = probabilityMapper.selectByPrizeId(dto.getPrizeId());

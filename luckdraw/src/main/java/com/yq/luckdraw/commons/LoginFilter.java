@@ -15,7 +15,7 @@ import java.io.IOException;
 /**
  * 登录拦截器
  */
-//@WebFilter(value = "/*" )
+/*@WebFilter(value = "/*" )*/
 @Slf4j
 public class LoginFilter implements Filter {
 
@@ -36,8 +36,8 @@ public class LoginFilter implements Filter {
             log.info("放行请求： {}", request.getRequestURI());
             return;
         }
-        // 设置放行的资源
-        String[] uris = new String[] {"/static/**","/backend/**","/user/register","/user/login","/user/sendMsg/"
+        //设置放行的资源
+        String[] uris = new String[] {"/static/**","/backend/**","/user/register","/user/login","/user/sendMsg/","/prize/**","/media/**"
         };
         for (String uri : uris) {
             // 如果本次请求的URI和uri一样则放行

@@ -16,7 +16,7 @@ public class RedPackageSendPrizeProcessor implements SendPrizeProcessor{
     @Override
     public void send(UserDto userDto) throws InterruptedException {
         synchronized (userDto){
-            Thread.currentThread().wait(10000);
+            userDto.wait(10000);
         }
         log.info("红包发放成功");
     }

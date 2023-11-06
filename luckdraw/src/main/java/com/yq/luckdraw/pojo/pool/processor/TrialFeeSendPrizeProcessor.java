@@ -16,7 +16,7 @@ public class TrialFeeSendPrizeProcessor implements SendPrizeProcessor{
     @Override
     public void send(UserDto userDto) throws InterruptedException {
         synchronized (userDto){
-            Thread.currentThread().wait(10000);
+            userDto.wait(10000);
         }
         log.info("体验金发放成功");
     }

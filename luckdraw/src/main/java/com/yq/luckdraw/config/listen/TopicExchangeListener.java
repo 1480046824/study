@@ -32,7 +32,7 @@ public class TopicExchangeListener {
      * @param message 奖品对象
      */
     @RabbitListener(bindings = @QueueBinding(
-            value = @Queue(name = "queue.topic.prize.give"),
+            value = @Queue(name = "queue.topic.prize.give" ,durable = "true"),
             exchange = @Exchange(name = "exchange-topic-prize-give",type = ExchangeTypes.TOPIC),
             key = {"binding.topic.prize.#"}
     ))

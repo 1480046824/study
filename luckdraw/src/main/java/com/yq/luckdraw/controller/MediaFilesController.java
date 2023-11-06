@@ -6,25 +6,30 @@ import com.yq.luckdraw.utils.ImageUtil;
 import com.yq.luckdraw.utils.Result;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.context.annotation.Lazy;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
 
 import javax.imageio.ImageIO;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
+import javax.validation.constraints.NotNull;
 import java.awt.image.BufferedImage;
 import java.io.*;
 import java.util.UUID;
 
 @RestController
 @RequestMapping("/media")
+@Validated
 public class MediaFilesController {
 
     //图片存储路径
     @Value("${common.path}")
     private String path;
     @Autowired
+    @Lazy
     private MediaFilesController mediaFilesController;
     @Autowired
     private UserMapper userMapper;
@@ -37,7 +42,7 @@ public class MediaFilesController {
      */
     @Transactional
     @PostMapping("/upload")
-    public Result upload(@RequestPart("image") MultipartFile image,
+    public Result upload(@NotNull(message = "图片不能为空") @RequestPart("image") MultipartFile image,
                          HttpServletRequest request) throws IOException {
 /*      //mio的处理流程
         //创建临时文件
@@ -67,7 +72,7 @@ public class MediaFilesController {
      * @return 返回图片字节流
      */
     @GetMapping("/download")
-    public void download(@RequestParam String fileName, HttpServletResponse response) {
+    public void download(@NotNull(message = "图片路径不能为空")@RequestParam String fileName, HttpServletResponse response) {
         if (fileName != null && !fileName.equals("")) {
             //设置文件路径
             File file = new File("E:\\idea\\idea_project\\study\\luckdraw" + path + fileName);

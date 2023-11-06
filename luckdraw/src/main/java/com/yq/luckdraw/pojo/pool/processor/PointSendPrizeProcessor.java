@@ -16,8 +16,8 @@ public class PointSendPrizeProcessor implements SendPrizeProcessor{
     @Override
     public void send(UserDto userDto) throws InterruptedException {
         synchronized (userDto){
-            Thread.currentThread().wait(10000);
+            userDto.wait(10000);
         }
-        log.info("积分发放成功");
+        log.info(userDto.getUserName()+userDto.getPrizeName()+"发放成功");
     }
 }

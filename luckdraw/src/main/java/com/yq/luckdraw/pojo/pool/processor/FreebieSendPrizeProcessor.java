@@ -16,7 +16,7 @@ public class FreebieSendPrizeProcessor implements SendPrizeProcessor{
     @Override
     public void send(UserDto userDto) throws InterruptedException {
         synchronized (userDto){
-            Thread.currentThread().wait(10000);
+            userDto.wait(10000);
         }
         log.info("优惠券发放成功");
     }

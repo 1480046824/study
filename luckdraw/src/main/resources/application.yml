@@ -19,10 +19,15 @@ spring:
     password: 1023942420
     type: com.alibaba.druid.pool.DruidDataSource
 
-  rabbitmq:
-    username: guest
-    password: guest
+  redis:
     host: localhost
+    port: 6379
+
+  rabbitmq:
+    virtual-host: /
+    username: BxSmecta
+    password: "021028bx"
+    host: 192.168.1.8
     port: 5672
     publisher-confirm-type: correlated
     publisher-returns: true
@@ -43,6 +48,9 @@ spring:
 mybatis-plus:
   configuration:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+logging:
+  config: classpath:logback.xml
 
 common:
   path:  "\\image\\user\\"

@@ -6,6 +6,7 @@ import lombok.Data;
 
 import javax.validation.constraints.NotBlank;
 import javax.validation.constraints.NotNull;
+import java.io.Serializable;
 import java.time.LocalDateTime;
 
 /**
@@ -15,7 +16,8 @@ import java.time.LocalDateTime;
  * @Created by Administrator
  */
 @Data
-public class Prize {
+public class Prize implements Serializable {
+    private static final long serialVersionUID = -6715037000622862106L;
     /**
      * 奖品id
      */
@@ -38,7 +40,6 @@ public class Prize {
     /**
      * 类型1:红包2:积分3:体验金4:4级奖品5:自定义
      */
-
     private Integer prizeType;
     /**
      * 状态:
@@ -66,4 +67,41 @@ public class Prize {
      */
     private LocalDateTime updateTime;
 
+    public Prize() {
+    }
+
+    public Prize(@NotBlank(message = "奖品名称不能为空", groups = {
+            UpdateGroup.ValidateSequence.Validate1.class,
+            AddGroup.ValidateSequence.Validate1.class,}) String prizeName, @NotBlank(message = "图片地址不能为空", groups = {
+            UpdateGroup.ValidateSequence.Validate1.class,
+            AddGroup.ValidateSequence.Validate1.class,}) String prizeUrl, Integer prizeType, boolean prizeStatus, Integer position, @NotNull(message = "奖品期数不能为空", groups = {
+            UpdateGroup.ValidateSequence.Validate1.class,
+            AddGroup.ValidateSequence.Validate1.class,}) Integer prizePhase, LocalDateTime createTime, LocalDateTime updateTime) {
+        this.prizeName = prizeName;
+        this.prizeUrl = prizeUrl;
+        this.prizeType = prizeType;
+        this.prizeStatus = prizeStatus;
+        this.position = position;
+        this.prizePhase = prizePhase;
+        this.createTime = createTime;
+        this.updateTime = updateTime;
+    }
+
+    public Prize(@NotNull(message = "奖品id不能为空", groups = {UpdateGroup.ValidateSequence.Validate1.class,}) long prizeId, @NotBlank(message = "奖品名称不能为空", groups = {
+            UpdateGroup.ValidateSequence.Validate1.class,
+            AddGroup.ValidateSequence.Validate1.class,}) String prizeName, @NotBlank(message = "图片地址不能为空", groups = {
+            UpdateGroup.ValidateSequence.Validate1.class,
+            AddGroup.ValidateSequence.Validate1.class,}) String prizeUrl, Integer prizeType, boolean prizeStatus, Integer position, @NotNull(message = "奖品期数不能为空", groups = {
+            UpdateGroup.ValidateSequence.Validate1.class,
+            AddGroup.ValidateSequence.Validate1.class,}) Integer prizePhase, LocalDateTime createTime, LocalDateTime updateTime) {
+        this.prizeId = prizeId;
+        this.prizeName = prizeName;
+        this.prizeUrl = prizeUrl;
+        this.prizeType = prizeType;
+        this.prizeStatus = prizeStatus;
+        this.position = position;
+        this.prizePhase = prizePhase;
+        this.createTime = createTime;
+        this.updateTime = updateTime;
+    }
 }

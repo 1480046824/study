@@ -6,6 +6,7 @@ import org.springframework.stereotype.Component;
 
 import java.sql.Timestamp;
 import java.time.Instant;
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.regex.Matcher;
@@ -84,6 +85,17 @@ public class DataValidate {
         return inputTimestamp.before(currentTimestamp) || inputTimestamp.equals(currentTimestamp);
     }
 
+
+    /**
+     * 校验不超过当前时间
+     *
+     * @param inputTimestamp 校验数据
+     * @return 返回true数据正确 ，返回false数据错误
+     */
+    public static boolean isValidLocalDateTime(LocalDateTime inputTimestamp) {
+        LocalDateTime now = LocalDateTime.now();
+        return inputTimestamp != null && inputTimestamp.compareTo(now) <=0;
+    }
 
     /**
      * 电话号格式校验
