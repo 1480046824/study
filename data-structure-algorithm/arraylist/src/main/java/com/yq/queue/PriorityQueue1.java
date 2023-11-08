@@ -47,7 +47,7 @@ public class PriorityQueue1<E extends Priority> implements Queue<E>{
     }
 
     private void insert(E e) {
-        if( i >= 0 && elementData[1].priority)
+//        if( i >= 0 && elementData[1].priority);
     }
 
     @Override
