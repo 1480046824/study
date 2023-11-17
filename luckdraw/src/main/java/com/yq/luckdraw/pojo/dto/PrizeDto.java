@@ -2,6 +2,7 @@ package com.yq.luckdraw.pojo.dto;
 
 import com.yq.luckdraw.pojo.Prize;
 import com.yq.luckdraw.utils.valid.group.AddGroup;
+import com.yq.luckdraw.utils.valid.group.DeleteGroup;
 import com.yq.luckdraw.utils.valid.group.UpdateGroup;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
@@ -31,6 +32,7 @@ public class PrizeDto extends Prize implements Serializable {
      */
     @NotBlank(message = "人员类别不能为空",groups = {
             UpdateGroup.ValidateSequence.Validate1.class,
+            DeleteGroup.ValidateSequence.Validate1.class,
     })
     @Pattern(message = "人员类别不正确",groups = { UpdateGroup.ValidateSequence.Validate2.class,},regexp = "^[1-3]$")
     private String userCategory;
@@ -39,7 +41,8 @@ public class PrizeDto extends Prize implements Serializable {
      */
     @NotNull(message = "奖品概率不能为空",groups = {
             UpdateGroup.ValidateSequence.Validate1.class,
-            AddGroup.ValidateSequence.Validate1.class,})
+            AddGroup.ValidateSequence.Validate1.class,
+    })
     private Float probability;
     /**
      * 该商品平台每天最多抽中的次数

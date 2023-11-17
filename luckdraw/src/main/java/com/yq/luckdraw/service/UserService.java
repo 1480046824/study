@@ -32,4 +32,11 @@ public interface UserService {
      * @return 返回奖品对象
      */
     Prize luckDraw(User user);
+
+    /**
+     * 根据用户账号查询对应所有奖品
+     *
+     * @return 返回用户对象
+     */
+    User selectByUserAccount(String userAccount);
 }

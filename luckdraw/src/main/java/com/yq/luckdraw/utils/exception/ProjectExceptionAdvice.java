@@ -35,7 +35,7 @@ public class ProjectExceptionAdvice {
         for (FieldError fieldError : fieldErrors) {
             list.append(fieldError.getDefaultMessage()+";");
         }
-        log.info("数据校验异常(MethodArgumentNotValidException): {}",list.toString());
+        log.info("数据校验异常(MethodArgumentNotValidException)：{}：{} {}",e.fillInStackTrace().getClass(),list.toString(),e.getStackTrace());
         return Result.fail(list.toString());
     }
     @ExceptionHandler(ConstraintViolationException.class)
@@ -43,7 +43,7 @@ public class ProjectExceptionAdvice {
 
         Set<ConstraintViolation<?>> violations = e.getConstraintViolations();
         String message = violations.stream().map(ConstraintViolation::getMessage).collect(Collectors.joining(";"));
-        log.info("数据校验异常(ConstraintViolationException)：{}",message);
+        log.info("数据校验异常(ConstraintViolationException)：{}：{} {}",e.fillInStackTrace().getClass(),message,e.getStackTrace());
         return Result.fail(message);
     }
 
@@ -54,7 +54,7 @@ public class ProjectExceptionAdvice {
      */
     @ExceptionHandler(UnauthorizedException.class)
     public Result exception(UnauthorizedException e){
-        log.info("权限异常：{}",e.getStackTrace());
+        log.info("权限异常：{}：{} {}",e.fillInStackTrace().getClass(),e.getMessage(),e.getStackTrace());
         return Result.fail(e.getMessage());
     }
 
@@ -63,10 +63,18 @@ public class ProjectExceptionAdvice {
      */
     @ExceptionHandler(BusinessException.class)
     public Result exception(BusinessException e){
-        log.info("业务异常：{}",e.getStackTrace());
+        log.info("业务异常：{}：{} {}",e.fillInStackTrace().getClass(),e.getMessage(),e.getStackTrace());
         return Result.fail(e.getMessage());
     }
 
+    /**
+     * 处理系统异常
+     */
+    @ExceptionHandler(SystemException.class)
+    public Result exception(SystemException e){
+        log.info("业务异常：{}：{} {}",e.fillInStackTrace().getClass(),e.getMessage(),e.getStackTrace());
+        return Result.fail(e.getMessage());
+    }
 //    /**
 //     * 未知异常处理
 //     * @param e
@@ -74,7 +82,7 @@ public class ProjectExceptionAdvice {
 //     */
 //    @ExceptionHandler(RuntimeException.class)
 //    public Result exception(RuntimeException e){
-//        log.info("未知异常：{}",e.getStackTrace());
+//        log.info("未知异常：{}：{} {}",e.fillInStackTrace().getClass(),e.getMessage(),e.getStackTrace());
 //        return Result.fail("系统异常，请稍后再试");
 //    }
 }

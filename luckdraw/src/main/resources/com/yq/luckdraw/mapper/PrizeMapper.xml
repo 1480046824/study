@@ -39,7 +39,7 @@
 			<if test="prizeType!=null and prizeType!='' ">`prize_type`= #{prizeType},</if>
 			<if test="prizeStatus!=null and prizeStatus!='' ">`prize_status` = #{prizeStatus},</if>
 			<if test="position!=null and position!=''  ">`position`= #{position},</if>
-			<if test="prizePhase!=null and prizePhase!='' ">`prize_phase` = #{prizePhase},</if>
+			<if test="prizePhase!=null  ">`prize_phase` = #{prizePhase},</if>
 			<if test="createTime!=null ">`create_time` = #{createTime},</if>
 			<if test="updateTime!=null "> `update_time` = #{updateTime},</if>
 		</set>

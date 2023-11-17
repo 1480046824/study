@@ -19,6 +19,8 @@ import org.springframework.amqp.rabbit.connection.CorrelationData;
 import org.springframework.amqp.rabbit.core.RabbitTemplate;
 import org.springframework.beans.BeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.cache.annotation.CacheEvict;
+import org.springframework.cache.annotation.Cacheable;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.util.concurrent.SuccessCallback;
@@ -67,11 +69,12 @@ public class UserServiceImpl implements UserService {
             }
         }
         //保存session
-        UserSession.setAttribute(user.getUserAccount(), user.getPassword());
+        UserSession.setAttribute(user.getUserAccount(), user);
         return true;
     }
 
     @Override
+    @CacheEvict(value = "user",key = "'user_'+#user.userAccount")
     public boolean updateByUserAccount(User user) {
         //更新用户
         if (userMapper.updateByUserAccount(user) <= 0) {
@@ -79,7 +82,7 @@ public class UserServiceImpl implements UserService {
         }
         //更新session
         if (user.getPassword() != null) {
-            UserSession.setAttribute(user.getUserAccount(), user.getPassword());
+            UserSession.setAttribute(user.getUserAccount(), user);
         }
         return true;
     }
@@ -90,6 +93,9 @@ public class UserServiceImpl implements UserService {
         List<Probability> probabilities = choosePrizePool(user.getUserCategory());
         //抽奖
         PrizePoolBean prizePoolBean = choosePrize(probabilities);
+        if(prizePoolBean == null){
+            throw new BusinessException("来晚了，奖品已经抽完了！");
+        }
         //记录中奖记录
         recordMapper.addRecord(new Record(user.getUserId(),user.getIphoneNum(),prizePoolBean.getId(),new Timestamp(System.currentTimeMillis ())));
         //更新奖品数量
@@ -176,4 +182,15 @@ public class UserServiceImpl implements UserService {
     }
 
 
+    @Override
+    @Cacheable(value= "user" ,key = "'user_'+#userAccount")
+    public User selectByUserAccount(String userAccount) {
+        User user = new User();
+        user.setUserAccount(userAccount);
+        User result = userMapper.selectByAccount(user);
+        if(result == null){
+            throw new BusinessException("根据用户账号查询用户失败");
+        }
+        return result;
+    }
 }

@@ -7,6 +7,9 @@ import org.springframework.beans.BeansException;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.ApplicationContextAware;
 import org.springframework.context.annotation.Configuration;
+import sun.misc.Unsafe;
+
+import java.lang.reflect.Field;
 
 /**
  * @Classname CommonConfig
@@ -25,9 +28,8 @@ public class CommonConfig implements ApplicationContextAware {
         rabbitTemplate.setReturnsCallback(new RabbitTemplate.ReturnsCallback() {
             @Override
             public void returnedMessage(ReturnedMessage mes) {
-                log.info("消息发送失败,响应码{}，原因{},交换机{},路由键{},消息{}",mes.getReplyCode(),mes.getReplyText(),mes.getExchange(),mes.getRoutingKey(),mes.getMessage());
+                log.info("消息发送失败,响应码{}，原因{},交换机{},路由键{},消息{}", mes.getReplyCode(), mes.getReplyText(), mes.getExchange(), mes.getRoutingKey(), mes.getMessage());
             }
         });
     }
 }
-

@@ -55,4 +55,12 @@ public interface ProbabilityMapper {
      * @return 返回奖品概率对象
      */
     List<Probability> selectByUserCategory(PrizeDto prizeDto);
+
+    /**
+     * 根据奖品id和用户类别删除
+     *
+     * @param prizeDto 奖品Dto
+     * @return 返回luck_draw_probability表改变条数
+     */
+    int deleteByPrizeIdAndUserCategory(PrizeDto prizeDto);
 }

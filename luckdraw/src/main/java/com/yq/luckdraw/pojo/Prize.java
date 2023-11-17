@@ -1,6 +1,7 @@
 package com.yq.luckdraw.pojo;
 
 import com.yq.luckdraw.utils.valid.group.AddGroup;
+import com.yq.luckdraw.utils.valid.group.DeleteGroup;
 import com.yq.luckdraw.utils.valid.group.UpdateGroup;
 import lombok.Data;
 
@@ -21,7 +22,7 @@ public class Prize implements Serializable {
     /**
      * 奖品id
      */
-    @NotNull(message = "奖品id不能为空",groups = {UpdateGroup.ValidateSequence.Validate1.class,})
+    @NotNull(message = "奖品id不能为空",groups = {UpdateGroup.ValidateSequence.Validate1.class, DeleteGroup.ValidateSequence.Validate1.class})
     private long prizeId;
     /**
      * 奖品名称
@@ -34,7 +35,6 @@ public class Prize implements Serializable {
      * 图片地址
      */
     @NotBlank(message = "图片地址不能为空",groups = {
-            UpdateGroup.ValidateSequence.Validate1.class,
             AddGroup.ValidateSequence.Validate1.class,})
     private String prizeUrl;
     /**

@@ -15,19 +15,26 @@ import java.io.IOException;
 public class ImageUtil {
 
     /**
-     * 修改图片转换为jpg格式
-     * @param inputFile 原始图片所在文件对象
-     * @return 返回转化图像数据缓冲区对象
+
      * @throws IOException
      */
-    public static BufferedImage change2jpg(File inputFile) throws IOException {
+    /**
+     * 修改图片转换为jpg格式
+     * @param inputFile 原始图片所在文件对象
+     * @param formatName 图片要转化成格式
+     * @param height 图片高
+     * @param width 图片宽
+     * @throws IOException
+     */
+    public static void change2jpg(File inputFile,String formatName,int height,int width) throws IOException {
         // read a jpeg from a inputFile
         BufferedImage bufferedImage = ImageIO.read(inputFile);
 
-        // write the bufferedImage back to outputFile
-        ImageIO.write(bufferedImage, "png", inputFile);
+        //修改图片大小
+        ImageUtil.resizeByAspectImage(bufferedImage, height, width);
 
-        return ImageIO.read(inputFile);
+        //完成图片的保存
+        ImageIO.write(bufferedImage, formatName, inputFile);
     }
 
     /**

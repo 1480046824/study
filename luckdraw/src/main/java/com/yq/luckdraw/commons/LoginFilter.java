@@ -8,6 +8,7 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.util.AntPathMatcher;
 
 import javax.servlet.*;
+import javax.servlet.annotation.WebFilter;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import java.io.IOException;
@@ -15,7 +16,7 @@ import java.io.IOException;
 /**
  * 登录拦截器
  */
-/*@WebFilter(value = "/*" )*/
+@WebFilter(value = "/*" )
 @Slf4j
 public class LoginFilter implements Filter {
 
@@ -57,6 +58,19 @@ public class LoginFilter implements Filter {
             return;
         }else {
             // 还没登录，跳回登录页面
+
+            //设置跨域访问
+            //允许跨域的主机地址
+            response.setHeader("Access-Control-Allow-Origin", "*");
+            //允许跨域的请求方法GET, POST, HEAD 等
+            response.setHeader("Access-Control-Allow-Methods", "*");
+            //重新预检验跨域的缓存时间 (s)
+            response.setHeader("Access-Control-Max-Age", "4200");
+            //允许跨域的请求头
+            response.setHeader("Access-Control-Allow-Headers", "*");
+            //是否携带cookie
+            response.setHeader("Access-Control-Allow-Credentials", "true");
+
             response.getWriter().write(JSON.toJSONString(Result.fail("NOTLOGIN")));
         }
     }

@@ -38,14 +38,20 @@ public interface PrizeService {
      */
     boolean addPrize(PrizeDto prizeDto);
 
+//    /**
+//     * 删除奖品
+//     *
+//     * @param ids 根据奖品id删除
+//     * @return 返回true则删除成功，返回false则删除失败
+//     */
+//    boolean deletePrize(long[] ids);
     /**
      * 删除奖品
      *
-     * @param ids 根据奖品id删除
+     * @param prizeDtoList 根据奖品id删除
      * @return 返回true则删除成功，返回false则删除失败
      */
-    boolean deletePrize(long[] ids);
-
+    boolean deletePrize(List<PrizeDto> prizeDtoList);
 
     /**
      * 根据奖品名称、奖品类型、人员类别模糊匹配
@@ -53,4 +59,12 @@ public interface PrizeService {
      * @return 奖品dto类集合
      */
     List<PrizeDto> selectLikeMatching(PrizeDto prizeDto);
+
+    /**
+     * 根据奖品id和用户类别获取
+     * @param prizeId 奖品id
+     * @param userCategory 用户类别获取
+     * @return
+     */
+    PrizeDto selectById(long prizeId, String userCategory);
 }

@@ -1,22 +1,21 @@
 package com.yq.luckdraw.controller;
 
+import com.yq.luckdraw.mapper.PrizeMapper;
 import com.yq.luckdraw.mapper.UserMapper;
 import com.yq.luckdraw.pojo.User;
+import com.yq.luckdraw.pojo.dto.PrizeDto;
 import com.yq.luckdraw.utils.ImageUtil;
 import com.yq.luckdraw.utils.Result;
+import com.yq.luckdraw.utils.exception.SystemException;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Lazy;
-import org.springframework.transaction.annotation.Transactional;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.multipart.MultipartFile;
 
-import javax.imageio.ImageIO;
-import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import javax.validation.constraints.NotNull;
-import java.awt.image.BufferedImage;
 import java.io.*;
 import java.util.UUID;
 
@@ -33,6 +32,8 @@ public class MediaFilesController {
     private MediaFilesController mediaFilesController;
     @Autowired
     private UserMapper userMapper;
+    @Autowired
+    private PrizeMapper prizeMapper;
 
     /**
      * 上传图片
@@ -40,10 +41,8 @@ public class MediaFilesController {
      * @param image 图片（文件）
      * @return 统一结果返回类(返回图片相对路径)
      */
-    @Transactional
     @PostMapping("/upload")
-    public Result upload(@NotNull(message = "图片不能为空") @RequestPart("image") MultipartFile image,
-                         HttpServletRequest request) throws IOException {
+    public Result upload(@NotNull(message = "图片不能为空") @RequestParam("image") MultipartFile image, @NotNull(message = "奖品id不能为空") Long prizeId,String prizeUrl) throws IOException {
 /*      //mio的处理流程
         //创建临时文件
         File tempFile = File.createTempFile("minio", ".temp");
@@ -57,11 +56,30 @@ public class MediaFilesController {
         uploadFileParamsDto.setFileType(fileData.getContentType());
         return mediaFilesService.uploadFile(companyId,uploadFileParamsDto,localFilePath,objectName);
 */
+
+        //删除旧照片
+        if(prizeUrl != null){
+            removeImageFile(prizeUrl);
+        }
+
         User user = new User();
+        String preName = image.getOriginalFilename().substring(image.getOriginalFilename().indexOf("."));
         user.setUserImage(UUID.randomUUID() + ".jpg");
         if (image != null) {
-            mediaFilesController.saveOrUpdateImageFile(user, image, request);
+            try {
+                mediaFilesController.saveOrUpdateImageFile(user, image);
+            } catch (RuntimeException e) {
+                e.printStackTrace();
+                throw new SystemException("图片上传失败");
+            }
         }
+
+        //修改奖品图片路径
+        PrizeDto prizeDto = new PrizeDto();
+        prizeDto.setPrizeUrl(user.getUserImage());
+        prizeDto.setPrizeId(prizeId);
+        prizeMapper.updateByPrizeId(prizeDto);
+
         return Result.success(user.getUserImage());
     }
 
@@ -72,7 +90,7 @@ public class MediaFilesController {
      * @return 返回图片字节流
      */
     @GetMapping("/download")
-    public void download(@NotNull(message = "图片路径不能为空")@RequestParam String fileName, HttpServletResponse response) {
+    public void download(@NotNull(message = "图片路径不能为空") @RequestParam String fileName, HttpServletResponse response) {
         if (fileName != null && !fileName.equals("")) {
             //设置文件路径
             File file = new File("E:\\idea\\idea_project\\study\\luckdraw" + path + fileName);
@@ -95,6 +113,7 @@ public class MediaFilesController {
                     }
                 } catch (IOException e) {
                     e.printStackTrace();
+                    throw new SystemException("文件下载失败: response写入响应体异常");
                 } finally {
                     if (bis != null) {
                         try {
@@ -106,33 +125,45 @@ public class MediaFilesController {
                 }
             }
         }
-       /* return Result.fail("下载失败");*/
+        /* return Result.fail("下载失败");*/
     }
-        /**
-         * 保存上传的图片
-         *
-         * @param bean
-         * @param image   图片
-         * @param request request请求对象
-         * @throws IOException io异常
-         */
-        public void saveOrUpdateImageFile (User bean, MultipartFile image, HttpServletRequest request)
-            throws IOException {
+
+    /**
+     * 保存上传的图片
+     *
+     * @param bean
+     * @param image 图片
+     * @throws IOException io异常
+     */
+    public void saveOrUpdateImageFile(User bean, MultipartFile image) {
+        try {
             //设置图片存储路径
-            File file = new File("E:\\idea\\idea_project\\study\\luckdraw" +path + bean.getUserImage());
-            System.out.println("RealPath:" + "E:\\idea\\idea_project\\study\\luckdraw" +path + bean.getUserImage());
+            File file = new File("E:\\idea\\idea_project\\study\\luckdraw" + path + bean.getUserImage());
+            System.out.println("RealPath:" + "E:\\idea\\idea_project\\study\\luckdraw" + path + bean.getUserImage());
 
             //如果父目录不存在则创建一个父目录
             if (!file.getParentFile().exists())
                 file.getParentFile().mkdirs();
-            System.out.println("父级目录："+file.getParentFile());
+            System.out.println("父级目录：" + file.getParentFile());
             System.out.println("first: " + file.length());
             //将图片赋予该新创建的文件中
             image.transferTo(file);
             System.out.println("change: " + file.length());
-            BufferedImage img = ImageUtil.change2jpg(file); //修改图片转换为jpg格式
-            BufferedImage resize = ImageUtil.resizeImage(img, 56, 56);//修改图片大小(第一个参数是源文件， 最后一个是目标文件。)
-            ImageIO.write(resize, "jpg", file); //完成图片的保存
+            ImageUtil.change2jpg(file, "jpg", 56, 56); //修改图片转换为jpg格式
+        } catch (IOException e) {
+            e.printStackTrace();
+            throw new SystemException("文件上传失败：文件转存失败或文件io读写失败或文件格式转换失败");
         }
-
     }
+
+    public void removeImageFile(String fileName) {
+        //获取图片存储路径
+        File file = new File("E:\\idea\\idea_project\\study\\luckdraw" + path + fileName);
+        //删除文件
+        if (!file.delete()) {
+            throw new SystemException("删除文件失败");
+        }
+        ;
+    }
+
+}

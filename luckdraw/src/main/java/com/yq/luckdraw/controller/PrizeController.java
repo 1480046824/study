@@ -1,18 +1,24 @@
 package com.yq.luckdraw.controller;
 
+import com.yq.luckdraw.mapper.PrizeMapper;
+import com.yq.luckdraw.pojo.User;
 import com.yq.luckdraw.pojo.dto.PrizeDto;
 import com.yq.luckdraw.service.PrizeService;
 import com.yq.luckdraw.utils.Result;
 import com.yq.luckdraw.utils.valid.DataValidate;
+import com.yq.luckdraw.utils.valid.ValidList;
+import com.yq.luckdraw.utils.valid.group.DeleteGroup;
 import com.yq.luckdraw.utils.valid.group.UpdateGroup;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.multipart.MultipartFile;
 
+import javax.servlet.http.HttpServletRequest;
 import javax.validation.constraints.NotBlank;
-import javax.validation.constraints.NotEmpty;
 import javax.validation.constraints.NotNull;
 import java.time.LocalDateTime;
+import java.util.UUID;
 
 
 /**
@@ -27,11 +33,13 @@ import java.time.LocalDateTime;
 public class PrizeController {
     @Autowired
     private PrizeService prizeService;
-/*    @Autowired
-    private RedisTemplate<String,Object> redisTemplate;*/
+    @Autowired
+    private MediaFilesController mediaFilesController;
+    @Autowired
+    private PrizeMapper prizeMapper;
 
     /**
-     * 分页展示奖品
+     * 分页展示奖
      *
      * @param page 当前页码数
      * @param size 当前每页条数
@@ -45,13 +53,12 @@ public class PrizeController {
     /**
      * 奖品信息修改
      *
-     * @param prizeDto 奖品dto对象
      * @return 返回统一结果处理类
      */
-    @PutMapping("/update")
+    @PostMapping("/update")
     public Result updatePrize(@Validated(UpdateGroup.class) @RequestBody PrizeDto prizeDto) {
         //数据校验
-        if(!DataValidate.isValidLong(prizeDto.getPrizeId())){
+        if (!DataValidate.isValidLong(prizeDto.getPrizeId())) {
             return Result.fail("奖品id不正确");
         }
         if (prizeDto.getPrizeType() != null) {
@@ -89,10 +96,11 @@ public class PrizeController {
      * @param prizeDto 奖品dto对象
      * @return 返回统一结果处理类
      */
-    @GetMapping("/add")
+    @PostMapping("/add")
     public Result addPrize(@NotBlank(message = "奖品名称不能为空") String prizeName, String prizeUrl, Integer prizeType, boolean prizeStatus, Integer position,
                            @NotNull(message = "奖品期数不能为空") Integer prizePhase, LocalDateTime createTime, LocalDateTime updateTime,
-                           Long probabilityId, String userCategory, @NotNull(message = "奖品概率不能为空") Float probability, Integer prizeDayMaxTimes, Integer userPrizeMonthMaxTimes) {
+                           Long probabilityId, String userCategory, @NotNull(message = "奖品概率不能为空") Float probability, Integer prizeDayMaxTimes, Integer userPrizeMonthMaxTimes,
+                           @RequestPart(value = "image", required = false) MultipartFile image, HttpServletRequest request) {
         //数据校验
         if (prizeType != null) {
             if (!DataValidate.isValidPattern(prizeType.toString(), "[0-5]") || !DataValidate.isValidInt(prizeType)) {
@@ -120,15 +128,22 @@ public class PrizeController {
             }
         }
 
+
+        //上传图片
+        User user = new User();
+        if (image != null && image.getSize() != 0) {
+            user.setUserImage(UUID.randomUUID() + ".jpg");
+            mediaFilesController.saveOrUpdateImageFile(user, image);
+        }
         //添加奖品
-        PrizeDto prizeDto = new PrizeDto(prizeName, prizeUrl, prizeType, prizeStatus, position, prizePhase, createTime, updateTime, probabilityId,
+        PrizeDto prizeDto = new PrizeDto(prizeName, user.getUserImage(), prizeType, prizeStatus, position, prizePhase, createTime, updateTime, probabilityId,
                 userCategory, probability, prizeDayMaxTimes, userPrizeMonthMaxTimes);
         if (!prizeService.addPrize(prizeDto)) {
             return Result.fail("添加奖品失败");
         }
         return Result.success(null);
     }
-//
+
 //    /**
 //     * 添加奖品
 //     *
@@ -136,9 +151,44 @@ public class PrizeController {
 //     * @return 返回统一结果处理类
 //     * */
 //    @PostMapping("/add")
-//    public Result addPrize(@Validated(AddGroup.class) @RequestBody PrizeDto prizeDto) {
+//    public Result addPrize(@Validated(AddGroup.class) @RequestBody PrizeDto prizeDto,@RequestPart(value = "image",required = false) MultipartFile image, HttpServletRequest request) {
+////        if(image.getSize() != 0) {
+////            //上传图片
+////            User user = new User();
+////            String imageName = image.getOriginalFilename();
+////            String preName = imageName.substring(imageName.indexOf("."));
+////            System.out.println(imageName.substring(imageName.indexOf(".")));
+////            user.setUserImage(UUID.randomUUID() + preName);
+////            try {
+////                mediaFilesController.saveOrUpdateImageFile(user, image, request);
+////            } catch (Exception e) {
+////                e.printStackTrace();
+////                throw new SystemException("图片上传失败");
+////            }
+////            prizeDto.setPrizeUrl(user.getUserImage());
+////        }
 //        if(!prizeService.addPrize(prizeDto)){
 //            return Result.fail("添加奖品失败");
+//        }
+//        return Result.success(null);
+//    }
+
+//    /**
+//     * 删除奖品
+//     *
+//     * @param ids 根据奖品id删除
+//     * @return 返回返回统一结果处理类
+//     */
+//    @DeleteMapping("/delete")
+//    public Result deletePrize(@NotEmpty(message = "奖品id不能为空") @RequestParam long[] ids) {
+//       /* long[] ids1 = new long[ids.length];
+//        for(int i = 0;i< ids.length;i++){
+//            Long l = Long.valueOf(ids[i]);
+//            long[] longs = {l};
+//            System.arraycopy(longs,0,ids1,i,longs.length);
+//        }*/
+//        if (!prizeService.deletePrize(ids)) {
+//            return Result.fail("删除奖品失败");
 //        }
 //        return Result.success(null);
 //    }
@@ -146,12 +196,12 @@ public class PrizeController {
     /**
      * 删除奖品
      *
-     * @param ids 根据奖品id删除
+     * @param prizeDtoList 根据奖品Dto删除
      * @return 返回返回统一结果处理类
      */
-    @DeleteMapping("/delete")
-    public Result deletePrize(@NotEmpty(message = "奖品id不能为空") long[] ids) {
-        if (!prizeService.deletePrize(ids)) {
+    @PostMapping("/delete")
+    public Result deletePrize(@Validated(DeleteGroup.class) @RequestBody ValidList<PrizeDto> prizeDtoList) {
+        if (!prizeService.deletePrize(prizeDtoList)) {
             return Result.fail("删除奖品失败");
         }
         return Result.success(null);
@@ -182,5 +232,31 @@ public class PrizeController {
             }
         }
         return Result.success(prizeService.selectLikeMatching(prizeDto));
+    }
+
+    /**
+     * 根据奖品id和用户类别获取
+     * @param prizeId 奖品id
+     * @param userCategory 用户类别获取
+     * @return 返回统一结果处理类
+     */
+    @GetMapping("/select/id")
+    public Result selectById(@NotNull(message = "奖品id不能为空")@RequestParam long prizeId,@NotBlank(message = "用户类别不能为空") @RequestParam String userCategory){
+       //数据校验
+        if (!DataValidate.isValidLong(prizeId)) {
+            return Result.fail("奖品id不正确");
+        }
+        if (userCategory != null && !userCategory.trim().equals("")) {
+            if (!DataValidate.isValidPattern(userCategory, "^[1-3]$")) {
+                return Result.fail("用户类别错误");
+            }
+        }
+
+        //根据奖品id和用户类别获取
+        PrizeDto prizeDto = prizeService.selectById(prizeId, userCategory);
+        if(prizeDto == null){
+            return Result.fail("查询失败");
+        }
+        return Result.success(prizeDto);
     }
 }

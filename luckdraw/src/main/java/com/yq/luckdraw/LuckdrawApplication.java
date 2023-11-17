@@ -3,7 +3,6 @@ package com.yq.luckdraw;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.boot.web.servlet.ServletComponentScan;
-import org.springframework.cache.annotation.EnableCaching;
 import org.springframework.context.annotation.Bean;
 import org.springframework.jdbc.datasource.DataSourceTransactionManager;
 import org.springframework.transaction.PlatformTransactionManager;
@@ -16,8 +15,6 @@ import javax.sql.DataSource;
 @EnableTransactionManagement
 //扫描servlet容器
 @ServletComponentScan
-//开启缓存
-@EnableCaching
 public class LuckdrawApplication {
 
 	public static void main(String[] args) {
