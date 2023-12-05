@@ -1,0 +1,491 @@
+2023-11-30 09:07:24.054 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-11-30 09:07:24.085 INFO  com.yq.luckdraw.LuckdrawApplication - Starting LuckdrawApplication using Java 1.8.0_144 on PC-20210721MPHL with PID 10344 (G:\idea\idea_project\study\luckdraw\target\classes started by Administrator in G:\idea\idea_project\study\luckdraw)
+2023-11-30 09:07:24.085 INFO  com.yq.luckdraw.LuckdrawApplication - No active profile set, falling back to 1 default profile: "default"
+2023-11-30 09:07:26.069 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2023-11-30 09:07:26.069 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2023-11-30 09:07:26.116 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2023-11-30 09:07:26.397 INFO  org.springframework.context.annotation.ConfigurationClassEnhancer - @Bean method SwaggerAutoConfiguration.docketBeanFactoryPostProcessor is non-static and returns an object assignable to Spring's BeanFactoryPostProcessor interface. This will result in a failure to process annotations such as @Autowired, @Resource and @PostConstruct within the method's declaring @Configuration class. Add the 'static' modifier to this method to avoid these container lifecycle issues; see @Bean javadoc for complete details.
+2023-11-30 09:07:26.803 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-11-30 09:07:26.819 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-11-30 09:07:26.819 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-11-30 09:07:26.819 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-11-30 09:07:26.928 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-11-30 09:07:26.928 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2781 ms
+2023-11-30 09:07:28.559 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-11-30 09:07:28.578 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-11-30 09:07:28.828 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]
+2023-11-30 09:07:28.859 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Created new connection: rabbitConnectionFactory#18539cb1:0/SimpleConnection@74cd798f [delegate=amqp://BxSmecta@127.0.0.1:5672/, localPort= 49897]
+2023-11-30 09:07:28.910 INFO  com.yq.luckdraw.LuckdrawApplication - Started LuckdrawApplication in 5.326 seconds (JVM running for 6.094)
+2023-11-30 09:08:16.896 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-11-30 09:08:16.896 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-11-30 09:08:16.897 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-11-30 09:08:16.901 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/login
+2023-11-30 09:08:17.050 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-11-30 09:08:17.524 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/login
+2023-11-30 09:08:24.635 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/delete
+2023-11-30 09:09:56.810 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/login
+2023-11-30 09:09:56.810 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/login
+2023-11-30 09:09:56.810 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/login
+2023-11-30 09:09:56.841 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/login
+2023-11-30 09:09:56.966 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAccount
+2023-11-30 09:09:56.966 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/select/userAccount
+2023-11-30 09:09:56.966 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAccount
+2023-11-30 09:09:59.872 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/pager
+2023-11-30 09:09:59.872 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/pager
+2023-11-30 09:09:59.888 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/pager
+2023-11-30 09:10:03.781 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:10:03.781 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:10:03.781 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:10:11.309 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:10:11.309 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:10:11.309 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:10:11.972 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:10:11.972 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:10:11.988 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:10:14.687 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:10:16.319 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:10:19.407 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:10:19.407 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:10:19.422 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:10:21.450 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:10:21.465 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/select/pager
+2023-11-30 09:10:21.465 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:10:22.941 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:11:00.209 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:11:00.713 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:11:32.266 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:11:32.778 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:11:46.228 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:11:46.756 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:11:58.895 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-11-30 09:11:58.910 INFO  com.yq.luckdraw.LuckdrawApplication - Starting LuckdrawApplication using Java 1.8.0_144 on PC-20210721MPHL with PID 2164 (G:\idea\idea_project\study\luckdraw\target\classes started by Administrator in G:\idea\idea_project\study\luckdraw)
+2023-11-30 09:11:58.910 INFO  com.yq.luckdraw.LuckdrawApplication - No active profile set, falling back to 1 default profile: "default"
+2023-11-30 09:11:59.613 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2023-11-30 09:11:59.613 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2023-11-30 09:11:59.645 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2023-11-30 09:11:59.801 INFO  org.springframework.context.annotation.ConfigurationClassEnhancer - @Bean method SwaggerAutoConfiguration.docketBeanFactoryPostProcessor is non-static and returns an object assignable to Spring's BeanFactoryPostProcessor interface. This will result in a failure to process annotations such as @Autowired, @Resource and @PostConstruct within the method's declaring @Configuration class. Add the 'static' modifier to this method to avoid these container lifecycle issues; see @Bean javadoc for complete details.
+2023-11-30 09:12:00.066 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-11-30 09:12:00.066 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-11-30 09:12:00.066 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-11-30 09:12:00.066 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-11-30 09:12:00.160 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-11-30 09:12:00.160 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1203 ms
+2023-11-30 09:12:01.388 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-11-30 09:12:01.404 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-11-30 09:12:01.611 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]
+2023-11-30 09:12:01.627 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Created new connection: rabbitConnectionFactory#18539cb1:0/SimpleConnection@314f59b [delegate=amqp://BxSmecta@127.0.0.1:5672/, localPort= 50087]
+2023-11-30 09:12:01.658 INFO  com.yq.luckdraw.LuckdrawApplication - Started LuckdrawApplication in 3.098 seconds (JVM running for 3.717)
+2023-11-30 09:12:13.767 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-11-30 09:12:13.767 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-11-30 09:12:13.767 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-11-30 09:12:13.767 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/pager
+2023-11-30 09:12:17.813 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/logout
+2023-11-30 09:12:17.829 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/logout
+2023-11-30 09:12:17.829 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/logout
+2023-11-30 09:12:32.843 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/login
+2023-11-30 09:12:32.858 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/login
+2023-11-30 09:12:32.858 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/login
+2023-11-30 09:12:32.958 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-11-30 09:12:33.320 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/login
+2023-11-30 09:12:33.352 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAccount
+2023-11-30 09:12:33.352 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/select/userAccount
+2023-11-30 09:12:33.352 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAccount
+2023-11-30 09:12:37.726 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:12:37.726 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:12:37.726 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:12:41.958 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/pager
+2023-11-30 09:12:41.958 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/pager
+2023-11-30 09:12:41.958 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/pager
+2023-11-30 09:12:46.030 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:12:51.765 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /prize/select/pager
+2023-11-30 09:12:51.765 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /prize/select/pager
+2023-11-30 09:12:51.781 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /prize/select/pager
+2023-11-30 09:12:51.848 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.849 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:12:51.850 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.850 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.850 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:12:51.850 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:12:51.851 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.852 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:12:51.854 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.854 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.854 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.855 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:12:51.855 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.855 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.855 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:12:51.856 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:12:51.856 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.856 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:12:51.857 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.859 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.859 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.860 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.860 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:12:51.862 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:12:51.862 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.863 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:12:51.864 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.865 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.866 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:12:51.868 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.874 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.874 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.874 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.874 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.874 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:51.880 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:12:52.222 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/login
+2023-11-30 09:12:52.227 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/login
+2023-11-30 09:12:56.747 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/pager
+2023-11-30 09:12:59.506 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/delete
+2023-11-30 09:12:59.526 INFO  com.yq.luckdraw.utils.exception.ProjectExceptionAdvice - 业务异常：class com.yq.luckdraw.utils.exception.BusinessException：用户批量删除失败(用户id不正确) [com.yq.luckdraw.utils.exception.ProjectExceptionAdvice.exception(ProjectExceptionAdvice.java:66), sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method), sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62), sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43), java.lang.reflect.Method.invoke(Method.java:498), org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205), org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150), org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117), org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:428), org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:75), org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:142), org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80), org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1332), org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1143), org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089), org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965), org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006), org.springframework.web.servlet.FrameworkServlet.doDelete(FrameworkServlet.java:931), javax.servlet.http.HttpServlet.service(HttpServlet.java:534), org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883), javax.servlet.http.HttpServlet.service(HttpServlet.java:596), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:209), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), com.yq.luckdraw.commons.LoginFilter.doFilter(LoginFilter.java:57), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.HiddenHttpMethodFilter.doFilterInternal(HiddenHttpMethodFilter.java:94), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167), org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90), org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492), org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130), org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93), org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74), org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343), org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:389), org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63), org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:926), org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791), org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49), org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191), org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659), org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61), java.lang.Thread.run(Thread.java:748)]
+2023-11-30 09:13:03.573 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:13:24.973 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:13:25.445 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:13:30.289 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:13:30.794 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:13:37.460 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:13:51.445 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:13:51.927 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:01.316 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/pager
+2023-11-30 09:14:03.682 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:23.942 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:24.429 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:32.161 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:32.161 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:14:32.161 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:32.876 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:32.876 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:14:32.876 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:35.558 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:37.466 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:39.458 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:39.458 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:14:39.474 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:42.836 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:42.836 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:14:42.836 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:43.689 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:43.942 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:46.327 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:14:47.036 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:15:36.508 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-11-30 09:15:36.539 INFO  com.yq.luckdraw.LuckdrawApplication - Starting LuckdrawApplication using Java 1.8.0_144 on PC-20210721MPHL with PID 8940 (G:\idea\idea_project\study\luckdraw\target\classes started by Administrator in G:\idea\idea_project\study\luckdraw)
+2023-11-30 09:15:36.539 INFO  com.yq.luckdraw.LuckdrawApplication - No active profile set, falling back to 1 default profile: "default"
+2023-11-30 09:15:37.258 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2023-11-30 09:15:37.258 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2023-11-30 09:15:37.274 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2023-11-30 09:15:37.430 INFO  org.springframework.context.annotation.ConfigurationClassEnhancer - @Bean method SwaggerAutoConfiguration.docketBeanFactoryPostProcessor is non-static and returns an object assignable to Spring's BeanFactoryPostProcessor interface. This will result in a failure to process annotations such as @Autowired, @Resource and @PostConstruct within the method's declaring @Configuration class. Add the 'static' modifier to this method to avoid these container lifecycle issues; see @Bean javadoc for complete details.
+2023-11-30 09:15:37.695 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-11-30 09:15:37.695 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-11-30 09:15:37.695 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-11-30 09:15:37.695 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-11-30 09:15:37.773 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-11-30 09:15:37.773 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1171 ms
+2023-11-30 09:15:38.988 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-11-30 09:15:38.988 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-11-30 09:15:39.195 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]
+2023-11-30 09:15:39.216 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Created new connection: rabbitConnectionFactory#2e7157c7:0/SimpleConnection@4403bff8 [delegate=amqp://BxSmecta@127.0.0.1:5672/, localPort= 50131]
+2023-11-30 09:15:39.247 INFO  com.yq.luckdraw.LuckdrawApplication - Started LuckdrawApplication in 3.119 seconds (JVM running for 3.77)
+2023-11-30 09:15:56.360 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-11-30 09:15:56.360 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-11-30 09:15:56.361 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2023-11-30 09:15:56.364 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/delete
+2023-11-30 09:15:59.237 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/login
+2023-11-30 09:15:59.362 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-11-30 09:15:59.737 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/login
+2023-11-30 09:16:01.637 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/login
+2023-11-30 09:16:01.637 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/login
+2023-11-30 09:16:01.653 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/login
+2023-11-30 09:16:01.653 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/login
+2023-11-30 09:16:01.701 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAccount
+2023-11-30 09:16:01.702 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/select/userAccount
+2023-11-30 09:16:01.704 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAccount
+2023-11-30 09:16:03.787 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/delete
+2023-11-30 09:16:03.809 INFO  com.yq.luckdraw.utils.exception.ProjectExceptionAdvice - 业务异常：class com.yq.luckdraw.utils.exception.BusinessException：当前用户id: 142不存在，删除失败 [com.yq.luckdraw.utils.exception.ProjectExceptionAdvice.exception(ProjectExceptionAdvice.java:66), sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method), sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62), sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43), java.lang.reflect.Method.invoke(Method.java:498), org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205), org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150), org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117), org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:428), org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:75), org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:142), org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80), org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1332), org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1143), org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089), org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965), org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006), org.springframework.web.servlet.FrameworkServlet.doDelete(FrameworkServlet.java:931), javax.servlet.http.HttpServlet.service(HttpServlet.java:534), org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883), javax.servlet.http.HttpServlet.service(HttpServlet.java:596), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:209), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), com.yq.luckdraw.commons.LoginFilter.doFilter(LoginFilter.java:57), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.HiddenHttpMethodFilter.doFilterInternal(HiddenHttpMethodFilter.java:94), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167), org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90), org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492), org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130), org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93), org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74), org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343), org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:389), org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63), org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:926), org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791), org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49), org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191), org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659), org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61), java.lang.Thread.run(Thread.java:748)]
+2023-11-30 09:16:03.833 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:03.835 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:16:03.841 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:06.976 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:06.977 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:16:06.979 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:08.763 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:08.779 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:16:08.779 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:10.872 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:10.872 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:16:10.872 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:11.595 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:11.595 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:16:11.595 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:12.935 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:13.233 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:13.482 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:13.704 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:15.138 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:15.154 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:16:15.154 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:15.419 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:15.419 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:16:15.419 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:21.764 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/delete
+2023-11-30 09:16:21.770 INFO  com.yq.luckdraw.utils.exception.ProjectExceptionAdvice - 业务异常：class com.yq.luckdraw.utils.exception.BusinessException：当前用户id: 143不存在，删除失败 [com.yq.luckdraw.utils.exception.ProjectExceptionAdvice.exception(ProjectExceptionAdvice.java:66), sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method), sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62), sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43), java.lang.reflect.Method.invoke(Method.java:498), org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205), org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150), org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117), org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:428), org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:75), org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:142), org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80), org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1332), org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1143), org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089), org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965), org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006), org.springframework.web.servlet.FrameworkServlet.doDelete(FrameworkServlet.java:931), javax.servlet.http.HttpServlet.service(HttpServlet.java:534), org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883), javax.servlet.http.HttpServlet.service(HttpServlet.java:596), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:209), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), com.yq.luckdraw.commons.LoginFilter.doFilter(LoginFilter.java:57), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.HiddenHttpMethodFilter.doFilterInternal(HiddenHttpMethodFilter.java:94), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167), org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90), org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492), org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130), org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93), org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74), org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343), org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:389), org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63), org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:926), org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791), org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49), org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191), org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659), org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61), java.lang.Thread.run(Thread.java:748)]
+2023-11-30 09:16:30.086 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/delete
+2023-11-30 09:16:30.093 INFO  com.yq.luckdraw.utils.exception.ProjectExceptionAdvice - 业务异常：class com.yq.luckdraw.utils.exception.BusinessException：当前用户id: 143不存在，删除失败 [com.yq.luckdraw.utils.exception.ProjectExceptionAdvice.exception(ProjectExceptionAdvice.java:66), sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method), sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62), sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43), java.lang.reflect.Method.invoke(Method.java:498), org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205), org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150), org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117), org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:428), org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:75), org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:142), org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80), org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1332), org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1143), org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089), org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965), org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006), org.springframework.web.servlet.FrameworkServlet.doDelete(FrameworkServlet.java:931), javax.servlet.http.HttpServlet.service(HttpServlet.java:534), org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883), javax.servlet.http.HttpServlet.service(HttpServlet.java:596), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:209), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), com.yq.luckdraw.commons.LoginFilter.doFilter(LoginFilter.java:57), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.HiddenHttpMethodFilter.doFilterInternal(HiddenHttpMethodFilter.java:94), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167), org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90), org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492), org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130), org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93), org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74), org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343), org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:389), org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63), org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:926), org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791), org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49), org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191), org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659), org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61), java.lang.Thread.run(Thread.java:748)]
+2023-11-30 09:16:30.782 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/delete
+2023-11-30 09:16:30.787 INFO  com.yq.luckdraw.utils.exception.ProjectExceptionAdvice - 业务异常：class com.yq.luckdraw.utils.exception.BusinessException：当前用户id: 143不存在，删除失败 [com.yq.luckdraw.utils.exception.ProjectExceptionAdvice.exception(ProjectExceptionAdvice.java:66), sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method), sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62), sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43), java.lang.reflect.Method.invoke(Method.java:498), org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:205), org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:150), org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117), org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:428), org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:75), org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:142), org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80), org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1332), org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1143), org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089), org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:965), org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006), org.springframework.web.servlet.FrameworkServlet.doDelete(FrameworkServlet.java:931), javax.servlet.http.HttpServlet.service(HttpServlet.java:534), org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883), javax.servlet.http.HttpServlet.service(HttpServlet.java:596), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:209), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), com.yq.luckdraw.commons.LoginFilter.doFilter(LoginFilter.java:57), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.HiddenHttpMethodFilter.doFilterInternal(HiddenHttpMethodFilter.java:94), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201), org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:117), org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:178), org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:153), org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167), org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90), org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492), org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130), org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93), org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74), org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:343), org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:389), org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63), org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:926), org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791), org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49), org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191), org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659), org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61), java.lang.Thread.run(Thread.java:748)]
+2023-11-30 09:16:50.935 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:51.419 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:16:57.532 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:17:43.573 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:17:44.051 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:17:48.963 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:18:50.482 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:18:50.972 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:18:54.166 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:19:09.851 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:19:12.503 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:19:23.347 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:19:23.819 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:19:29.810 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:21:05.515 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:21:06.004 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:21:09.257 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:21:15.866 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:21:18.548 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:21:20.332 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:21:20.332 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:21:20.332 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:21:23.251 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:21:24.657 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:21:25.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:21:28.797 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:08.263 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:08.750 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:21.004 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:22.266 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:24.072 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:24.817 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:24.817 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2023-11-30 09:22:24.817 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:39.951 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:40.425 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:44.079 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:44.881 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:46.516 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:49.779 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:51.394 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:52.441 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:54.816 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:55.526 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:55.998 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:56.347 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:22:58.235 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/pager
+2023-11-30 09:22:58.251 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/pager
+2023-11-30 09:22:58.251 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/pager
+2023-11-30 09:23:01.551 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:23:03.182 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/pager
+2023-11-30 09:23:04.716 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /prize/select/pager
+2023-11-30 09:23:04.716 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /prize/select/pager
+2023-11-30 09:23:04.716 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /prize/select/pager
+2023-11-30 09:23:04.732 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.748 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.763 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.763 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.763 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.763 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.763 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:04.763 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2023-11-30 09:23:10.678 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2023-11-30 09:23:12.650 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:23:12.650 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/select/pager
+2023-11-30 09:23:12.666 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:23:24.769 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/delete
+2023-11-30 09:23:24.769 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/delete
+2023-11-30 09:23:24.769 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/delete
+2023-11-30 09:23:36.151 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:23:43.974 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/delete
+2023-11-30 09:23:43.975 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/delete
+2023-11-30 09:23:43.978 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/delete
+2023-11-30 09:23:49.113 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:24:44.731 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:24:45.219 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:24:49.420 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:24:49.420 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /auth/select
+2023-11-30 09:24:49.420 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:24:49.420 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/select/userAuth
+2023-11-30 09:24:49.420 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:24:49.420 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:24:55.297 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:24:55.297 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:24:55.297 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/select/userAuth
+2023-11-30 09:24:55.297 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:25:03.642 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/delete
+2023-11-30 09:25:03.642 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/delete
+2023-11-30 09:25:03.642 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/delete
+2023-11-30 09:25:03.657 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:25:24.226 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:25:40.697 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:25:41.173 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:25:46.344 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:25:46.868 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:26:18.095 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:26:18.563 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:27:12.593 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:27:13.075 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:27:37.699 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:27:38.200 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:27:45.664 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:28:21.340 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:28:21.828 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:28:33.772 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:28:34.250 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:28:52.216 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:28:52.708 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:28:58.223 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:29:08.670 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:29:09.168 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:29:28.381 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:29:28.397 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/select/userAuth
+2023-11-30 09:29:28.397 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:29:28.397 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:29:42.863 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:29:42.878 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.894 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.894 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.910 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:29:42.972 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:29:55.141 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:29:55.141 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:30:14.319 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:30:14.319 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:30:14.335 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:30:14.335 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:30:14.335 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:30:14.335 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:30:14.335 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:30:14.335 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:30:14.335 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:30:14.335 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:30:14.397 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:30:39.319 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:30:39.319 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:30:50.110 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:30:52.057 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:30:52.057 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:30:56.863 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:30:56.863 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:30:56.863 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/select/userAuth
+2023-11-30 09:30:56.863 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:31:19.648 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:31:19.648 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:31:19.648 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:31:19.648 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:31:19.648 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:31:19.648 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:31:19.648 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:31:19.648 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:31:19.648 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:31:19.710 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:31:32.725 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:31:32.725 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:32:50.150 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:32:50.678 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:32:57.463 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:32:57.463 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:33:06.257 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:33:06.257 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:33:06.257 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:33:06.257 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:33:06.257 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:33:06.257 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:33:06.257 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:33:06.257 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:33:06.257 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/update/userAuth
+2023-11-30 09:33:06.257 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:33:06.272 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:33:06.272 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:33:06.272 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/update/userAuth
+2023-11-30 09:33:06.319 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:33:22.298 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:33:25.572 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:33:25.572 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:34:53.704 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:34:54.178 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:34:58.494 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:35:00.478 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:35:00.478 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:35:38.532 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:35:39.026 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:35:42.410 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:35:42.410 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:35:51.672 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:35:51.672 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:35:51.672 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/select/userAuth
+2023-11-30 09:35:51.672 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:37:20.941 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:37:21.435 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:37:32.666 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:37:32.666 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:38:00.532 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:38:01.020 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:38:06.463 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:38:06.463 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:38:20.948 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:38:20.948 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth
+2023-11-30 09:39:07.397 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:39:07.904 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/pager
+2023-11-30 09:39:12.604 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /auth/select
+2023-11-30 09:39:12.604 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAuth

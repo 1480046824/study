@@ -54,10 +54,9 @@ public class Prize implements Serializable {
     /**
      * 期数
      */
-    @NotNull(message = "奖品期数不能为空",groups = {
-            UpdateGroup.ValidateSequence.Validate1.class,
+    @NotNull(message = "奖品总期数不能为空",groups = {
             AddGroup.ValidateSequence.Validate1.class,})
-    private Integer prizePhase;
+    private Integer prizePhaseAll;
     /**
      * 创建日期
      */
@@ -82,7 +81,7 @@ public class Prize implements Serializable {
         this.prizeType = prizeType;
         this.prizeStatus = prizeStatus;
         this.position = position;
-        this.prizePhase = prizePhase;
+        this.prizePhaseAll = prizePhase;
         this.createTime = createTime;
         this.updateTime = updateTime;
     }
@@ -100,7 +99,7 @@ public class Prize implements Serializable {
         this.prizeType = prizeType;
         this.prizeStatus = prizeStatus;
         this.position = position;
-        this.prizePhase = prizePhase;
+        this.prizePhaseAll = prizePhase;
         this.createTime = createTime;
         this.updateTime = updateTime;
     }

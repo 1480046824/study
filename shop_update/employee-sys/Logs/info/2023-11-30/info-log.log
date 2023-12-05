@@ -1,0 +1,18 @@
+2023-11-30 09:47:47.004 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-11-30 09:47:47.019 INFO  com.yq.luckdraw.LuckdrawApplication - Starting LuckdrawApplication using Java 1.8.0_144 on PC-20210721MPHL with PID 6072 (G:\idea\idea_project\study\shop_update\employee-sys\employee-sys-luckprize\target\classes started by Administrator in G:\idea\idea_project\study\shop_update\employee-sys)
+2023-11-30 09:47:47.019 INFO  com.yq.luckdraw.LuckdrawApplication - No active profile set, falling back to 1 default profile: "default"
+2023-11-30 09:47:47.779 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2023-11-30 09:47:47.779 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2023-11-30 09:47:47.810 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2023-11-30 09:47:47.966 INFO  org.springframework.context.annotation.ConfigurationClassEnhancer - @Bean method SwaggerAutoConfiguration.docketBeanFactoryPostProcessor is non-static and returns an object assignable to Spring's BeanFactoryPostProcessor interface. This will result in a failure to process annotations such as @Autowired, @Resource and @PostConstruct within the method's declaring @Configuration class. Add the 'static' modifier to this method to avoid these container lifecycle issues; see @Bean javadoc for complete details.
+2023-11-30 09:47:48.219 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8081 (http)
+2023-11-30 09:47:48.235 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2023-11-30 09:47:48.235 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-11-30 09:47:48.235 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-11-30 09:47:48.317 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-11-30 09:47:48.317 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1251 ms
+2023-11-30 09:47:49.594 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2023-11-30 09:47:49.594 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8081 (http) with context path ''
+2023-11-30 09:47:49.797 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]
+2023-11-30 09:47:49.816 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Created new connection: rabbitConnectionFactory#22d9bc14:0/SimpleConnection@502c087e [delegate=amqp://BxSmecta@127.0.0.1:5672/, localPort= 50761]
+2023-11-30 09:47:49.847 INFO  com.yq.luckdraw.LuckdrawApplication - Started LuckdrawApplication in 3.163 seconds (JVM running for 3.772)

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+	 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	    <title>Document</title>
+		<link rel="stylesheet" href="https://unpkg.com/element-ui/lib/theme-chalk/index.css">
+	</head>
+	<body>
+
+	  <template>
+	    <div class="books" style="padding: 20px;">
+	      <!-- 1.搜索框 -->
+	      <el-form :inline="true" class="demo-form-inline">
+	        <el-form-item label="书籍名称">
+	          <el-input v-model="bookname" placeholder="书籍名称"></el-input>
+	        </el-form-item>
+	        <el-form-item>
+	          <el-button type="primary" @click="onSubmit">搜索</el-button>
+	        </el-form-item>
+	      </el-form>
+	      <!-- 2.数据表格 -->
+	      <el-table :data="tableData" stripe style="width: 100%">
+	        <el-table-column prop="id" label="书籍编号" width="180">
+	        </el-table-column>
+	        <el-table-column prop="bookname" label="书籍名称" width="180">
+	        </el-table-column>
+	        <el-table-column prop="price" label="书籍价格">
+	        </el-table-column>
+	        <el-table-column prop="booktype" label="书籍类型">
+	        </el-table-column>
+	      </el-table>
+	      <!-- 3.分页条 -->
+	      <div class="block" style="padding: 20px;">
+	        <el-pagination @size-change="handleSizeChange" @current-change="handleCurrentChange" :current-page="page"
+	          :page-sizes="[10, 20, 30, 40]" :page-size="rows" layout="total, sizes, prev, pager, next, jumper"
+	          :total="total">
+	        </el-pagination>
+	      </div>
+	    </div>
+	   
+	   
+	  </template>
+	  
+	  <script>
+	    
+	    
+			  
+			     data() {
+			       return {
+			         bookname: '',
+			         tableData: [],
+			         rows:10,
+			         page:1,
+			         total:0
+			  
+			       }
+			  
+			     },
+			     methods: {
+			       // 定义一个查询的方法，方便调用减少代码冗余
+			       query(params) {
+			         // 向后台请求数据的访问路径
+			         let url = "http://192.168.1.8:8080/prize/select/like";
+			         this.axios.get(url, {
+			           params: params
+			         }).then(r => {
+			           console.log(r);
+			           this.tableData = r.data.rows;
+			           this.total = r.data.total;
+			         }).catch(e => {
+			  
+			         })
+			       },
+			       onSubmit() {
+			         let params = {
+			           bookname: this.bookname,
+			         }
+			         // 调用查询方法
+			         this.query(params);
+			       },
+			       handleSizeChange(r) { //当页大小发生变化
+			         // 输出查看
+			         console.log("当前页大小:"+r);
+			         let params = {
+			           bookname: this.bookname,
+			           rows:r,
+			           page:this.page
+			         }
+			         // 调用查询方法
+			         this.query(params);
+			       },
+			       handleCurrentChange(p) { //当前页页码发生变化
+			         // 输出查看
+			         console.log("当前页码:"+p);
+			         let params = {
+			           bookname: this.bookname,
+			           page:p,
+			           rows:this.rows
+			         }
+			         // 调用查询方法
+			         this.query(params);
+			       }
+			     },
+			     created() {
+			  
+			       // 调用查询方法
+			       this.query({});
+			     }
+			  
+			 </script>
+			 
+
+	 
+	  </body>
+	
+</html>

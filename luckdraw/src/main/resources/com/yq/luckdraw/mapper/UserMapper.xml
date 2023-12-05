@@ -79,4 +79,55 @@
 
 	</update>
 
+    <!-- 分页查询 -->
+	<select id="selectPager" parameterType="java.util.Map"
+		resultMap="result">
+		select
+		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`
+		from
+		`p_user`
+		limit
+		 #{page},#{size}
+	</select>
+	<!--查询User表总条数 -->
+    <select id="selectAllCount" resultType="long">
+        select count(1) from `p_user`
+    </select>
+
+
+    <!--模糊匹配user -->
+    <select id="selectLikeMatching"
+        resultMap="result">
+        select
+       `user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`
+        from
+        `p_user`
+        <trim prefix = "where" prefixOverrides = "and">
+            <if test="userName!=null and userName!='' ">`user_name` like '%${userName}%' </if>
+            <if test="userCategory!=null and userCategory!='' ">and `user_category` = #{userCategory}</if>
+        </trim>
+    </select>
+
+
+    <!--删除用户	-->
+    <delete id = "deleteByIds" >
+        delete from
+            `p_user`
+        <trim prefix = "where">
+            <if test="ids != null and ids.length > 0 ">`user_id`  in
+                <foreach collection="ids" item="id" index="index" open="(" close=")" separator=","> #{id}
+               </foreach>
+            </if>
+        </trim>
+    </delete>
+
+    <select id="selectById"
+    		resultMap="result">
+    		select
+    		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`
+    		from
+    		`p_user`
+    		where
+    		`user_id` = #{userId};
+    	</select>
 </mapper>

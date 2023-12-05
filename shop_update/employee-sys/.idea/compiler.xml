@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="xuecheng-plus-base" />
+        <module name="employee-sys-user" />
+        <module name="employee-sys-gateway" />
+        <module name="xuecheng-plus-content" />
+        <module name="employee-sys-prize" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="employee-sys" target="1.8" />
+      <module name="employee-sys-gateway" target="1.8" />
+      <module name="employee-sys-prize" target="1.8" />
+      <module name="employee-sys-user" target="8" />
+      <module name="luckdraw" target="1.8" />
+      <module name="shop" target="8" />
+      <module name="xuecheng-plus-base" target="1.8" />
+      <module name="xuecheng-plus-content" target="1.8" />
+      <module name="xuecheng-plus-parent" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="employee-sys-gateway" options="-parameters" />
+      <module name="employee-sys-prize" options="-parameters" />
+      <module name="employee-sys-user" options="-parameters" />
+      <module name="luckdraw" options="-parameters" />
+      <module name="shop" options="-parameters" />
+      <module name="xuecheng-plus-base" options="-parameters" />
+      <module name="xuecheng-plus-content" options="-parameters" />
+      <module name="xuecheng-plus-parent" options="-parameters" />
+    </option>
+  </component>
+</project>

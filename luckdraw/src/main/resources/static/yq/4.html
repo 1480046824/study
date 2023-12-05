@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+	</head>
+	<link rel="stylesheet" href="css/4.css">
+<script src="js/jquery.js"></script>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://cdn.staticfile.org/twitter-bootstrap/3.3.7/css/bootstrap.min.css"> 
+		<script src="https://cdn.staticfile.org/twitter-bootstrap/3.3.7/js/bootstrap.min.js"></script>
+	<body>
+		<div class="all">
+			<div class="topnav" id="myTopnav" >
+				<a href="3.html" style="text-decoration: none;">主页</a>
+				<a href="index.html" style="text-decoration: none;">库存</a>
+				<a href="4.html" style="text-decoration: none;">后台记录</a>
+				<a href="5.html" style="text-decoration: none;">中奖记录</a>
+				<a href="6.html" style="text-decoration: none;">用户信息</a>
+				<a href="login3.html" style="text-decoration: none;">完善信息</a>
+				<a onclick="tc()" style="text-decoration: none;">退出</a>
+				<div style="margin-left:1500px;">
+					<a>当前用户:</a>
+					<a id="zhanghao"></a>
+				</div>
+				<a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+			</div>
+
+			<div>
+				<h1>中奖记录：</h1>
+				<div>
+					<p style="font-size: 20px;">用户账号：<input type="text" style="padding:4px;font-size: 15px;"
+							id="Account">
+						中奖日期：<input type="date" style="padding:4px;font-size: 15px;" id="date">
+						<button style="font-size: 18px;" onclick="hunt()">搜索</button>
+					</p>
+
+				</div>
+				<div style="text-align: center;">
+					<table id="table">
+
+					</table>
+					<div style="margin-top:5px;">
+						<tr>
+							<td style="font-size:16px;">
+								<p style="font-size:16px;">总页数: <a id="allpag"></a> 页 共<a id="total"></a> 条
+								转到：<input type="number" id="pag" value="1" style="font-size: 15px;"> 每页：<input id="mg"
+									type="number" value="12" style="font-size: 15px;"> <button onclick="tz()"
+									style="font-size: 15px;">跳转</button>
+								<button style="font-size: 15px;" onclick="syy()">上一页</button>
+								<button style="font-size: 15px;" onclick="xyy()">下一页</button>
+								</p>
+							</td>
+						</tr>
+					</div>
+
+				</div>
+
+			</div>
+
+
+	</body>
+
+	<script type="text/javascript" src="js/axios.js"></script>
+	<script>
+		var prompt = function (message, style, time)
+				{
+				    style = (style === undefined) ? 'alert-success' : style;
+				    time = (time === undefined) ? 1600 : time;
+				    $('<div id="promptModal">')
+				        .appendTo('body')
+				        .addClass('alert '+ style)
+				        .css({"display":"block",
+				            "z-index":99999,
+				            "left":($(document.body).outerWidth(true) - 120) / 2,
+				            "top":($(window).height() - 45) / 2,
+				            "position": "absolute",
+				            "padding": "20px",
+				            "border-radius": "5px"})
+				        .html(message)
+				        .show()
+				        .delay(time)
+				        .fadeOut(10,function(){
+				            $('#promptModal').remove();
+				        });
+				};
+				 
+				// 成功提示
+				var success_prompt = function(message, time)
+				{
+				    prompt(message, 'alert-success', time);
+				};
+				 
+				// 失败提示
+				var fail_prompt = function(message, time)
+				{
+				    prompt(message, 'alert-danger', time);
+				};
+				 
+				// 提醒
+				var warning_prompt = function(message, time)
+				{
+				    prompt(message, 'alert-warning', time);
+				};
+				 
+				// 信息提示
+				var info_prompt = function(message, time)
+				{
+				    prompt(message, 'alert-info', time);
+				};
+				 
+				
+		
+		window.onload = function() {
+			
+			jl();
+			let userName = localStorage.getItem("userAccount");
+			var zhanghao = document.getElementById('zhanghao');
+			zhanghao.innerHTML = (userName);
+			
+		}
+		
+
+		
+
+		function jl() {
+			let userName = localStorage.getItem("userAccount");
+			let page = document.getElementById('pag').value;
+			let size = document.getElementById('mg').value;
+			//console.log(page);
+
+			axios({
+				method: "get",
+				url: "http://192.168.1.3:8080/record/select/pager?page=" + page + "&size=" + size,
+				headers: {
+					'Access-Token': userName
+				}
+
+			}).then(function(response) {
+				//console.log(response.data.code);
+				if (response.data.code === 0) {
+					window.location="403.html"
+					}
+				let prize = response.data.data.data;
+				var a = response.data.data.total;
+				var total = document.getElementById('total');
+				total.innerHTML=(a);
+				let allpage = Math.ceil(a/size);
+				var totalpage = document.getElementById('allpag');
+				allpag.innerHTML=(allpage);
+				let tbData = "<tr>" +
+				"<td>序号</td>" +
+					"<td>用户账号</td>" +
+					"<td>获得奖品</td>" +
+					"<td>中奖日期</td>" +
+					"<td>创建时间</td>" +
+					"<td>联系电话</td>" +
+					"<td>操作</td>" +
+					"</tr>";
+
+				for (var i = 0; i < prize.length; i++) {
+
+					let record = prize[i];
+					//console.log(record)
+					tbData = tbData + "<tr>" +
+					"<td>" + i + "</td>" +
+						"<td>" + record.userAccount + "</td>" +
+						"<td>" + record.prizeName + "</td>" +
+						"<td type='date'>" + record.daily + "</td>" +
+						"<td>" + record.createTime + "</td>" +
+						"<td>" + record.iphoneNum + "</td>" +
+						"<td><button onclick='dell(" + record.recordId + ")' data-type='" + record.recordId +
+						"'>删除</button></td>" +
+						"</tr>";
+					//console.log(tbData);
+					document.getElementById("table").innerHTML = tbData;
+				}
+				var oTable = document.getElementById("table");
+				    for(var i=1;i<oTable.rows.length;i++){
+				    oTable.rows[i].cells[0].innerHTML = (i);
+				}
+				if (response.data.code === 1) {
+					
+					if(prize.length == 0){
+						document.getElementById("table").innerHTML = "此页为空";
+						info_prompt("未查询到数据");
+					}
+					}
+				
+				
+			})
+		}
+
+
+		function hunt() {
+			let Account = document.getElementById('Account').value;
+			let time = document.getElementById('date').value;
+			let page = document.getElementById('pag').value;
+			let size = document.getElementById('mg').value;
+			let userName = localStorage.getItem("userAccount");
+
+			axios({
+				method: "get",
+				url: "http://192.168.1.3:8080/record/select/like?userAccount=" + Account + "&date=" + time,
+				headers: {
+					'Access-Token': userName
+				}
+			}).then(function(response) {
+				if(response.data.code == 1){
+				let prize = response.data.data;
+				var a = response.data.data.total;
+				console.log(a)
+				var total = document.getElementById('total');
+				total.innerHTML=(a);
+				let allpage = Math.ceil(a/size);
+				var totalpage = document.getElementById('allpag');
+				allpag.innerHTML=(allpage);
+				if (prize.data.length == 0) {
+					
+					var total = document.getElementById('total');
+					total.innerHTML= 0;
+					allpag.innerHTML=0;
+						console.log(1111111)
+						document.getElementById("table").innerHTML = prize.data;
+					//alert('查询为空');
+					info_prompt("未查询到数据");
+				}else{
+					
+					let prize = response.data.data.data;
+				console.log(response.data)
+				let Data = "<tr>" +
+				"<td>序号</td>" +
+					"<td>用户账号</td>" +
+					"<td>获得奖品</td>" +
+					"<td>中奖日期</td>" +
+					"<td>创建时间</td>" +
+					"<td>联系电话</td>" +
+					"<td>操作</td>" +
+					"</tr>";
+
+				for (var i = 0; i < prize.length; i++) {
+					console.log(prize.length)
+					let record = prize[i];
+					Data = Data + "<tr>" +
+					"<td>" + i + "</td>" +
+						"<td>" + record.userAccount + "</td>" +
+						"<td>" + record.prizeName + "</td>" +
+						"<td>" + record.daily + "</td>" +
+						"<td>" + record.createTime + "</td>" +
+						"<td>" + record.iphoneNum + "</td>" +
+						"<td><button onclick='dell(" + record.recordId + ")' data-type='" + record.recordId +
+						"'>删除</nutton></td>" +
+						"</tr>";
+					document.getElementById("table").innerHTML = Data;
+					success_prompt("查询成功");
+				}
+				
+				var oTable = document.getElementById("table");
+				    for(var i=1;i<oTable.rows.length;i++){
+				    oTable.rows[i].cells[0].innerHTML = (i);
+				}
+				 
+					
+				 }
+				
+				}
+
+			})
+		}
+
+		function syy() {
+			
+			var pag = document.getElementById('pag');
+			pag.value = parseInt(pag.value) - 1;
+			let size = document.getElementById('mg').value;
+			let userName = localStorage.getItem("userAccount");
+			axios({
+				method: "get",
+				url: "http://192.168.1.3:8080/record/select/pager?page=" + pag.value + "&size=" + size,
+				headers: {
+					'Access-Token': userName
+				}
+
+			}).then(function(response) {
+				let prize = response.data.data.data;
+				var a = response.data.data.total;
+				var total = document.getElementById('total');
+				total.innerHTML=(a);
+				let allpage = Math.ceil(a/size);
+				var totalpage = document.getElementById('allpag');
+				allpag.innerHTML=(allpage);
+				console.log(prize)
+				let tbData = "<tr>" +
+				"<td>序号</td>" +
+					"<td>用户账号</td>" +
+					"<td>获得奖品</td>" +
+					"<td>中奖日期</td>" +
+					"<td>创建时间</td>" +
+					"<td>联系电话</td>" +
+					"<td>操作</td>" +
+					"</tr>";
+
+				for (var i = 0; i < prize.length; i++) {
+
+					let record = prize[i];
+					tbData = tbData + "<tr>" +
+					"<td>" + i + "</td>" +
+						"<td>" + record.userAccount + "</td>" +
+						"<td>" + record.prizeName + "</td>" +
+						"<td>" + record.daily + "</td>" +
+						"<td>" + record.createTime + "</td>" +
+						"<td>" + record.iphoneNum + "</td>" +
+						"<td><button onclick='dell(" + record.recordId + ")' data-type='" + record.recordId +
+						"'>删除</nutton></td>" +
+						"</tr>";
+					//console.log(tbData);
+					document.getElementById("table").innerHTML = tbData;
+				}
+				var oTable = document.getElementById("table");
+				    for(var i=1;i<oTable.rows.length;i++){
+				    oTable.rows[i].cells[0].innerHTML = (i);
+				}
+				if (response.data.code === 1) {
+					
+					if (prize.length == 0) {
+						pag.value = parseInt(pag.value) + 1;
+					}else{
+						success_prompt("翻页成功");
+					}
+				} else {
+					
+					console.log(response.data.msg)
+				}
+			}).catch((error) => {
+				pag.value = parseInt(pag.value) + 1;
+			})
+
+		}
+
+		function xyy() {
+			
+			var pag = document.getElementById('pag');
+			pag.value = parseInt(pag.value) + 1;
+			let size = document.getElementById('mg').value;
+			let userName = localStorage.getItem("userAccount");
+			
+			axios({
+				method: "get",
+				url: "http://192.168.1.3:8080/record/select/pager?page=" + pag.value + "&size=" + size,
+				headers: {
+				     'Access-Token': userName
+				  }
+
+			}).then(function(response) {
+				let prize = response.data.data.data;
+				let a = response.data.data.total;
+				var total = document.getElementById('total');
+				total.innerHTML=(a);
+				let allpage = Math.ceil(a/size);
+				var totalpage = document.getElementById('allpag');
+				allpag.innerHTML=(allpage);
+				var oTable = document.getElementById("table");
+				    for(var i=1;i<oTable.rows.length;i++){
+				    oTable.rows[i].cells[0].innerHTML = (i);
+				}
+				console.log(a);
+				//console.log(prize)
+				let tbData = "<tr>" +
+				"<td>序号</td>" +
+					"<td>用户账号</td>" +
+					"<td>获得奖品</td>" +
+					"<td>中奖日期</td>" +
+					"<td>创建时间</td>" +
+					"<td>联系电话</td>" +
+					"<td>操作</td>" +
+					"</tr>";
+
+				for (var i = 0; i < prize.length; i++) {
+					let record = prize[i];
+					//console.log(record)
+					tbData = tbData + "<tr>" +
+					"<td>" + i + "</td>" +
+						"<td>" + record.userAccount + "</td>" +
+						"<td>" + record.prizeName + "</td>" +
+						"<td>" + record.daily + "</td>" +
+						"<td>" + record.createTime + "</td>" +
+						"<td>" + record.iphoneNum + "</td>" +
+						"<td><button onclick='dell(" + record.recordId + ")' data-type='" + record.recordId +
+						"'>删除</nutton></td>" +
+						"</tr>";
+					//console.log(tbData);
+					document.getElementById("table").innerHTML = tbData;
+				}
+				var oTable = document.getElementById("table");
+				    for(var i=1;i<oTable.rows.length;i++){
+				    oTable.rows[i].cells[0].innerHTML = (i);
+				}
+	
+				if (response.data.code === 1) {
+					
+					if (prize.length == 0) {
+						pag.value = parseInt(pag.value) - 1;
+					}else{
+						success_prompt("翻页成功");
+					}
+
+				} else {
+					console.log(response.data.msg)
+				}
+			}).catch((error) => {
+				pag.value = parseInt(pag.value) - 1;
+			})
+		}
+
+		function dell(id) {
+			let userName = localStorage.getItem("userAccount");
+			console.log(id)
+			axios({
+				method: "DELETE",
+				url: "http://192.168.1.3:8080/record/delete?ids=" + id,
+				headers: {
+				     'Access-Token': userName
+				  }
+
+			}).then(function(response) {
+				jl();
+				//alert("删除成功");
+				success_prompt("删除成功");
+			})
+		}
+		
+		function tz(){
+			let page = document.getElementById('pag').value;
+			let size = document.getElementById('mg').value;
+			jl();
+		}
+
+		function tc() {
+			let userName = localStorage.getItem("userAccount");
+			axios({
+				method: "get",
+				url: "http://192.168.1.3:8080/user/logout?userAccount=" + userName,
+				headers: {
+					'Access-Token': userName,
+				}
+			}).then(function(response) {
+				console.log(response)
+				let res = response.data;
+
+				if (response.data.code === 1) {
+					window.location.href = "login2.html"
+
+				} else {
+					alert(res.msg)
+				}
+			})
+		}
+	</script>
+</html>

@@ -3,10 +3,10 @@
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
 <mapper namespace="com.yq.luckdraw.mapper.RecordMapper">
-	<resultMap id="result" type="com.yq.luckdraw.pojo.Record">
+	<resultMap id="result" type="com.yq.luckdraw.pojo.dto.RecordDto">
 		<result column="record_id" property="recordId" />
-		<result column="user_id" property="userId" />
-		<result column="member_mobile" property="memberMobile" />
+		<result column="user_account" property="userAccount" />
+		<result column="iphone_num" property="iphoneNum" />
 		<result column="prize_id" property="prizeId" />
 		<result column="result" property="result" />
 		<result column="daily" property="daily" />
@@ -20,8 +20,8 @@
 		`luck_draw_record`
 		<trim prefix="(" suffix=")" suffixOverrides=",">
 			<if test="recordId!=null and recordId!='' ">`record_id`,</if>
-			<if test="userId!=null and userId!='' ">`user_id`,</if>
-			<if test="memberMobile!=null and memberMobile!='' ">`member_mobile`,</if>
+			<if test="userAccount!=null and userAccount!='' ">`user_account`,</if>
+			<if test="iphoneNum!=null and iphoneNum!='' ">`iphone_num`,</if>
 			<if test="prizeId!=null and prizeId!='' ">`prize_id`,</if>
 			<if test="result!=null and result!='' ">`result`,</if>
 			<if test="daily!=null ">`daily`,</if>
@@ -31,8 +31,8 @@
 		values
 		<trim prefix="(" suffix=")" suffixOverrides=",">
 			<if test="recordId!=null and recordId!='' ">#{recordId},</if>
-			<if test="userId!=null and userId!='' ">#{userId},</if>
-			<if test="memberMobile!=null and memberMobile!='' ">#{memberMobile},</if>
+			<if test="userAccount!=null and userAccount!='' ">#{userAccount},</if>
+			<if test="iphoneNum!=null and iphoneNum!='' ">#{iphoneNum},</if>
 			<if test="prizeId!=null and prizeId!='' ">#{prizeId},</if>
 			<if test="result!=null and result!='' ">#{result},</if>
 			<if test="daily!=null  ">#{daily},</if>
@@ -40,4 +40,63 @@
 			<if test="updateTime!=null  ">#{updateTime},</if>
 		</trim>
 	</insert>
+
+	<!-- 分页查询 -->
+	<select id="selectPager" parameterType="java.util.Map"
+			resultMap="result">
+		select
+		`record_id`,`user_account`,`iphone_num`,`prize_id`,`result`,`daily`,`create_time`,`update_time`
+		from
+		`luck_draw_record`
+		limit
+		 #{page},#{size}
+	</select>
+	<!--查询User表总条数 -->
+	<select id="selectAllCount" resultType="long">
+    		select count(1) from `luck_draw_record`
+    	</select>
+
+
+	<!--模糊匹配user -->
+	<select id="selectLikeMatching"
+			resultMap="result">
+		select
+		`record_id`,`user_account`,`iphone_num`,`prize_id`,`result`,`daily`,`create_time`,`update_time`
+		from
+		`luck_draw_record`
+		<trim prefix = "where" prefixOverrides = "and">
+			<if test="userAccount!=null and userAccount!='' "> and `user_account` = #{userAccount} </if>
+			<if test="daily!=null " >and `daily` = #{daily}</if>
+		</trim>
+		<if test="page!=null and size!=null">limit #{page},#{size}</if>
+	</select>
+	<!--根据用户账号和中奖日期模糊查询luck_draw_record表条数 -->
+	<select id="selectCountByLikeMatching" resultType="long">
+    		select count(1) from `luck_draw_record`
+		<trim prefix = "where" prefixOverrides = "and">
+			<if test="userAccount!=null and userAccount!='' "> and `user_account` = #{userAccount} </if>
+			<if test="daily!=null " >and `daily` = #{daily}</if>
+		</trim>
+    	</select>
+
+	<!--删除奖品记录	-->
+	<delete id = "deleteByIds" >
+		delete from
+		`luck_draw_record`
+		<trim prefix = "where">
+			<if test="array != null and array.length > 0 ">`record_id`  in
+				<foreach collection="ids" item="id" index="index" open="(" close=")" separator=","> #{id}
+				</foreach>
+			</if>
+		</trim>
+	</delete>
+
+	<!--删除奖品记录	-->
+	<delete id = "deleteByPrizeId" >
+		delete from
+		`luck_draw_record`
+		<trim prefix = "where">
+			`prize_id` = #{prizeId}
+		</trim>
+	</delete>
 </mapper>

@@ -1,0 +1,13 @@
+#配置gateway-路由
+spring:
+  cloud:
+    gateway:
+      routes: # 可以配置多个路由
+        - id: prize-service # 路由id，没有固定规则但要求唯一
+          uri:  http://localhost:8081 # 匹配后提供服务的路由地址
+          predicates:
+            - Path=/auths/**,/error/**,/medias/**,/prize/**,/record/**,/users/**, #路径相匹配的进行路由
+        - id: user-service # 路由id，没有固定规则但要求唯一
+          uri:  http://localhost:8081 # 匹配后提供服务的路由地址
+          predicates:
+            - Path=/auth/**,/department/**,/logs/**,/media/**,/task/**,/userAuth/**,/user/** # 路径相匹配的进行路由

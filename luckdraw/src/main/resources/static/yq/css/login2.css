@@ -1,0 +1,146 @@
+*{/*初始值*/
+    padding: 0;
+    margin: 0;
+}
+body{
+    width: 100vw;/*设置视图宽度*/
+    height: 100vh;/*设置视图高度*/
+    background-image: url(../img/bjt1.jpg);/*导入背景图*/
+    display: flex;/*弹性布局*/
+    align-items: center;/*设置水平+垂直居中*/
+    justify-content: center;/*设置弹性布局居中*/
+    
+}
+.frame{
+    position: relative;/*设置相对布局*/
+    width: 520px;/*设置宽度*/
+    height: 520px;/*设置高度*/
+    background: rgba(255, 255, 255, 0.5);/*设置背景颜色及透明度*/
+    display: flex;/*弹性布局*/
+    flex-direction: column;/*使元素纵向排列*/
+    align-items: center;/*设置水平+垂直居中*/
+    border-radius: 5%;/*设置边缘弧度*/
+    box-shadow: 0px 10px 40px 15px rgba(0, 0, 0, 0.8);/*设置盒子边缘阴影(rgba的a表示颜色透明度)*/
+    line-height: 50px;
+    background: linear-gradient(to bottom,transparent 30%,rgb(71, 5, 65));;/*设置颜色从下到上为透明渐变*/
+}
+
+
+.frame1{
+    position: relative;/*设置相对布局*/
+    width: 520px;/*设置宽度*/
+    height: 420px;/*设置高度*/
+    background: rgba(255, 255, 255, 0.5);/*设置背景颜色及透明度*/
+    display: flex;/*弹性布局*/
+    flex-direction: column;/*使元素纵向排列*/
+    align-items: center;/*设置水平+垂直居中*/
+    border-radius: 5%;/*设置边缘弧度*/
+    box-shadow: 0px 10px 40px 15px rgba(0, 0, 0, 0.8);/*设置盒子边缘阴影(rgba的a表示颜色透明度)*/
+    line-height: 50px;
+    background: linear-gradient(to bottom,transparent 30%,rgb(71, 5, 65));;/*设置颜色从下到上为透明渐变*/
+}
+
+.biaoti{
+	
+    margin-top: 45px;/*设置距离顶部位置*/
+    font-size: 25px;/*设置字体大小*/
+    font-family:'隶书';/*设置字体*/
+    color: rgb(255, 255, 222); /*设置颜色*/
+}
+/*输入账号部分*/    
+#username{
+	text-align: center;
+	font-size: 15px;
+    height: 40px;/*设置高度*/
+    width: 300px;/*设置宽度*/
+    border-radius: 10px;/*设置边缘弧度*/
+    border: 2px solid rgb(255, 255, 255);/*设置边缘线条粗细及颜色*/
+    background: rgba(255, 255, 255, 0);/*设置透明度*/
+    margin-top: 20px;/*设置距离顶部位置*/
+}
+/*输入密码部分*/
+#password{
+	text-align: center;
+	font-size: 15px;
+    height: 40px;/*设置高度*/
+    width: 300px;/*设置宽度*/
+    border-radius: 10px;/*设置边缘弧度*/
+    border: 2px solid rgb(255, 255, 255);/*设置边缘线条粗细及颜色*/
+    background: rgba(255, 255, 255, 0);/*设置透明度*/
+    margin-top: 20px;/*设置距离顶部位置*/
+
+}
+
+#iphoneNum{
+	text-align: center;
+	font-size: 15px;
+	height: 40px;/*设置高度*/
+	width: 300px;/*设置宽度*/
+	border-radius: 10px;/*设置边缘弧度*/
+	border: 2px solid rgb(255, 255, 255);/*设置边缘线条粗细及颜色*/
+	background: rgba(255, 255, 255, 0);/*设置透明度*/
+	margin-top: 5px;/*设置距离顶部位置*/
+	
+	
+}
+
+#email{
+	text-align: center;
+	font-size: 15px;
+	height: 40px;/*设置高度*/
+	width: 300px;/*设置宽度*/
+	border-radius: 10px;/*设置边缘弧度*/
+	border: 2px solid rgb(255, 255, 255);/*设置边缘线条粗细及颜色*/
+	background: rgba(255, 255, 255, 0);/*设置透明度*/
+	margin-top: 5px;/*设置距离顶部位置*/
+}
+
+#userId{
+	text-align: center;
+	font-size: 15px;
+	height: 40px;/*设置高度*/
+	width: 300px;/*设置宽度*/
+	border-radius: 10px;/*设置边缘弧度*/
+	border: 2px solid rgb(255, 255, 255);/*设置边缘线条粗细及颜色*/
+	background: rgba(255, 255, 255, 0);/*设置透明度*/
+	margin-top: 5px;/*设置距离顶部位置*/
+}
+
+
+/*点击登录部分*/
+.dianji{
+    text-align: center;/*字体居中*/
+    width: 310px;/*设置宽度*/
+	height: 45px;
+	margin-left:40px;
+    border: 2px solid #fff;/*设置边缘线条粗细及颜色*/
+    border-radius: 10px;/*设置边缘弧度*/
+    background: rgba(0, 0, 0, 0.1);/*设置透明度*/
+    box-shadow: 0px 10px 40px 15px rgba(255, 255, 255, 0.3);/*设置盒子边缘阴影(rgba的a表示颜色透明度)*/
+    margin-top: 20px;/*设置距离顶部位置*/
+font-size: 15px;/*设置字体大小*/
+    font-family: '隶书';/*设置字体*/
+    color: azure;/*设置颜色*/
+}
+
+/*设置鼠标触碰到登录时背景颜色变换*/
+.dianji:hover{
+    background-color: rgb(0, 0, 0);/*设置背景变换颜色*/
+    transition: 1.2s;/*变换速度*/
+}
+
+#back{
+	display:none;
+	text-align: center;/*字体居中*/
+	    width: 150px;/*设置宽度*/
+		height: 42px;
+	    border: 2px solid #fff;/*设置边缘线条粗细及颜色*/
+	    border-radius: 10px;/*设置边缘弧度*/
+	    background: rgba(0, 0, 0, 0.1);/*设置透明度*/
+	    box-shadow: 0px 10px 40px 15px rgba(255, 255, 255, 0.3);/*设置盒子边缘阴影(rgba的a表示颜色透明度)*/
+	    margin-top: 20px;/*设置距离顶部位置*/
+	font-size: 15px;/*设置字体大小*/
+	    font-family: '隶书';/*设置字体*/
+	    color: azure;/*设置颜色*/
+	
+}

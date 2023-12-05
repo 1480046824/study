@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<link rel="stylesheet" type="text/css" href="css/1.css">
+		<link rel="stylesheet" href="css/index.css">
+		<script src="js/jquery.js"></script>
+		<script src="plugins/vue/vue2.js"></script>
+		
+		<title>库存</title>
+		<style>
+			img{
+				height: 50px;
+				width: 50px;
+			}
+		</style>
+		
+	</head>
+
+	<body>
+		<div>
+			<div class="topnav" id="myTopnav">
+				<a href="3.html" >主页</a>
+				<a href="index.html">库存</a>
+				<a href="4.html">后台记录</a>
+				<a href="5.html">中奖记录</a>
+				<a href="6.html">用户信息</a>
+				<a onclick="tc()">退出</a>
+				<div style="margin-left:1500px;">
+					<a >当前用户:</a>
+					<a id="zhanghao"></a>
+				</div>
+				<a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+			</div>
+			
+			<tr >
+				<div style="font-size:20px; margin-top:10px;">
+					奖品名称:<input type="text" id="name" style="font-size:20px;">  
+			     奖品类型:<select id="prizeType2" style="width:163px; height:30px;">
+					<option selected disabled="disabled" label=" --请选择--" >
+					    </option >
+					        <option  value="1">1</option>
+					        <option  value="2">2</option>
+					        <option value="3">3</option>
+							<option value="4">4</option>
+							<option value="5">5</option>
+					</select>
+					<button style="font-size:20px;" onclick="search()">查询</button>
+					<a style="margin-left:50px;font-size:20px;">增加：<button onClick="open_log()" style="font-size:20px;text-align: center;">增加商品</button></a>
+				</div>
+			</tr>
+			
+			<div style="padding-left:0px; margin-top:20px;">
+
+				<table id="mytable" cellpadding="0" cellspacing="0" border="1">
+					<tr class="title" style="height:40px;">
+						<td>奖品名称</td>
+						<td>奖品数量</td>
+						<td>奖品价值</td>
+						<td>奖品类型</td>
+						<td>奖品图片</td>
+						<td>更新日期</td>
+						<td>奖品概率</td>
+						<td>人员类型</td>
+						<td>奖品期数</td>
+						<td>奖品状态</td>
+						<td>操作</td>
+					</tr>
+
+					<tr class="box">
+						<td><input type="text" class="inputNoBorder" /></td>
+						<td><input /></td>
+						<td><input name="prize" type="text" class="inputNoBorder" /></td>
+						<td><input /></td>
+						<td><input class="image" /></td>
+						<td><input name="updateTime" type="text" class="inputNoBorder" /></td>
+						<td><input type="text" class="inputNoBorder" class="inputNoBorder" /></td>
+						<td><input name="userCategory" type="text" class="inputNoBorder" /></td>
+						<td><input name="prizePhase" type="text" class="inputNoBorder" /></td>
+						<td><input name="prizeStatus" class="inputNoBorder" value="0">禁用
+							<input class="inputNoBorder" value="1">启用
+						</td>
+						<td><button>修改</button>
+							<button onclick="del()">删除</button>
+						</td>
+					</tr>
+				</table>
+
+
+				<div style="font-size:15px;">
+	
+					<td >
+					<div style="font-size:15px; margin-top:20px; text-align: center;">
+							<p style="font-size:15px;">总页数: <a style="font-size:15px;" id="totalpage"></a> 页 共 <a style="font-size:15px;" id="total"></a> 条
+							转到：<input type="number" id="page" style="text-align: center;font-size:15px;" value="1">   每页：<input id="msg" type="number" style="text-align: center;font-size:15px;" value="10"> <button style="font-size:15px;" onclick="jump()">跳转</button>
+							<button style="font-size:15px;" onclick="last()">上一页</button>
+							<button style="font-size:15px;" onclick="next()">下一页</button>
+
+						</div>
+					</td>
+
+
+				</div>
+				<div style="margin-top: 100px;" id="body">
+
+					<div id="bg"></div>
+					<div id="log" style="display:none;">
+						<input style="margin-left: 280px;" id="close_log" type="button" title="退出" value="x" onClick="close_log()" />
+						<p style="text-align: center; font-size: 20px;">添加奖品</p>
+						<form id="form1" style="display: block;text-align: center;">
+
+							<p>奖品名称:<input type="text" id="prizeName" /></p>
+							<p>奖品类型: <select id="prizeType" style="width:163px;">
+							<option selected disabled="disabled" label=" --请选择--" >
+							    </option >
+							        <option  value="1">1</option>
+							        <option  value="2">2</option>
+							        <option value="3">3</option>
+									<option value="4">4</option>
+									<option value="5">5</option>
+							</select></p>
+							<p>用户类别: <select id="userCategory" style="width:163px;">
+							<option selected disabled="disabled" label=" --请选择--" >
+							    </option >
+							        <option  value="1">1</option>
+							        <option  value="2">2</option>
+							        <option value="3">3</option>
+							</select></p>
+							<p>奖品数量:<input type="number" id="prizePhase" /></p>
+							<p>奖品概率:<input type="number" id="probability" step="0.01"/></p>	
+							<p >奖品状态:奖品状态:<input type="radio" name="st" value="true" />启用<input type="radio" name="st"  value="false" />禁用</p>
+							<p style="margin-left:50px; text-align: left;">上传图片:<input style="width:150px;" id="categoryPic"  accept="image/*" type="file" multiple="multiple" name="image" @Change="onChange($event)" /> </p>
+
+							<p>
+								<input type="reset" value="清空" />
+								<button onClick="close_log()">取消</button>
+
+							<p>
+						</form>
+
+					</div>
+				</div>
+				<div style="margin-top: 100px;">
+					<div id="bg"></div>
+
+					<form id="form2" style="display: none;text-align: center; height:280px;">
+						<p style="margin-left: 280px;"><button onclick="close()" title="退出" >X</button></p>
+						<p style="text-align: center; font-size: 20px;">修改奖品</p>
+						<p style="display: none;">奖品id:<input type="text" id="prizeid1" class="inputNoBorder"/></p>
+						<p style="display: none;">人员类别:<input type="text" id="userCategory1" class="inputNoBorder"/></p>
+						<p>奖品名称:<input type="text" id="prizeName1" /></p>
+						<!-- <p>奖品类型:<input type="text" id="prizeType1" /></p> -->
+						<p>奖品类型:<select id="prizeType1" style="width:163px;">
+						<option selected disabled="disabled" label=" --请选择--" >
+						    </option >
+						        <option  value="1">1</option>
+						        <option  value="2">2</option>
+						        <option value="3">3</option>
+								<option value="4">4</option>
+								<option value="5">5</option>
+						</select></p>
+						<p>奖品数量:<input type="number" id="prizePhase1" /></p>
+						<p>奖品状态:<input type="radio" name="st1" value="true" />启用<input type="radio" name="st1"  value="false" />禁用</p>
+						<p>奖品概率:<input type="text" id="probability1" /></p>
+							
+						<p><button onclick="qdxg()">确定修改</button> <input type="reset" value="清空" /> <button onclick="close()" title="退出" style="text-align: inherit;">取消</button></p>
+					</form>
+				</div>
+
+			</div>
+
+	</body>
+
+
+	
+	<script type="text/javascript" src="js/axios.js"></script>
+	<script type="text/javascript" src='js/index.js'></script>
+	
+
+	<script language="javascript">
+		
+
+
+	</script>
+
+
+
+</html>

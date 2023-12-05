@@ -6,6 +6,7 @@ import com.yq.luckdraw.pojo.User;
 import com.yq.luckdraw.pojo.dto.PrizeDto;
 import com.yq.luckdraw.utils.ImageUtil;
 import com.yq.luckdraw.utils.Result;
+import com.yq.luckdraw.utils.exception.BusinessException;
 import com.yq.luckdraw.utils.exception.SystemException;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
@@ -18,6 +19,7 @@ import javax.servlet.http.HttpServletResponse;
 import javax.validation.constraints.NotNull;
 import java.io.*;
 import java.util.UUID;
+
 
 @RestController
 @RequestMapping("/media")
@@ -161,9 +163,16 @@ public class MediaFilesController {
         File file = new File("E:\\idea\\idea_project\\study\\luckdraw" + path + fileName);
         //删除文件
         if (!file.delete()) {
-            throw new SystemException("删除文件失败");
+            throw new BusinessException("删除文件失败");
         }
         ;
     }
 
 }
+
+
+
+
+
+
+

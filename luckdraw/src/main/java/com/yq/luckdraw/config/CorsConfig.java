@@ -1,12 +1,16 @@
 package com.yq.luckdraw.config;
 
+import com.yq.luckdraw.commons.ProjectInterceptor;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;
+import org.springframework.web.servlet.config.annotation.InterceptorRegistry;
 import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 
 @Configuration
 public class CorsConfig implements WebMvcConfigurer {
-    
+    @Autowired
+    private ProjectInterceptor customInterceptor;
     /**
      * 解决跨越问题
      * @param registry
@@ -25,6 +29,14 @@ public class CorsConfig implements WebMvcConfigurer {
                 .maxAge(3600);
     }
 
+    /**
+     * 注册自定义的拦截器，并且定义拦截规则
+     * @param registry
+     */
+    @Override
+    public void addInterceptors(InterceptorRegistry registry) {
+        registry.addInterceptor(customInterceptor).addPathPatterns("/**");
+    }
 
 
 }

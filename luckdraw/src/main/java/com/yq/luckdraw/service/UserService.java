@@ -1,9 +1,12 @@
 package com.yq.luckdraw.service;
 
+import com.yq.luckdraw.pojo.Pager;
 import com.yq.luckdraw.pojo.Prize;
 import com.yq.luckdraw.pojo.User;
+import org.apache.ibatis.annotations.Param;
 
 import javax.servlet.http.HttpServletRequest;
+import java.util.List;
 
 /**
  * @Classname UserService
@@ -39,4 +42,32 @@ public interface UserService {
      * @return 返回用户对象
      */
     User selectByUserAccount(String userAccount);
+
+
+    /**
+     * 分页展示人员
+     *
+     * @param page 当前页码数
+     * @param size 当前每页条数
+     * @return 返回分页对象
+     */
+    Pager selectPager(Integer page, Integer size);
+
+    /**
+     * 根据用户姓名和人员类别模糊查询
+     * @param userName 用户姓名
+     * @param userCategory 用户类别
+     * @return 返回用户对象集合
+     */
+    List<User> selectLikeMatching(@Param("userName")String userName,@Param("userCategory") String userCategory);
+
+    /**
+     * 批量删除用户
+     *
+     * @param ids 用户id
+     * @return true则删除成功，返回false删除失败
+     */
+    boolean deleteByIds(long[] ids);
+
+
 }

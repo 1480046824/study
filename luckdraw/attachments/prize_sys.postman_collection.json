@@ -1,0 +1,1205 @@
+{
+	"info": {
+		"_postman_id": "5f081a8f-3d02-49ae-9d72-045c74d9e675",
+		"name": "prize_sys",
+		"description": "奖品对象（Prize）：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| prizeId | 否 | long | 奖品id |\n| prizeName | 是 | String | 奖品奖品名称 |\n| prizeUrl | 是 | String | 奖品图片地址 |\n| prizeType | 否 | Integer | 类型1:红包2:积分3:体验金4:4级奖品5:自定义 |\n| prizeStatus | 否 | boolean | 状态 |\n| position | 否 | Integer | 位置 |\n| prizePhase | 是 | Integer | 期数 |\n| createTime | 否 | Timestamp | 奖品创建日期 |\n| updateTime | 否 | Timestamp | 奖品修改日期 |\n\neg:\n\n``` json\n{\n            \"prizeId\": 8,\n            \"prizeName\": \"奖品11\",\n            \"prizeUrl\": \"/image/2021\",\n            \"prizeType\": 1,\n            \"prizeStatus\": true,\n            \"position\": null,\n            \"prizePhase\": 1000,\n            \"createTime\": \"2023-10-30T17:28:41.000+00:00\",\n            \"updateTime\": null,\n }\n\n ```\n\n\n奖品与概率dto对象（PrizeDto extends Prize）：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| prizeId | 否 | long | 奖品id |\n| prizeName | 是 | String | 奖品奖品名称 |\n| prizeUrl | 是 | String | 奖品图片地址 |\n| prizeType | 否 | Integer | 类型1:红包2:积分3:体验金4:4级奖品5:自定义 |\n| prizeStatus | 否 | boolean | 状态 |\n| position | 否 | Integer | 位置 |\n| prizePhase | 是 | Integer | 期数 |\n| createTime | 否 | Timestamp | 奖品创建日期 |\n| updateTime | 否 | Timestamp | 奖品修改日期 |\n| probabilityId | 否 | Long | 奖品概率id |\n| userCategory | 否 | String | 人员类别：1一级用户 2二级用户 3三级用户 |\n| probability | 是 | Float | 概率 |\n| prizeDayMaxTimes | 否 | Integer | 该商品平台每天最多抽中的次数 |\n| userPrizeMonthMaxTimes | 否 | Integer | 每位用户每月最多抽中该商品的次数 |\n\neg:\n\n``` json\n{\n            \"prizeId\": 8,\n            \"prizeName\": \"奖品11\",\n            \"prizeUrl\": \"/image/2021\",\n            \"prizeType\": 1,\n            \"prizeStatus\": true,\n            \"position\": null,\n            \"prizePhase\": 1000,\n            \"createTime\": \"2023-10-30T17:28:41.000+00:00\",\n            \"updateTime\": null,\n            \"probabilityId\": 123,\n            \"userCategory\": null,\n            \"probability\": 0.15,\n            \"prizeDayMaxTimes\": null,\n            \"userPrizeMonthMaxTimes\": null\n }\n\n ```\n\n奖品概率对象（Probability）：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| probabilityId | Long | 奖品概率id |\n| prizeId | Long | 奖品ID |\n| prizePhase | Integer | 奖品期数 |\n| userCategory | String | 人员类别：1一级用户 2二级用户 3三级用户 |\n| probability | Float | 概率 |\n| prizeDayMaxTimes | Integer | 该商品平台每天最多抽中的次数 |\n| userPrizeMonthMaxTimes | Integer | 每位用户每月最多抽中该商品的次数 |\n| createTime | LocalDateTime | 奖品创建日期 |\n| updateTime | LocalDateTime | 奖品修改日期 |\n\neg:\n\n``` json\n{\n            \"probabilityId\": \"奖品11\",\n            \"probabilityId\": 123,\n            \"prizePhase\": 123,\n            \"userCategory\": \"1\",\n            \"probability\": 0.15,\n            \"prizeDayMaxTimes\": null,\n            \"userPrizeMonthMaxTimes\": null\n            \"createTime\": \"2023-10-30T17:28:41.000+00:00\",\n            \"updateTime\": null\n\n }\n\n ```\n\n分页对象：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| page | Integer | 分页起始页 |\n| size | Integer | 分页起始页 |\n| data | List< T > | 返回 T（任意对象）对象 集合 |\n| total | long | 总记录条数） |\n\neg:\n\n``` json\n{\n    \"code\": 1,\n    \"data\": {\n        \"page\": 1,\n        \"size\": 4,\n        \"data\": [\n            {\n                \"prizeId\": 8,\n                \"prizeName\": \"奖品11\",\n                \"prizeUrl\": \"/image/2021\",\n                \"prizeType\": 1,\n                \"prizeStatus\": true,\n                \"position\": null,\n                \"prizePhase\": 1000,\n                \"createTime\": \"2023-10-30T17:28:14.000+00:00\",\n                \"updateTime\": \"2023-10-30T17:28:46.000+00:00\",\n                \"probabilityId\": 122,\n                \"userCategory\": null,\n                \"probability\": 0.16,\n                \"prizeDayMaxTimes\": null,\n                \"userPrizeMonthMaxTimes\": null\n            },\n            {\n                \"prizeId\": 8,\n                \"prizeName\": \"奖品11\",\n                \"prizeUrl\": \"/image/2021\",\n                \"prizeType\": 1,\n                \"prizeStatus\": true,\n                \"position\": null,\n                \"prizePhase\": 1000,\n                \"createTime\": \"2023-10-30T17:28:41.000+00:00\",\n                \"updateTime\": null,\n                \"probabilityId\": 123,\n                \"userCategory\": null,\n                \"probability\": 0.15,\n                \"prizeDayMaxTimes\": null,\n                \"userPrizeMonthMaxTimes\": null\n            }\n        ],\n        \"total\": 5\n    },\n    \"msg\": \"\"\n}\n\n ```",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "25301471"
+	},
+	"item": [
+		{
+			"name": "PrizeController",
+			"item": [
+				{
+					"name": "分页展示奖品",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Response status code is 200\", function () {",
+									"    pm.response.to.have.status(200);",
+									"});",
+									"",
+									"",
+									"pm.test(\"Verify that the 'code' field is of type integer\", function () {",
+									"  const responseData = pm.response.json();",
+									"",
+									"  pm.expect(responseData.code).to.be.a('number');",
+									"});",
+									"",
+									"",
+									"pm.test(\"Verify that the 'msg' field is of type string\", function () {",
+									"    const responseData = pm.response.json();",
+									"    ",
+									"    pm.expect(responseData.msg).to.be.a('string');",
+									"});",
+									"",
+									"",
+									"pm.test(\"Validate the 'data' field structure\", function () {",
+									"  const responseData = pm.response.json();",
+									"  ",
+									"  pm.expect(responseData).to.be.an('object');",
+									"  pm.expect(responseData.data).to.exist.and.to.be.an('object');",
+									"  pm.expect(responseData.data.page).to.exist.and.to.be.a('number');",
+									"  pm.expect(responseData.data.size).to.exist.and.to.be.a('number');",
+									"  pm.expect(responseData.data.data).to.exist.and.to.be.an('array');",
+									"});"
+								],
+								"type": "text/javascript"
+							}
+						},
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"description": "用户账号",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://192.168.1.3:8080/prize/select/pager?page=1&size=16",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"prize",
+								"select",
+								"pager"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "1",
+									"description": "当前页码数"
+								},
+								{
+									"key": "size",
+									"value": "16"
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| page | 是 | Integer | 奖品当前页码数 |\n| size | 是 | Integer | 奖品奖品当前每页条数 |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data| Pager | 分页对象（自定义对象） |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": {\n        \"page\": 1,\n        \"size\": 4,\n        \"data\": [\n            {\n                \"prizeId\": 8,\n                \"prizeName\": \"奖品11\",\n                \"prizeUrl\": \"/image/2021\",\n                \"prizeType\": 1,\n                \"prizeStatus\": true,\n                \"position\": null,\n                \"prizePhase\": 1000,\n                \"createTime\": \"2023-10-30T17:28:14.000+00:00\",\n                \"updateTime\": \"2023-10-30T17:28:46.000+00:00\",\n                \"probabilityId\": 122,\n                \"userCategory\": null,\n                \"probability\": 0.16,\n                \"prizeDayMaxTimes\": null,\n                \"userPrizeMonthMaxTimes\": null\n            },\n            {\n                \"prizeId\": 8,\n                \"prizeName\": \"奖品11\",\n                \"prizeUrl\": \"/image/2021\",\n                \"prizeType\": 1,\n                \"prizeStatus\": true,\n                \"position\": null,\n                \"prizePhase\": 1000,\n                \"createTime\": \"2023-10-30T17:28:41.000+00:00\",\n                \"updateTime\": null,\n                \"probabilityId\": 123,\n                \"userCategory\": null,\n                \"probability\": 0.15,\n                \"prizeDayMaxTimes\": null,\n                \"userPrizeMonthMaxTimes\": null\n            },\n            {\n                \"prizeId\": 8,\n                \"prizeName\": \"奖品11\",\n                \"prizeUrl\": \"/image/2021\",\n                \"prizeType\": 1,\n                \"prizeStatus\": true,\n                \"position\": null,\n                \"prizePhase\": 1000,\n                \"createTime\": \"2023-10-30T17:29:02.000+00:00\",\n                \"updateTime\": null,\n                \"probabilityId\": 124,\n                \"userCategory\": null,\n                \"probability\": 0.1,\n                \"prizeDayMaxTimes\": null,\n                \"userPrizeMonthMaxTimes\": null\n            },\n            {\n                \"prizeId\": 9,\n                \"prizeName\": \"奖品12\",\n                \"prizeUrl\": \"/iamge/2022\",\n                \"prizeType\": 1,\n                \"prizeStatus\": true,\n                \"position\": null,\n                \"prizePhase\": 1000,\n                \"createTime\": \"2023-10-30T17:30:17.000+00:00\",\n                \"updateTime\": null,\n                \"probabilityId\": 125,\n                \"userCategory\": null,\n                \"probability\": 0.1,\n                \"prizeDayMaxTimes\": null,\n                \"userPrizeMonthMaxTimes\": null\n            }\n        ],\n        \"total\": 5\n    },\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": null,\n    \"msg\": \"查询失败\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "添加奖品",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text",
+								"description": "用户账号"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/Administrator/Pictures/Camera Roll/shop_update/R-C.png"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://192.168.1.3:8080/prize/add?prizeName=奖品211213&prizeType=1&prizePhaseAll=1000&prizeStatus=true&&probability=0.06&userCategory=1",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"prize",
+								"add"
+							],
+							"query": [
+								{
+									"key": "prizeName",
+									"value": "奖品211213"
+								},
+								{
+									"key": "prizeType",
+									"value": "1"
+								},
+								{
+									"key": "prizePhaseAll",
+									"value": "1000"
+								},
+								{
+									"key": "prizeStatus",
+									"value": "true"
+								},
+								{
+									"key": null,
+									"value": null
+								},
+								{
+									"key": "probability",
+									"value": "0.06"
+								},
+								{
+									"key": "userCategory",
+									"value": "1"
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| prizeId | 否 | long | 奖品id |\n| prizeName | 是 | String | 奖品奖品名称 |\n| prizeUrl | 是 | String | 奖品图片地址 |\n| prizeType | 否 | Integer | 类型1:红包2:积分3:体验金4:4级奖品5:自定义 |\n| prizeStatus | 否 | boolean | 状态 |\n| position | 否 | Integer | 位置 |\n| prizePhase(\\*) | 否 | Integer | 奖品剩余期数 |\n| prizePhaseAll(\\*) | 是 | Integer | 期奖品总期数 |\n| prizeDayMaxTimes(\\*) | 否 | Integer | 奖品抽中期数 |\n| createTime | 否 | LocalDateTime | 奖品创建日期 |\n| updateTime | 否 | LocalDateTime | 奖品修改日期 |\n| probabilityId | 否 | Long | 奖品概率id |\n| userCategory | 否 | String | 人员类别：1一级用户 2二级用户 3三级用户 |\n| probability | 是 | Float | 概率 |\n| userPrizeMonthMaxTimes | 否 | Integer | 每位用户每月最多抽中该商品的次数 |\n| image | 是 | MultipartFile | 图片（文件） |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data |  |  |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": null,\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": null,\n    \"msg\": \"奖品添加失败\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "奖品信息修改",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text",
+								"description": "用户账号"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"prizeId\":\"170\",\r\n    \"prizeName\":\"奖品11\",\r\n    \"prizePhaseAll\":\"1000\",\r\n    \"userCategory\":\"1\",\r\n    \"probability\":\"0.10\",\r\n    \"prizeStatus\":\"true\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://192.168.1.3:8080/prize/update",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"prize",
+								"update"
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| prizeId | 是 | long | 奖品id |\n| prizeName | 是 | String | 奖品奖品名称 |\n| prizeUrl | 否 | String | 奖品图片地址 |\n| prizeType | 否 | Integer | 类型1:红包2:积分3:体验金4:4级奖品5:自定义 |\n| prizeStatus | 否 | boolean | 状态 |\n| position | 否 | Integer | 位置 |\n| prizePhaseAll(*) | 否 | Integer | 期奖品总期数 |\n| createTime | 否 | LocalDateTime | 奖品创建日期 |\n| updateTime | 否 | LocalDateTime | 奖品修改日期 |\n| probabilityId | 否 | Long | 奖品概率id |\n| userCategory | 是 | String | 人员类别：1一级用户 2二级用户 3三级用户 |\n| probability | 是 | Float | 概率 |\n| userPrizeMonthMaxTimes | 否 | Integer | 每位用户每月最多抽中该商品的次数 |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data|  |  |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": null,\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"修改奖品异常\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "删除奖品",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text",
+								"description": "用户账号"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n    {\r\n        \"prizeId\":\"201\",\r\n        \"userCategory\":\"1\"\r\n    },\r\n       {\r\n        \"prizeId\":\"202\",\r\n        \"userCategory\":\"1\"\r\n    },\r\n       {\r\n        \"prizeId\":\"203\",\r\n        \"userCategory\":\"1\"\r\n    },\r\n       {\r\n        \"prizeId\":\"204\",\r\n        \"userCategory\":\"1\"\r\n    },\r\n       {\r\n        \"prizeId\":\"205\",\r\n        \"userCategory\":\"1\"\r\n    },   {\r\n        \"prizeId\":\"206\",\r\n        \"userCategory\":\"1\"\r\n    },\r\n       {\r\n        \"prizeId\":\"207\",\r\n        \"userCategory\":\"1\"\r\n    },\r\n       {\r\n        \"prizeId\":\"208\",\r\n        \"userCategory\":\"1\"\r\n    },\r\n       {\r\n        \"prizeId\":\"209\",\r\n        \"userCategory\":\"1\"\r\n    },\r\n       {\r\n        \"prizeId\":\"210\",\r\n        \"userCategory\":\"1\"\r\n    },\r\n       {\r\n        \"prizeId\":\"212\",\r\n        \"userCategory\":\"1\"\r\n        }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://192.168.1.3:8080/prize/delete",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"prize",
+								"delete"
+							]
+						},
+						"description": "\n请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| prizeDto | 是 | List<PrizeDto> | 奖品dto集合 |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data|  |  |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": null,\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"奖品删除异常\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "模糊匹配奖品",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text",
+								"description": "用户账号"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"prizeName\": \"11\",\r\n    \"userCategory\": \"3\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://192.168.1.3:8080/prize/select/like",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"prize",
+								"select",
+								"like"
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| prizeName | 否 | String | 奖品奖品名称 |\n| prizeType | 否 | Integer | 类型1:红包2:积分3:体验金4:4级奖品5:自定义 |\n| userCategory | 否 | String | 人员类别：1一级用户 2二级用户 3三级用户 |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data| Prize | 奖品对象（自定义对象） |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": [\n        {\n            \"prizeId\": 8,\n            \"prizeName\": \"奖品11\",\n            \"prizeUrl\": \"/image/2021\",\n            \"prizeType\": 1,\n            \"prizeStatus\": true,\n            \"position\": null,\n            \"prizePhase\": 1000,\n            \"createTime\": \"2023-10-30T17:28:41.000+00:00\",\n            \"updateTime\": null,\n            \"probabilityId\": 123,\n            \"userCategory\": null,\n            \"probability\": 0.15,\n            \"prizeDayMaxTimes\": null,\n            \"userPrizeMonthMaxTimes\": null\n        }\n    ],\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"查询异常\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "根据奖品id和用户类别查询",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://192.168.1.3:8080/prize/select/id?prizeId=170&userCategory=1",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"prize",
+								"select",
+								"id"
+							],
+							"query": [
+								{
+									"key": "prizeId",
+									"value": "170"
+								},
+								{
+									"key": "userCategory",
+									"value": "1"
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| prizeId | 是 | long | 奖品当前页码奖品id |\n| userCategory | 是 | String | 用户类别 |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data|  PrizeDto | 奖品dto对象 |\n\n响应成功示例：\n\n``` json\n   {\n    \"code\": 1,\n    \"data\": {\n        \"prizeId\": 64,\n        \"prizeName\": \"奖品1041\",\n        \"prizeUrl\": \"2f53512e-b418-4f3b-8b12-eb06da465785.jpg\",\n        \"prizeType\": 2,\n        \"prizeStatus\": true,\n        \"position\": null,\n        \"prizePhase\": 1111,\n        \"createTime\": \"2023-11-07T16:24:37\",\n        \"updateTime\": null,\n        \"probabilityId\": 256,\n        \"userCategory\": \"3\",\n        \"probability\": 0.08,\n        \"prizeDayMaxTimes\": null,\n        \"userPrizeMonthMaxTimes\": null\n    },\n    \"msg\": \"\"\n}\n\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": null,\n    \"msg\": \"查询失败\"\n}\n\n ```"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "UserController",
+			"item": [
+				{
+					"name": "用户登录",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"userAccount\":\"root\",\r\n    \"password\":\"123456Abc\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://192.168.1.3:8080/user/login",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"user",
+								"login"
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| userAccount | 是 | String | 账号 |\n| password | 是 | String | 密码 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data|  |  |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": null,\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"登录失败\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "用户退出",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text",
+								"description": "用户账号"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "text"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://192.168.1.3:8080/user/logout?userAccount=root",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"user",
+								"logout"
+							],
+							"query": [
+								{
+									"key": "userAccount",
+									"value": "root",
+									"description": "用户账号"
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| userAccount | 是 | String | 账号 |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data |  |  |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": null,\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"用户退出失败\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "用户更新",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text",
+								"description": "用户账号"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"userAccount\":\"admin\",\r\n    \"iphoneNum\":\"18792988364\",\r\n    \"password\":\"123456Abc\",\r\n    \"userCategory\":\"4\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://192.168.1.3:8080/user/update",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"user",
+								"update"
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| userId | 否 | Long | 用户id |\n| userAccount | 是 | String | 账号 |\n| userName | 否 | String | 姓名 |\n| deviceNumber | 否 | String | 设备号 |\n| ipAddr | 否 | String | ip地址 |\n| email | 否 | String | 邮箱 |\n| password | 否 | String | 密码 |\n| iphoneNum | 否 | String | 手机号 |\n| userCategory | 否 | String | 人员类别：1一级用户 2二级用户 3三级用户 4管理员 |\n| userImage | 否 | String | 图像 |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data|  |  |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": null,\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"帐号不能为空;\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "用户抽奖",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text",
+								"description": "用户账号"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"userId\":\"178\",\r\n    \"iphoneNum\":\"18792988364\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://192.168.1.3:8080/user/luckdraw",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"user",
+								"luckdraw"
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| userId | 是 | Long | 用户id |\n| iphoneNum | 是 | String | 手机号 |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data| Prize | 奖品对象(自定义对象) |\n\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": {\n        \"prizeId\": 8,\n        \"prizeName\": \"奖品11\",\n        \"prizeUrl\": \"/image/2021\",\n        \"prizeType\": 1,\n        \"prizeStatus\": true,\n        \"position\": null,\n        \"prizePhase\": 1000,\n        \"createTime\": \"2023-10-30T17:26:39.000+00:00\",\n        \"updateTime\": null,\n        \"probabilityId\": null,\n        \"userCategory\": null,\n        \"probability\": null,\n        \"prizeDayMaxTimes\": null,\n        \"userPrizeMonthMaxTimes\": null\n    },\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"抽奖失败\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "根据用户账号查询对应所有奖品",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "http://192.168.1.3:8080/user/select/userAccount",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"user",
+								"select",
+								"userAccount"
+							]
+						},
+						"description": "\n\\\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data| prizeDto | 奖品dto对象 |\n\n响应成功示例：\n\n``` json\n{\n{\n    \"code\": 1,\n    \"data\": [\n        {\n            \"prizeId\": 161,\n            \"prizeName\": \"奖品11\",\n            \"prizeUrl\": \"7aba1b84-5750-4d28-8e3a-224e9f35caaf.jpg\",\n            \"prizeType\": 1,\n            \"prizeStatus\": true,\n            \"position\": null,\n            \"prizePhase\": 998,\n            \"createTime\": \"2023-11-16T17:04:02\",\n            \"updateTime\": \"2023-11-16T17:48:00\",\n            \"probabilityId\": 414,\n            \"userCategory\": \"3\",\n            \"probability\": 0.1,\n            \"prizeDayMaxTimes\": null,\n            \"userPrizeMonthMaxTimes\": null\n        },\n        {\n            \"prizeId\": 162,\n            \"prizeName\": \"奖品12\",\n            \"prizeUrl\": \"1f3ccfb9-56da-4983-a807-cc751344b653.jpg\",\n            \"prizeType\": 1,\n            \"prizeStatus\": true,\n            \"position\": null,\n            \"prizePhase\": 1000,\n            \"createTime\": \"2023-11-16T17:12:24\",\n            \"updateTime\": \"2023-11-16T17:12:24\",\n            \"probabilityId\": 417,\n            \"userCategory\": \"3\",\n            \"probability\": 0.1,\n            \"prizeDayMaxTimes\": null,\n            \"userPrizeMonthMaxTimes\": null\n        },\n        {\n            \"prizeId\": 163,\n            \"prizeName\": \"奖品13\",\n            \"prizeUrl\": \"7d1fc6ab-4464-40dd-b14a-08d196229e99.jpg\",\n            \"prizeType\": 1,\n            \"prizeStatus\": true,\n            \"position\": null,\n            \"prizePhase\": 800,\n            \"createTime\": \"2023-11-16T17:14:20\",\n            \"updateTime\": \"2023-11-16T17:14:20\",\n            \"probabilityId\": 420,\n            \"userCategory\": \"3\",\n            \"probability\": 0.07,\n            \"prizeDayMaxTimes\": null,\n            \"userPrizeMonthMaxTimes\": null\n        },\n        {\n            \"prizeId\": 165,\n            \"prizeName\": \"奖品14\",\n            \"prizeUrl\": \"ec1bf5a6-cb41-48b7-82be-480368b3fa70.jpg\",\n            \"prizeType\": 1,\n            \"prizeStatus\": true,\n            \"position\": null,\n            \"prizePhase\": 799,\n            \"createTime\": \"2023-11-16T17:16:18\",\n            \"updateTime\": \"2023-11-16T17:38:26\",\n            \"probabilityId\": 424,\n            \"userCategory\": \"3\",\n            \"probability\": 0.07,\n            \"prizeDayMaxTimes\": null,\n            \"userPrizeMonthMaxTimes\": null\n        },\n        {\n            \"prizeId\": 166,\n            \"prizeName\": \"奖品15\",\n            \"prizeUrl\": \"98169847-4a08-479f-b37d-0caa8d2831e6.jpg\",\n            \"prizeType\": 1,\n            \"prizeStatus\": true,\n            \"position\": null,\n            \"prizePhase\": 799,\n            \"createTime\": \"2023-11-16T17:18:59\",\n            \"updateTime\": \"2023-11-16T17:37:15\",\n            \"probabilityId\": 427,\n            \"userCategory\": \"3\",\n            \"probability\": 0.07,\n            \"prizeDayMaxTimes\": null,\n            \"userPrizeMonthMaxTimes\": null\n        },\n        {\n            \"prizeId\": 167,\n            \"prizeName\": \"奖品21\",\n            \"prizeUrl\": \"490e08dd-205a-4c41-bc04-1bc316b61f67.jpg\",\n            \"prizeType\": 2,\n            \"prizeStatus\": true,\n            \"position\": null,\n            \"prizePhase\": 700,\n            \"createTime\": \"2023-11-16T17:20:50\",\n            \"updateTime\": \"2023-11-16T17:20:50\",\n            \"probabilityId\": 430,\n            \"userCategory\": \"3\",\n            \"probability\": 0.08,\n            \"prizeDayMaxTimes\": null,\n            \"userPrizeMonthMaxTimes\": null\n        },\n        {\n            \"prizeId\": 168,\n            \"prizeName\": \"奖品22\",\n            \"prizeUrl\": \"3534d76d-4280-4928-a3a5-bcb225ad376d.jpg\",\n            \"prizeType\": 2,\n            \"prizeStatus\": true,\n            \"position\": null,\n            \"prizePhase\": 700,\n            \"createTime\": \"2023-11-16T17:26:24\",\n            \"updateTime\": \"2023-11-16T17:26:24\",\n            \"probabilityId\": 433,\n            \"userCategory\": \"3\",\n            \"probability\": 0.08,\n            \"prizeDayMaxTimes\": null,\n            \"userPrizeMonthMaxTimes\": null\n        },\n        {\n            \"prizeId\": 170,\n            \"prizeName\": \"奖品23\",\n            \"prizeUrl\": \"1ded7754-3ea6-41fc-a431-3d1d9c299a9f.jpg\",\n            \"prizeType\": 2,\n            \"prizeStatus\": true,\n            \"position\": null,\n            \"prizePhase\": 599,\n            \"createTime\": \"2023-11-16T17:32:10\",\n            \"updateTime\": \"2023-11-16T17:37:01\",\n            \"probabilityId\": 437,\n            \"userCategory\": \"3\",\n            \"probability\": 0.08,\n            \"prizeDayMaxTimes\": null,\n            \"userPrizeMonthMaxTimes\": null\n        },\n        {\n            \"prizeId\": 171,\n            \"prizeName\": \"奖品24\",\n            \"prizeUrl\": \"1a80a009-25ed-451b-87ff-5737a00877ce.jpg\",\n            \"prizeType\": 2,\n            \"prizeStatus\": true,\n            \"position\": null,\n            \"prizePhase\": 600,\n            \"createTime\": \"2023-11-16T17:33:51\",\n            \"updateTime\": \"2023-11-16T17:33:51\",\n            \"probabilityId\": 440,\n            \"userCategory\": \"3\",\n            \"probability\": 0.03,\n            \"prizeDayMaxTimes\": null,\n            \"userPrizeMonthMaxTimes\": null\n        },\n        {\n            \"prizeId\": 172,\n            \"prizeName\": \"奖品25\",\n            \"prizeUrl\": \"d0fe3945-ebce-4cad-85ea-fde6caf033b3.jpg\",\n            \"prizeType\": 2,\n            \"prizeStatus\": true,\n            \"position\": null,\n            \"prizePhase\": 600,\n            \"createTime\": \"2023-11-16T17:35:48\",\n            \"updateTime\": \"2023-11-16T17:35:48\",\n            \"probabilityId\": 443,\n            \"userCategory\": \"3\",\n            \"probability\": 0.01,\n            \"prizeDayMaxTimes\": null,\n            \"userPrizeMonthMaxTimes\": null\n        }\n    ],\n    \"msg\": \"\"\n}\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"失败\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "分页展示人员",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://192.168.1.3:8080/user/select/pager?page=1&size=2",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"user",
+								"select",
+								"pager"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "size",
+									"value": "2"
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| page | 是 | Integer | 当前页码数 |\n| size | 是 | Integer | 当前每页条数 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data | Pager | 分页对象(data属性为用户对象) |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": {\n        \"page\": 1,\n        \"size\": 2,\n        \"data\": [\n            {\n                \"userId\": 123,\n                \"userAccount\": \"1234567\",\n                \"userName\": null,\n                \"deviceNumber\": null,\n                \"ipAddr\": null,\n                \"email\": null,\n                \"password\": \"456Abc\",\n                \"iphoneNum\": \"18792886070\",\n                \"userCategory\": \"3\",\n                \"userImage\": null\n            },\n            {\n                \"userId\": 141,\n                \"userAccount\": \"root\",\n                \"userName\": null,\n                \"deviceNumber\": null,\n                \"ipAddr\": null,\n                \"email\": null,\n                \"password\": \"123456Abc\",\n                \"iphoneNum\": \"18792988364\",\n                \"userCategory\": \"1\",\n                \"userImage\": \"root.jpg\"\n            }\n        ],\n        \"total\": 3\n    },\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"查询失败\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": " 根据用户姓名和人员类别模糊查询",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://192.168.1.3:8080/user/select/like?userName=&userCategory=",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"user",
+								"select",
+								"like"
+							],
+							"query": [
+								{
+									"key": "userName",
+									"value": ""
+								},
+								{
+									"key": "userCategory",
+									"value": ""
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| userName | 否 | String | 姓名 |\n| userCategory | 否 | String | 人员类别：1一级用户 2二级用户 3三级用户 4管理员 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data |  | List |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": [\n        {\n            \"userId\": 123,\n            \"userAccount\": \"1234567\",\n            \"userName\": null,\n            \"deviceNumber\": null,\n            \"ipAddr\": null,\n            \"email\": null,\n            \"password\": \"456Abc\",\n            \"iphoneNum\": \"18792886070\",\n            \"userCategory\": \"3\",\n            \"userImage\": null\n        },\n        {\n            \"userId\": 141,\n            \"userAccount\": \"root\",\n            \"userName\": null,\n            \"deviceNumber\": null,\n            \"ipAddr\": null,\n            \"email\": null,\n            \"password\": \"123456Abc\",\n            \"iphoneNum\": \"18792988364\",\n            \"userCategory\": \"1\",\n            \"userImage\": \"root.jpg\"\n        },\n        {\n            \"userId\": 148,\n            \"userAccount\": \"123456\",\n            \"userName\": null,\n            \"deviceNumber\": null,\n            \"ipAddr\": null,\n            \"email\": null,\n            \"password\": \"456Abc\",\n            \"iphoneNum\": null,\n            \"userCategory\": \"3\",\n            \"userImage\": null\n        }\n    ],\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"帐号不能为空;\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "批量删除用户",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://192.168.1.3:8080/user/delete?ids=142,143,144,145,146,147",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"user",
+								"delete"
+							],
+							"query": [
+								{
+									"key": "ids",
+									"value": "142,143,144,145,146,147"
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| ids | 是 | long\\[\\] | 用户id数组 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data |  |  |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": null,\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"帐号不能为空;\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "根据用户账号查询用户对应权限",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://192.168.1.3:8080/user/select/userAuth?userAccount=admin",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"user",
+								"select",
+								"userAuth"
+							],
+							"query": [
+								{
+									"key": "userAccount",
+									"value": "admin"
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| userAccount | 是 | String | 用户账号 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data | List | 权限对象集合 |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": [\n        {\n            \"authId\": 24,\n            \"authName\": \"普通用户添加\",\n            \"authState\": true,\n            \"authClass\": 1\n        },\n        {\n            \"authId\": 25,\n            \"authName\": \"普通用户删除\",\n            \"authState\": true,\n            \"authClass\": 1\n        },\n        {\n            \"authId\": 26,\n            \"authName\": \"普通用户修改\",\n            \"authState\": true,\n            \"authClass\": 1\n        },\n        {\n            \"authId\": 27,\n            \"authName\": \"普通用户查询\",\n            \"authState\": true,\n            \"authClass\": 1\n        },\n        {\n            \"authId\": 32,\n            \"authName\": \"中奖记录查询\",\n            \"authState\": true,\n            \"authClass\": 1\n        }\n    ],\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"帐号不能为空;\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "修改用户对应权限",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://192.168.1.3:8080/user/update/userAuth?userAccount=2375521&ids=40,39",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"user",
+								"update",
+								"userAuth"
+							],
+							"query": [
+								{
+									"key": "userAccount",
+									"value": "2375521"
+								},
+								{
+									"key": "ids",
+									"value": "40,39"
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| userAccount | 是 | String | 用户账号 |\n| ids | 否 | long[] | 权限id数组 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data | | |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": \"true\",\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"修改失败\"\n}\n\n ```"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "MediaFilesController",
+			"item": [
+				{
+					"name": "上传图片",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/Administrator/Pictures/Camera Roll/shop_update/R-C.jpg"
+								},
+								{
+									"key": "prizeId",
+									"value": "64",
+									"type": "text"
+								},
+								{
+									"key": "prizeUrl",
+									"value": "3fd398b4-35d4-45f7-84d1-13389e69a36a.jpg",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://192.168.1.3:8080/media/upload",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"media",
+								"upload"
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 | 位置 |\n| --- | --- | --- | --- | --- |\n| image | 是 | MultipartFile | 图片（文件） | 请求体传参（Request Body） |\n| prizeId | 是 | Long | 奖品id | 请求体传参（Request Body） |\n| prizeUrl | 否 | String | 要删除的图片路径 | 请求体传参（Request Body） |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| data | String | 图片名称 |\n| msg | String | 消息 |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": \"\\\\image\\\\user\\\\root.jpg\",\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"上传失败\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "下载文件",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://192.168.1.3:8080/media/download?fileName=1a7d75e8-8f5b-4948-99bb-0df1a5400768.jpg",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"media",
+								"download"
+							],
+							"query": [
+								{
+									"key": "fileName",
+									"value": "1a7d75e8-8f5b-4948-99bb-0df1a5400768.jpg",
+									"description": "文件名称"
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 | 位置 |\n| --- | --- | --- | --- | --- |\n| fileName | 是 | String | 文件名称 | url传参 |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n响应头：\n\n| 首部 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| Content-Disposition | StartFragmentattachment;fileName = {fileName} | String | 文件名称 |\n| Content-Type | application/force-download | String | 设置强制下载不打开 |"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "ErrorMsgController",
+			"item": [
+				{
+					"name": "错误信息接口",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://192.168.1.3:8080/error?msg=666666666666666666666666",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"error"
+							],
+							"query": [
+								{
+									"key": "msg",
+									"value": "666666666666666666666666"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "RecordController",
+			"item": [
+				{
+					"name": "分页展示奖品记录",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://192.168.1.3:8080/record/select/pager?page=1&size=3",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"record",
+								"select",
+								"pager"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "size",
+									"value": "3"
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| page | 是 | Integer | 当前页码数 |\n| size | 是 | Integer | 当前每页条数 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data | Pager | 分页对象(data属性为中奖记录对象) |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": {\n        \"page\": 1,\n        \"size\": 3,\n        \"data\": [\n            {\n                \"recordId\": 3793,\n                \"userAccount\": \"root\",\n                \"iphoneNum\": \"18712323224\",\n                \"prizeId\": 231,\n                \"result\": 1,\n                \"daily\": \"2023-11-24T00:00:00\",\n                \"createTime\": \"2023-11-24T10:22:52\",\n                \"updateTime\": null,\n                \"prizeName\": \"汉堡\"\n            },\n            {\n                \"recordId\": 3794,\n                \"userAccount\": \"123456\",\n                \"iphoneNum\": \"18712323224\",\n                \"prizeId\": 232,\n                \"result\": 1,\n                \"daily\": \"2023-11-24T00:00:00\",\n                \"createTime\": \"2023-11-24T10:40:55\",\n                \"updateTime\": null,\n                \"prizeName\": \"项链\"\n            },\n            {\n                \"recordId\": 3795,\n                \"userAccount\": \"123456\",\n                \"iphoneNum\": \"18712323224\",\n                \"prizeId\": 230,\n                \"result\": 1,\n                \"daily\": \"2023-11-24T00:00:00\",\n                \"createTime\": \"2023-11-24T10:41:16\",\n                \"updateTime\": null,\n                \"prizeName\": \"包\"\n            }\n        ],\n        \"total\": 21\n    },\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"查询失败\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "根据用户账号和中奖日期模糊查询",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://192.168.1.3:8080/record/select/like?size=10&page=2&userAccount=123456",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"record",
+								"select",
+								"like"
+							],
+							"query": [
+								{
+									"key": "date",
+									"value": "2023-11-23",
+									"disabled": true
+								},
+								{
+									"key": "size",
+									"value": "10"
+								},
+								{
+									"key": "page",
+									"value": "2"
+								},
+								{
+									"key": "userAccount",
+									"value": "123456"
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| userAccount | 否 | String | 用户账号 |\n| date | 否 | String | 中奖日期（日期格式：yyyy-MM-dd） |\n| page | 否 | Integer | 当前页码数（默认值 1） |\n| size | 否 | Integer | 当前每页条数（默认值 10） |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data | Pager | 分页对象（data：中奖记录对象集合） |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": {\n        \"page\": 1,\n        \"size\": 10,\n        \"data\": [\n            {\n                \"recordId\": 3101,\n                \"userAccount\": \"root\",\n                \"iphoneNum\": \"18712366624\",\n                \"prizeId\": 169,\n                \"result\": 1,\n                \"daily\": \"2023-11-27T00:00:00\",\n                \"createTime\": null,\n                \"updateTime\": null,\n                \"prizeName\": \"车前\"\n            },\n            {\n                \"recordId\": 3102,\n                \"userAccount\": \"root\",\n                \"iphoneNum\": \"18712366624\",\n                \"prizeId\": 170,\n                \"result\": 1,\n                \"daily\": \"2023-11-27T00:00:00\",\n                \"createTime\": null,\n                \"updateTime\": null,\n                \"prizeName\": \"奖品11\"\n            },\n            {\n                \"recordId\": 3103,\n                \"userAccount\": \"root\",\n                \"iphoneNum\": \"18712366624\",\n                \"prizeId\": 176,\n                \"result\": 1,\n                \"daily\": \"2023-11-27T00:00:00\",\n                \"createTime\": null,\n                \"updateTime\": null,\n                \"prizeName\": \"北玄参\"\n            },\n            {\n                \"recordId\": 3104,\n                \"userAccount\": \"root\",\n                \"iphoneNum\": \"18712366624\",\n                \"prizeId\": 174,\n                \"result\": 1,\n                \"daily\": \"2023-11-27T00:00:00\",\n                \"createTime\": null,\n                \"updateTime\": null,\n                \"prizeName\": \"贝母\"\n            },\n            {\n                \"recordId\": 3105,\n                \"userAccount\": \"root\",\n                \"iphoneNum\": \"18712366624\",\n                \"prizeId\": 172,\n                \"result\": 1,\n                \"daily\": \"2023-11-27T00:00:00\",\n                \"createTime\": null,\n                \"updateTime\": null,\n                \"prizeName\": \"白药子\"\n            },\n            {\n                \"recordId\": 3106,\n                \"userAccount\": \"root\",\n                \"iphoneNum\": \"18712366624\",\n                \"prizeId\": 173,\n                \"result\": 1,\n                \"daily\": \"2023-11-27T00:00:00\",\n                \"createTime\": null,\n                \"updateTime\": null,\n                \"prizeName\": \"薄荷\"\n            },\n            {\n                \"recordId\": 3107,\n                \"userAccount\": \"root\",\n                \"iphoneNum\": \"18712366624\",\n                \"prizeId\": 169,\n                \"result\": 1,\n                \"daily\": \"2023-11-27T00:00:00\",\n                \"createTime\": null,\n                \"updateTime\": null,\n                \"prizeName\": \"车前\"\n            },\n            {\n                \"recordId\": 3111,\n                \"userAccount\": \"root\",\n                \"iphoneNum\": \"18712366624\",\n                \"prizeId\": 171,\n                \"result\": 1,\n                \"daily\": \"2023-11-27T00:00:00\",\n                \"createTime\": null,\n                \"updateTime\": null,\n                \"prizeName\": \"白芨\"\n            },\n            {\n                \"recordId\": 3117,\n                \"userAccount\": \"root\",\n                \"iphoneNum\": \"18792988364\",\n                \"prizeId\": 176,\n                \"result\": 1,\n                \"daily\": \"2023-11-28T00:00:00\",\n                \"createTime\": null,\n                \"updateTime\": null,\n                \"prizeName\": \"北玄参\"\n            },\n            {\n                \"recordId\": 3118,\n                \"userAccount\": \"root\",\n                \"iphoneNum\": \"18792988364\",\n                \"prizeId\": 176,\n                \"result\": 1,\n                \"daily\": \"2023-11-28T00:00:00\",\n                \"createTime\": null,\n                \"updateTime\": null,\n                \"prizeName\": \"北玄参\"\n            }\n        ],\n        \"total\": 25\n    },\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"查询失败;\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "批量删除中奖记录",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://192.168.1.3:8080/record/delete?ids=3081",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"record",
+								"delete"
+							],
+							"query": [
+								{
+									"key": "ids",
+									"value": "3081"
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| ids | 是 | Long[] | 中奖记录id数组 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data|  |  |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": null,\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"删除用户失败\"\n}\n\n ```"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "AuthController",
+			"item": [
+				{
+					"name": "分页展示权限",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://192.168.1.3:8080/auth/select/pager?page=1&size=2",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"auth",
+								"select",
+								"pager"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "size",
+									"value": "2"
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| page | 是 | Integer | 当前页码数 |\n| size | 是 | Integer | 当前每页条数 |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data | Pager | 分页对象(data属性为权限对象) |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": {\n        \"page\": 1,\n        \"size\": 2,\n        \"data\": [\n            {\n                \"authId\": 24,\n                \"authName\": \"普通用户添加\",\n                \"authState\": true,\n                \"authClass\": 1\n            },\n            {\n                \"authId\": 25,\n                \"authName\": \"普通用户删除\",\n                \"authState\": true,\n                \"authClass\": 1\n            }\n        ],\n        \"total\": 18\n    },\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"查询失败\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "添加权限",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"authName\":\"test2\",\r\n    \"authState\":false,\r\n    \"authClass\":3\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://192.168.1.3:8080/auth/add",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"auth",
+								"add"
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| authName | 是 | String | 权限名 |\n| authState | 否 | booealn | 权限状态（true启用 false禁用） |\n| authClass | 否 | Integer | 权限类别：1普通用户权限 2admin权限 3root权限 |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data |  |  |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": null,\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": null,\n    \"msg\": \"添加失败\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "删除权限",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://192.168.1.3:8080/auth/delete?ids=51",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"auth",
+								"delete"
+							],
+							"query": [
+								{
+									"key": "ids",
+									"value": "51"
+								}
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| ids | 是 | long\\[\\] | 用户id数组 |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data |  |  |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": null,\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": null,\n    \"msg\": \"删除失败\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "修改权限",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "\r\n    {\r\n    \"authId\":\"54\",\r\n    \"authName\":\"test2\",\r\n    \"authState\":false\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://192.168.1.3:8080/auth//update",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"auth",
+								"",
+								"update"
+							]
+						},
+						"description": "请求参数：\n\n| 参数名 | 必选 | 类型 | 说明 |\n| --- | --- | --- | --- |\n| authId | 是 | long | 奖品权限ID |\n| authName | 是 | String | 权限名 |\n| authState | 否 | booealn | 权限状态（true启用 false禁用） |\n| authClass | 否 | Integer | 权限类别：1普通用户权限 2admin权限 3root权限 |\n\n请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data |  |  |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": null,\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": null,\n    \"msg\": \"添加失败\"\n}\n\n ```"
+					},
+					"response": []
+				},
+				{
+					"name": "查询所有权限",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Access-Token",
+								"value": "root",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "http://192.168.1.3:8080/auth/select",
+							"protocol": "http",
+							"host": [
+								"192",
+								"168",
+								"1",
+								"3"
+							],
+							"port": "8080",
+							"path": [
+								"auth",
+								"select"
+							]
+						},
+						"description": "请求头：\n\n| 首部 | 必选 | 值 | 类型 | 说明 |\n| --- | --- | --- | --- | --- |\n| Access-Token | 是 | userAccount | String | 用户账号 |\n\n返回参数：\n\n| 参数名 | 类型 | 说明 |\n| --- | --- | --- |\n| code | Integer | 编码号（0失败;1成功） |\n| msg | String | 消息 |\n| data | Pager | 分页对象(data属性为权限对象) |\n\n响应成功示例：\n\n``` json\n{\n    \"code\": 1,\n    \"data\": [\n        {\n            \"authId\": 24,\n            \"authName\": \"普通用户添加\",\n            \"authState\": true,\n            \"authClass\": 1\n        },\n        {\n            \"authId\": 25,\n            \"authName\": \"普通用户删除\",\n            \"authState\": true,\n            \"authClass\": 1\n        },\n        {\n            \"authId\": 26,\n            \"authName\": \"普通用户修改\",\n            \"authState\": true,\n            \"authClass\": 1\n        },\n        {\n            \"authId\": 27,\n            \"authName\": \"普通用户查询\",\n            \"authState\": true,\n            \"authClass\": 1\n        },\n        {\n            \"authId\": 28,\n            \"authName\": \"奖品添加\",\n            \"authState\": true,\n            \"authClass\": 2\n        },\n        {\n            \"authId\": 29,\n            \"authName\": \"奖品删除\",\n            \"authState\": true,\n            \"authClass\": 2\n        },\n        {\n            \"authId\": 30,\n            \"authName\": \"奖品修改\",\n            \"authState\": true,\n            \"authClass\": 2\n        },\n        {\n            \"authId\": 31,\n            \"authName\": \"奖品查询\",\n            \"authState\": true,\n            \"authClass\": 2\n        },\n        {\n            \"authId\": 32,\n            \"authName\": \"中奖记录查询\",\n            \"authState\": true,\n            \"authClass\": 1\n        },\n        {\n            \"authId\": 33,\n            \"authName\": \"权限添加\",\n            \"authState\": true,\n            \"authClass\": 2\n        },\n        {\n            \"authId\": 34,\n            \"authName\": \"权限删除\",\n            \"authState\": true,\n            \"authClass\": 2\n        },\n        {\n            \"authId\": 35,\n            \"authName\": \"权限修改\",\n            \"authState\": true,\n            \"authClass\": 2\n        },\n        {\n            \"authId\": 36,\n            \"authName\": \"权限查询\",\n            \"authState\": true,\n            \"authClass\": 2\n        },\n        {\n            \"authId\": 37,\n            \"authName\": \"用户权限添加\",\n            \"authState\": true,\n            \"authClass\": 2\n        },\n        {\n            \"authId\": 38,\n            \"authName\": \"用户权限删除\",\n            \"authState\": true,\n            \"authClass\": 2\n        },\n        {\n            \"authId\": 39,\n            \"authName\": \"用户权限修改\",\n            \"authState\": true,\n            \"authClass\": 2\n        },\n        {\n            \"authId\": 40,\n            \"authName\": \"用户权限查询\",\n            \"authState\": true,\n            \"authClass\": 2\n        },\n        {\n            \"authId\": 54,\n            \"authName\": \"test2\",\n            \"authState\": true,\n            \"authClass\": 3\n        }\n    ],\n    \"msg\": \"\"\n}\n\n ```\n\n响应失败示例：\n\n``` json\n{\n    \"code\": 0,\n    \"data\": \"\",\n    \"msg\": \"查询失败\"\n}\n\n ```"
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

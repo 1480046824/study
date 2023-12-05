@@ -38,7 +38,7 @@ public class LoginFilter implements Filter {
             return;
         }
         //设置放行的资源
-        String[] uris = new String[] {"/static/**","/backend/**","/user/register","/user/login","/user/sendMsg/","/prize/**","/media/**"
+        String[] uris = new String[] {"/static/**","/backend/**","/user/register","/user/login","/error/**"
         };
         for (String uri : uris) {
             // 如果本次请求的URI和uri一样则放行

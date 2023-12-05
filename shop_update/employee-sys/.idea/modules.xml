@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/employee-sys.iml" filepath="$PROJECT_DIR$/employee-sys.iml" />
+      <module fileurl="file://$PROJECT_DIR$/employee-sys-gateway/employee-sys-gateway.iml" filepath="$PROJECT_DIR$/employee-sys-gateway/employee-sys-gateway.iml" />
+      <module fileurl="file://$PROJECT_DIR$/employee-sys-luckprize/employee-sys-prize.iml" filepath="$PROJECT_DIR$/employee-sys-luckprize/employee-sys-prize.iml" />
+      <module fileurl="file://$PROJECT_DIR$/employee-sys-user/employee-sys-user.iml" filepath="$PROJECT_DIR$/employee-sys-user/employee-sys-user.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/xuecheng-plus-base.iml" filepath="$PROJECT_DIR$/../../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/xuecheng-plus-base.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../../xuecheng-plus-project2/xuecheng-plus-content/xuecheng-plus-content.iml" filepath="$PROJECT_DIR$/../../xuecheng-plus-project2/xuecheng-plus-content/xuecheng-plus-content.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-parent.iml" filepath="$PROJECT_DIR$/../../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-parent.iml" />
+    </modules>
+  </component>
+</project>

@@ -44,6 +44,12 @@ public class PrizeDto extends Prize implements Serializable {
             AddGroup.ValidateSequence.Validate1.class,
     })
     private Float probability;
+
+    /**
+     *奖品剩余期数
+     */
+    private  Integer PrizePhase;
+
     /**
      * 该商品平台每天最多抽中的次数
      */

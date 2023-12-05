@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yq.luckdraw.mapper.AuthMapper">
+    <resultMap id="result" type="com.yq.luckdraw.pojo.Auth">
+        <result column="auth_id" property="authId"/>
+        <result column="auth_name" property="authName"/>
+        <result column="auth_state" property="authState"/>
+        <result column="auth_class" property="authClass"/>
+    </resultMap>
+
+    <!--根据账号查询user "select * from `user` where `account` = #{account}" -->
+    <select id="selectLessAuthClass"
+            resultMap="result">
+		select
+		`auth_id`,`auth_name`,`auth_state`,`auth_class`
+		from
+		`s_auth`
+		where
+		`auth_class` &lt;= #{authClass} and `auth_state` = true;
+	</select>
+
+    <!-- 分页查询 -->
+    <select id="selectPager" parameterType="java.util.Map"
+            resultMap="result">
+		select
+		`auth_id`,`auth_name`,`auth_state`,`auth_class`
+		from
+		`s_auth`
+		where `auth_state` = true
+		limit
+		 #{page},#{size}
+	</select>
+    <!--查询User表总条数 -->
+    <select id="selectAllCount" resultType="long">
+    		select count(1) from `s_auth` where `auth_state` = true
+    </select>
+
+
+    <!-- 保存  并设置返回主键-->
+    <insert id="addAuth" parameterType="com.yq.luckdraw.pojo.Auth"
+            useGeneratedKeys="true" keyProperty="authId"
+            keyColumn="auth_id">
+        insert into
+        `s_auth`
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="authId!=null">`auth_id`,</if>
+            <if test="authName!=null and authName!='' ">`auth_name`,</if>
+            <if test="authState!=null">`auth_state`,</if>
+            <if test="authClass !=null">`auth_class`,</if>
+        </trim>
+        values
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="authId!=null">#{authId},</if>
+            <if test="authName!=null and authName!='' ">#{authName},</if>
+            <if test="authState!=null">#{authState},</if>
+            <if test="authClass !=null">#{authClass},</if>
+        </trim>
+    </insert>
+
+    <!--	&lt;!&ndash;删除权限&ndash;&gt;-->
+    <!--	<delete id="deleteByIds">-->
+    <!--		delete from `s_auth`-->
+    <!--		<trim prefix="WHERE" prefixOverrides="AND">-->
+    <!--			<if test="array != null and array.length > 0">and `auth_id` in-->
+    <!--				<foreach collection="array" item="id" index="index" open="("-->
+    <!--						 close=")" separator=",">-->
+    <!--					#{id}-->
+    <!--				</foreach>-->
+    <!--			</if>-->
+    <!--		</trim>-->
+    <!--	</delete>-->
+    <!--删除权限（逻辑删除）-->
+    <update id="deleteByIds">
+        update `s_auth` set `auth_state` = false
+        <trim prefix="WHERE" prefixOverrides="AND">
+            <if test="array != null and array.length > 0">and `auth_id` in
+                <foreach collection="array" item="id" index="index" open="("
+                         close=")" separator=",">
+                    #{id}
+                </foreach>
+            </if>
+        </trim>
+    </update>
+
+    <!--模糊匹配 -->
+    <select id="selectLikeMatching"
+            resultMap="result">
+        select
+        `auth_id`,`auth_name`,`auth_state`,`auth_class`
+        from
+        `s_auth`
+        <trim prefix="where" prefixOverrides="and">
+            <if test="  authName!=null and authName!='' ">and `auth_name` like '%${authName}%'</if>
+           and `auth_state` = true
+        </trim>
+
+    </select>
+
+    <!--修改权限-->
+    <update id="updateById"
+            parameterType="com.yq.luckdraw.pojo.Auth">
+        update `s_auth`
+        <set>
+            <if test="authName!=null and authName!='' ">`auth_name` = #{authName},</if>
+            <if test="authState!=null">`auth_state` = #{authState},</if>
+            <if test="authClass !=null">`auth_class` = #{authClass},</if>
+        </set>
+        <trim prefix="where" prefixOverrides="and">
+            <if test="authId!=null">`auth_id` = #{authId}</if>
+        </trim>
+    </update>
+
+    <!--根据权限id查询 -->
+    <select id="selectByAuthId"
+            resultMap="result">
+        select
+        `auth_id`,`auth_name`,`auth_state`,`auth_class`
+        from
+        `s_auth`
+        <trim prefix="where" prefixOverrides="and">
+            <if test="authId!=null">`auth_id` = #{authId}</if>
+            and `auth_state` = true
+        </trim>
+
+    </select>
+</mapper>

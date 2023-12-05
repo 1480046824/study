@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+	</head>
+	<link rel="stylesheet" href="css/4.css">
+	</head>
+	<body>
+
+		<div class="all">
+			<div class="topnav" id="myTopnav">
+				<a href="3.html">主页</a>
+				<a href="index.html">库存</a>
+				<a href="4.html">后台记录</a>
+				<a href="5.html">中奖记录</a>
+				<a href="6.html">用户信息</a>
+				<a href="login3.html">完善信息</a>
+				<a onclick="tc()">退出</a>
+				<div style="margin-left:1500px;">
+					<a>当前用户:</a>
+					<a id="zhanghao"></a>
+				</div>
+				<a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+			</div>
+
+			<div>
+				<p style="font-size: 25px;">用户管理：</p>
+				<div>
+					<p style="font-size: 20px;">用户姓名：<input type="text" style="padding:3px;font-size: 15px;"
+							id="userName">用户类别: <select id="userCategory"
+							style="width:210px;padding:4px;font-size: 15px;">
+							<option selected disabled="disabled" label=" --请选择--">
+							</option>
+							<option value="1">1</option>
+							<option value="2">2</option>
+							<option value="3">3</option>
+						</select>
+						<button style="font-size: 18px;" onclick="hunt1()">搜索</button>
+					</p>
+
+				</div>
+
+				<div style="margin-top: 5px;" id="body">
+
+					<div id="bg"></div>
+					<div id="log" style="display:none;">
+						<input style="margin-left: 280px;" id="close_log" type="button" title="退出" value="x"
+							onClick="close_log()">
+						<p style="text-align: center; font-size: 25px;">用户权限</p>
+						<form id="form3" style="display: block;text-align: center;">
+							<div>
+								<input type="text" id="Account" style="display: none;">
+								<div id="allqx"></div>
+
+							</div>
+							<p>
+								<button onClick="qd()">修改</button>
+								<button onClick="close_log()">取消</button>
+							</p>
+						</form>
+					</div>
+					<div id="bg2"></div>
+					<div id="log2" style="display:none;">
+						<input style="margin-left: 320px;" id="close_log2" type="button" title="退出" value="x"
+							onClick="close_log2()">
+						<p style="text-align: center; font-size: 25px;">用户类别</p>
+						<form id="form4" style="display: block;text-align: center;">
+							<input type="text" id="Account2" style="display: none;">
+							<div style="margin-top:30px;margin-bottom: 50px;">
+							<p>用户类别: <select id="userCate"
+							style="width:210px;padding:4px;font-size: 15px;">
+							<option selected disabled="disabled" label=" --请选择--">
+							</option>
+							<option value="1">1</option>
+							<option value="2">2</option>
+							<option value="3">3</option>
+						</select>
+								
+							</p></div>
+							<p>
+								<button onClick="decide()">修改</button>
+								<button onClick="close_log2()">取消</button>
+							</p>
+						</form>
+					
+					</div>
+				</div>
+
+				<div style="text-align: center;margin-top: 5px;">
+					<table id="yhtable">
+
+					</table>
+					<div style="margin-top:5px;text-align: center;">
+						<tr>
+							<td>
+								<a style="font-size:16px;">总页数:</a> <a id="allpag" style="font-size:16px;"></a>页  共<a
+									style="font-size:16px;" id="total"></a>条
+								转到：<input type="number" id="pag" value="1" style="font-size: 15px;"> 每页：<input id="mg"
+									type="number" value="12" style="font-size: 15px;"> <button onclick="tz()"
+									style="font-size: 15px;">跳转</button>
+								<button style="font-size: 15px;" onclick="syy()">上一页</button>
+								<button style="font-size: 15px;" onclick="xyy()">下一页</button>
+							</td>
+						</tr>
+					</div>
+
+				</div>
+
+			</div>
+
+
+
+
+			<script type="text/javascript" src="js/axios.js"></script>
+			<script src="js/jquery.js"></script>
+<script src="js/6.js"></script>
+			<script language="javascript">
+				
+			</script>
+	</body>
+
+</html>

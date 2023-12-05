@@ -5,7 +5,6 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import java.io.Serializable;
-import java.sql.Timestamp;
 import java.time.LocalDateTime;
 
 /**
@@ -23,15 +22,14 @@ public class Record implements Serializable {
      * 奖品记录id
      */
     private Long recordId;
-
     /**
      * 用户ID
      */
-    private Long userId;
+    private String userAccount;
     /**
      * 中奖用户手机号
      */
-    private String memberMobile;
+    private String iphoneNum;
     /**
      * 奖品ID
      */
@@ -43,7 +41,7 @@ public class Record implements Serializable {
     /**
      * 中奖日期（不包括时间）
      */
-    private Timestamp daily;
+    private LocalDateTime daily;
     /**
      * 创建日期
      */
@@ -53,9 +51,9 @@ public class Record implements Serializable {
      */
     private LocalDateTime updateTime;
 
-    public Record(Long userId, String memberMobile, Long prizeId, Timestamp daily) {
-        this.userId = userId;
-        this.memberMobile = memberMobile;
+    public Record(String userAccount, String iphoneNum, Long prizeId,  LocalDateTime daily) {
+        this.userAccount = userAccount;
+        this.iphoneNum = iphoneNum;
         this.prizeId = prizeId;
         this.daily = daily;
     }

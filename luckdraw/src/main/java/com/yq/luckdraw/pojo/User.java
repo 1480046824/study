@@ -66,7 +66,7 @@ public class User implements Serializable {
     @NotBlank(message = "手机号不能为空",groups = SelectGroup.infoValid1.Sequence.Validate1.class)
     private String iphoneNum;
     /**
-     * 人员类别：1一级用户 2二级用户 3三级用户
+     * 人员类别：1一级用户 2二级用户 3三级用户 4管理员
      */
     @NotBlank(message = "人员类别不能为空",groups = {})
     private String userCategory;

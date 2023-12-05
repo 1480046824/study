@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yq.luckdraw.mapper.UserMapper">
+	<resultMap id="result" type="com.yq.luckdraw.pojo.User">
+		<result column="user_id" property="userId" />
+		<result column="user_account" property="userAccount" />
+		<result column="user_name" property="userName" />
+		<result column="device_number" property="deviceNumber" />
+		<result column="ip_addr" property="ipAddr" />
+		<result column="iphone_num" property="iphoneNum" />
+		<result column="user_category" property="userCategory" />
+		<result column="user_image" property="userImage" />
+	</resultMap>
+
+
+	<!-- 保存user -->
+	<insert id="addUser" parameterType="com.yq.luckdraw.pojo.User">
+		insert into
+		`p_user`
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+		    <if test="userId!=null and userId!='' ">`user_id`,</if>
+			<if test="userAccount!=null and userAccount!='' ">`user_account`,</if>
+			<if test="userName!=null and userName!='' ">`user_name`,</if>
+			<if test="deviceNumber!=null and deviceNumber!='' ">`device_number`,</if>
+			<if test="ipAddr!=null and ipAddr!='' ">`ip_addr`,</if>
+			<if test="email!=null and email!='' ">`email`,</if>
+			<if test="password!=null and password!='' ">`password`,</if>
+			<if test="iphoneNum!=null and iphoneNum!=''.toString() ">`iphone_num`,</if>
+			<if test="userCategory!=null and userCategory!='' ">`user_category`,</if>
+			<if test="userImage!=null and userImage!='' ">`user_image`,</if>
+		</trim>
+		values
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="userAccount!=null and userAccount!='' ">#{userAccount},</if>
+			<if test="userName!=null and userName!='' ">#{userName},</if>
+			<if test="deviceNumber!=null and deviceNumber!='' ">#{deviceNumber},</if>
+			<if test="ipAddr!=null and ipAddr!='' ">#{ipAddr},</if>
+			<if test="email!=null and email!='' ">#{email},</if>
+			<if test="password!=null and password!='' ">#{password},</if>
+			<if test="iphoneNum!=null and iphoneNum!=''.toString()">#{iphoneNum},</if>
+			<if test="userCategory!=null and userCategory!='' ">#{userCategory},</if>
+			<if test="userImage!=null and userImage!='' ">#{userImage},</if>
+		</trim>
+	</insert>
+
+
+
+	<!--根据账号查询user "select * from `user` where `account` = #{account}" -->
+	<select id="selectByAccount" parameterType="com.yq.luckdraw.pojo.User"
+		resultMap="result">
+		select
+		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`
+		from
+		`p_user`
+		where
+		`user_account` = #{userAccount};
+	</select>
+
+      <!--更新信息-->
+	<update id="updateByUserAccount"
+		parameterType="com.yq.luckdraw.pojo.User">
+		update `p_user`
+		<set>
+		    <if test="userId!=null and userId!='' ">`user_id` = #{userId},</if>
+            <if test="userName!=null and userName!='' ">`user_name` = #{userName},</if>
+            <if test="deviceNumber!=null and deviceNumber!='' ">`device_number` = #{deviceNumber},</if>
+            <if test="ipAddr!=null and ipAddr!='' ">`ip_addr` = #{ipAddr},</if>
+            <if test="email!=null and email!='' ">`email` = #{email},</if>
+            <if test="password!=null and password!='' ">`password` = #{password},</if>
+            <if test="iphoneNum!=null and iphoneNum!=''.toString() ">`iphone_num` = #{iphoneNum},</if>
+            <if test="userCategory!=null and userCategory!='' ">`user_category` = #{userCategory},</if>
+            <if test="userImage!=null and userImage!='' ">`user_image` = #{userImage},</if>
+		</set>
+		<trim prefix = "where" prefixOverrides = "and">
+			 `user_account` = #{userAccount};
+		</trim >
+
+	</update>
+
+    <!-- 分页查询 -->
+	<select id="selectPager" parameterType="java.util.Map"
+		resultMap="result">
+		select
+		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`
+		from
+		`p_user`
+		limit
+		 #{page},#{size}
+	</select>
+	<!--查询User表总条数 -->
+    <select id="selectAllCount" resultType="long">
+        select count(1) from `p_user`
+    </select>
+
+
+    <!--模糊匹配user -->
+    <select id="selectLikeMatching"
+        resultMap="result">
+        select
+       `user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`
+        from
+        `p_user`
+        <trim prefix = "where" prefixOverrides = "and">
+            <if test="userName!=null and userName!='' ">`user_name` like '%${userName}%' </if>
+            <if test="userCategory!=null and userCategory!='' ">and `user_category` = #{userCategory}</if>
+        </trim>
+    </select>
+
+
+    <!--删除用户	-->
+    <delete id = "deleteByIds" >
+        delete from
+            `p_user`
+        <trim prefix = "where">
+            <if test="ids != null and ids.length > 0 ">`user_id`  in
+                <foreach collection="ids" item="id" index="index" open="(" close=")" separator=","> #{id}
+               </foreach>
+            </if>
+        </trim>
+    </delete>
+
+    <select id="selectById"
+    		resultMap="result">
+    		select
+    		`user_id`,`user_account`,`user_name`,`device_number`,`ip_addr`,`email`,`password`,`iphone_num`,`user_category`,`user_image`
+    		from
+    		`p_user`
+    		where
+    		`user_id` = #{userId};
+    	</select>
+</mapper>

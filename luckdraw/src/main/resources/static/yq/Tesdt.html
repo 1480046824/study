@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+		<style>
+			.file-upload { 
+			   display: none; // 设置上传文件的input隐藏
+			}
+		</style>
+		<script>
+			/*
+			* 点击按钮，上传新图片
+			* */
+			function dd(){
+				let prizeName = document.getElementById('file').value;
+				var xmlhttp;
+				if (window.XMLHttpRequest) {
+					// IE7+, Firefox, Chrome, Opera, Safari 浏览器执行代码
+					xmlhttp = new XMLHttpRequest();
+				} else {
+					// IE6, IE5 浏览器执行代码
+					xmlhttp = new ActiveXObject("Microsoft.XMLHTTP");
+				}
+					
+				var formData = {
+					image: ""
+					
+				};
+				
+				formData.image = prizeName;
+				xmlhttp.open("post", "http://192.168.1.2:8888/media/upload", true);
+				xmlhttp.send(formData);
+				xmlhttp.onreadystatechange = function() {
+					console.log(xmlhttp.readyState+" "+xmlhttp.status+" "+xmlhttp.responseText);
+					if (xmlhttp.readyState == 4 && xmlhttp.status == 200) {
+						alert(xmlhttp.responseText);
+						
+				
+					}
+				
+				}
+			}
+		</script>
+	</head>
+	<body>
+		<div class="card">
+			<input type="file" id="file"/>
+			<button onclick="dd()">确实</button>
+		</div>
+	</body>
+</html>

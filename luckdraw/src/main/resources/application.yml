@@ -4,7 +4,12 @@ swagger:
   description: "luck prize"
   base-package: com.yq.luckdraw
   version: 1.0.0.RELEASE
+#注册服务
+#server:
+#  port: 8081
 spring:
+  application:
+    name: prize-service
   mvc:
     pathmatch:
       matching-strategy: ant_path_matcher
@@ -20,14 +25,14 @@ spring:
   #配置数据源
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://192.168.1.8:3306/prize_sys?useUnicode=true&characterEncoding=utf-8&serverTimezone=UTC&zeroDateTimeBehavior=convertToNull
+    url: jdbc:mysql://localhost:3306/prize_sys?useUnicode=true&characterEncoding=utf-8&serverTimezone=UTC&zeroDateTimeBehavior=convertToNull
     username: root
     password: 1023942420
     type: com.alibaba.druid.pool.DruidDataSource
 
   #配置redis
   redis:
-    host: 192.168.1.8
+    host: localhost
     port: 6379
 
   #配置rabbitmq
@@ -35,7 +40,7 @@ spring:
     virtual-host: /
     username: BxSmecta
     password: "021028bx"
-    host: 192.168.1.8
+    host: localhost
     port: 5672
     #开启生产者确认
     publisher-confirm-type: correlated

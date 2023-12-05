@@ -1,6 +1,8 @@
 package com.yq.luckdraw.service;
 
 import com.yq.luckdraw.pojo.Pager;
+import com.yq.luckdraw.pojo.Prize;
+import com.yq.luckdraw.pojo.User;
 import com.yq.luckdraw.pojo.dto.PrizeDto;
 
 import java.util.List;
@@ -67,4 +69,18 @@ public interface PrizeService {
      * @return
      */
     PrizeDto selectById(long prizeId, String userCategory);
+
+    /**
+     * 根据用户账号查询对应所有奖品
+     * @param prizeDto 奖品dto类
+     * @return 奖品dto类集合
+     */
+    List<PrizeDto> selectPrizeDtoByUser(PrizeDto prizeDto, User user);
+
+    /**
+     * 根据奖品id查询奖品
+     * @param prizeId 奖品id
+     * @return 返回奖品对象
+     */
+    Prize selectByPrizeId(long prizeId);
 }

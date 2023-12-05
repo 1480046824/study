@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://cdn.staticfile.org/font-awesome/4.7.0/css/font-awesome.css">
+		
+		<head>
+			<title>登录页面</title>
+			<link rel="stylesheet" href="css/2.css">
+
+		
+		</head>
+	<body onload="checkCookie()">
+		
+		<div class="container">
+			<img src="img/1.2.jpg" alt="..." class="left">
+
+			<div class="right">
+				<div class="fangfa">
+					<p>
+				<a onclick="phone()">手机号登录</a>
+				<a onclick="account()">账号密码登录</a>
+				<a>扫码登录:<i class="fa fa-desktop" style="font-size:24px"></i></a>
+				</p>
+				</div>
+				<span class="logo">
+					<h2>欢迎登录</h2>
+				</span>
+				
+				<form class="contents" id="cont">
+					<input id="account" type="text" placeholder="请输入账号" onkeypress="checkEnter(event)" name="cname" 
+					required><br />
+					<input id="password" type="password" placeholder="请输入密码" name="password" required><br />
+
+					<div class="verify" id="verifys">
+						<input type="text" placeholder="验证码">
+						<button class="emit_verify" id="clickBtn" required>发送验证码</button>
+						<div id="myModal" class="modal">
+							<div class="modal-content">
+								 <span class="close">&times;</span>
+						     <div class="containers" id="dragContainer">
+							<div id="captcha" style="position:absolute"></div>
+							 </div>
+							</div>
+						</div>
+					</div>
+					<button class="login" type="button" onclick="dl()">马上登录</button>
+				</form>
+				
+				<div id="list">
+				</div>
+			</div>
+			
+			<script type="text/javascript" src="js/myscript.js"></script>
+
+	</body>
+
+
+</html>

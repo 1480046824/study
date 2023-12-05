@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+       <meta charset="UTF-8" />
+	   <meta name="viewport" content="width=device-width, initial-scale=1" />
+       <link rel="icon" href="/favicon.ico" />
+    	<link rel="stylesheet" href="css/3.css">
+		
+       <title>抽奖</title>
+    </head>
+    <body>
+		<div class="all">
+			<div class="topnav" id="myTopnav">
+				<a href="3.html">主页</a>
+				<a href="index.html">库存</a>
+				<a href="4.html">后台记录</a>
+				<a href="5.html">中奖记录</a>
+				<a href="6.html">用户信息</a>
+				<a href="login3.html">完善信息</a>
+				<a onclick="tc()">退出</a>
+				<div style="margin-left:1500px;">
+					<a >当前用户:</a>
+					<a id="zhanghao"></a>
+				</div>
+				
+				<a href="javascript:void(0);" style="font-size:15px;" class="icon" onclick="myFunction()">&#9776;</a>
+			</div>
+        <div class="lotteryBox" id="lotteryBox">
+            <ul id="box">
+                <!-- <li ><img src="img/2.1.jpg" alt=""></li>
+                <li class="item"><img src="img/2.2.jpg" alt=""></li>
+                <li class="item"><img src="img/2.3.jpeg" alt=""></li>
+                <li class="item"><img src="img/2.4.jpg" alt=""></li>
+                <li id="lotteryBtn"><span class="ly" style="background-color:#ebe7ad;color:red;font-size: 20px;">开始抽奖</span></li>
+                <li class="item"><img src="img/2.8.jpg" alt=""></li>
+                <li class="item"><img src="img/2.6.jpg" alt=""></li>
+                <li class="item"><img src="img/2.7.jpg" alt=""></li>
+                <li class="item"><img src="img/2.5.jpeg" alt=""></li> -->
+            </ul>
+            <div id="lotteryResult">等待抽奖...</div>
+			</canvas>
+        </div>
+	</div>
+        <!-- 内部脚本代码 -->
+        <script type="text/javascript" src="js/1.js"></script>
+		<script type="text/javascript" src="js/axios.js"></script>
+		
+		<script>
+			let userName = localStorage.getItem("userAccount");
+			if(userName == null){
+				window.location.href="login2.html";
+			}
+			function tc(){
+				let userName = localStorage.getItem("userAccount");
+				axios({
+					method: "get",
+					url: "http://192.168.1.3:8080/user/logout?userAccount=" + userName,
+					headers: {
+					     'Access-Token': userName,
+					  }
+				}).then(function(response) {
+					console.log(response)
+					let res = response.data;
+				
+					if (response.data.code === 1) {
+						window.location.href="login2.html"
+						
+					} else {
+					 alert(res.msg)
+					}
+				})
+			}
+			
+		</script>
+    </body>
+	
+	
+    </html>
