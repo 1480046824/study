@@ -7,20 +7,29 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="luckdraw" />
         <module name="shop" />
+        <module name="luckdraw (1)" />
+        <module name="luckdraw" />
+        <module name="shop (1)" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
+      <module name="employee-sys" target="1.8" />
+      <module name="employee-sys-gateway" target="1.8" />
       <module name="luckdraw" target="1.8" />
+      <module name="luckdraw (1)" target="1.8" />
       <module name="shop" target="8" />
+      <module name="shop (1)" target="8" />
       <module name="shop_1" target="17" />
     </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="employee-sys-gateway" options="-parameters" />
       <module name="luckdraw" options="-parameters" />
+      <module name="luckdraw (1)" options="-parameters" />
       <module name="shop" options="-parameters" />
+      <module name="shop (1)" options="-parameters" />
       <module name="shop_1" options="-parameters" />
     </option>
   </component>

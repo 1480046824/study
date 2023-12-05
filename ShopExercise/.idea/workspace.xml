@@ -24,9 +24,163 @@
       <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ycq_shop/src/main/resources/com/example/shop/mapper/DepartmentMapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ycq_shop/src/main/resources/com/example/shop/mapper/DepartmentMapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../luckdraw/attachments/prize_sys.sql" beforeDir="false" afterPath="$PROJECT_DIR$/../luckdraw/attachments/prize_sys.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../luckdraw/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/../luckdraw/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../luckdraw/src/main/resources/static/yq/js/login2.js" beforeDir="false" afterPath="$PROJECT_DIR$/../luckdraw/src/main/resources/static/yq/js/login2.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-gateway/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-gateway/src/main/java/com/yq/employee/gateway/GatewayApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-gateway/src/main/resources/application.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/attachments/prize_sys.sql" beforeDir="false" afterPath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/attachments/prize_sys.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/012fedc0-0d2c-498a-8687-2a905145dbeb.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/03277dc9-8bb8-40a7-be14-969dc3f7ae52.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/07b707b6-fa9a-4e5d-b8d4-9d900179bb2b.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/1082d4f8-3648-4e2e-84d3-2a917ebcd159.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/10e78e84-b54b-43da-814c-a81bd2f690bc.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/118a63b2-ee5d-4cbf-a701-f1b95786b4e7.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/18bbc8bf-e5ca-4049-a23c-5da6fde6529c.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/1912bbfe-d143-4074-b5b6-9c5e6df3e171.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/20f3214d-ccfd-4906-81f7-7ce1ab492b66.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/223f263a-c66b-4f82-8ca7-6cb6651e9dcd.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/235a9a0e-c1d3-42e9-9759-5c5faa430960.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/24865cb4-0d5b-44ca-b790-e66ebfd5e4d0.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/24996530-abd2-4e25-bbe2-e62077c06b33.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/24e46736-09a1-4eb8-aea5-b8434d6520f9.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/28caa80a-66ee-4179-ba5e-474112403620.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/28dd0c0c-cdb4-4330-9f05-23ec9d7a0969.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/312a721f-15e5-46ba-beff-95c8f5dbad88.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/31df1343-cfd8-4879-8081-a0ca95d7a063.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/3534d76d-4280-4928-a3a5-bcb225ad376d.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/375a8898-e864-4838-9b7a-012e8f915e43.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/4137bcb1-460a-4d27-8c94-060a9ff52554.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/447fb468-9bef-47d0-a397-548722f4e5ab.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/464f711c-ac5c-442c-a5d5-8cbbf8931778.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/46fe370e-590f-408d-a60e-6eda1d66c2e4.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/473d2a78-d36d-461e-aa05-896a0810569e.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/475b7474-0193-4e97-ae73-baf6c5171639.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/47b51645-2a2e-4f6e-bad6-979a53dfad98.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/48040d7a-f6d8-4f20-99ce-76f8dcd8e1e8.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/490e08dd-205a-4c41-bc04-1bc316b61f67.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/4bd348ff-1f1f-4ae3-b233-11b11039621e.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/4c23a80c-eb46-46eb-bc28-168b5c12394f.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/5118fbd8-5aa0-4645-87f8-40c97565f963.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/5134eb00-8f16-4d18-8afe-ac9eee37f9d3.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/53861236-8360-4e11-a8b9-cfb2e9f67639.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/542c9c6e-2974-4f32-95ab-643706f96150.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/55a4bdcc-4260-4a0f-a2d7-68aaaf76bdc9.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/55a8c3b8-70f5-4db2-b20d-d1747e86213f.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/55b59d97-7242-4bfe-a79c-e0c4e4c50061.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/56363831-cfbc-408f-93d4-73ddb7ae75ff.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/566ea639-a86a-499e-a342-474de1b3ce2e.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/5751858c-8e39-459b-b829-d8e396f9e316.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/5b2afe1e-8318-4614-b292-b45d418dbea0.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/5b9a7a18-2f2c-4ff3-aa2a-2dba162ba610.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/5deb19e7-566c-4749-b6f4-d4cd8921ad23.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/5ed3fe24-2f44-4277-b337-e5ba4234b356.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/6397d1df-4aca-4c07-8c21-95cd8e5e412e.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/6998f8b2-47a4-49a0-8ab7-72c0c7012648.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/69de47ad-cacd-469b-b9bd-fc5724b049c2.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/6b6ec8a3-8b15-4811-b3fc-d495d42997f0.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/6bd878bf-1f8a-496e-89e1-cc50a5f3bcb8.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/707ce517-0469-41d1-9b46-39b41221e444.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/7183d36b-c026-451d-9917-6d3598e4eaac.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/7318e5b3-d843-40c7-b3ff-4bdc1c25b226.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/75006650-cf2f-4736-8cfc-9e4b3fdc091c.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/754cd566-8f35-4f21-ae72-d72c9f6929ed.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/756bac5c-9e22-4ca0-a0d6-431100929e3b.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/7aa59641-dfe7-4cee-b9e1-1e101f98dd27.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/7aba1b84-5750-4d28-8e3a-224e9f35caaf.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/7bbaefcc-d64d-406e-b9eb-f0229e0321e1.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/7d1fc6ab-4464-40dd-b14a-08d196229e99.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/7f0f9031-2ef8-4ea7-b556-fc021f161925.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/807cef18-5915-459c-b470-2d9abf173f2e.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/82fae0ff-ee01-405f-9d93-9bb110d47280.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/84039f5d-3fa9-47c6-b451-c90cf6f9d8b9.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/845b4ca3-9a93-40a4-bde2-dc563c4da08a.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/85d5341d-4d0d-46df-8c19-ed88ac1ce35a.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/863d5628-d04c-400a-b739-820ca8bf948f.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/872e4a95-0250-4d2c-9922-8724937a6fa9.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/895c2665-3b5d-4cec-abd6-285e7141c939.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/89e3e81a-930b-4b8a-acc0-e2bbd136eea6.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/8f6c69a8-5545-4ca6-b371-3f6d5f824db5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/901b5700-a4cc-4471-802c-3b8cf97b8857.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/91da650b-a4da-451f-8acf-e4a4be74959e.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/94fa7c1b-35e3-4a47-bd8c-bc94d9419c11.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/98169847-4a08-479f-b37d-0caa8d2831e6.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/98626c46-6324-4990-b0ee-925672e94a0d.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/987c69dd-0dd8-44fa-814b-415b595e12a8.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/98a0abab-7cd3-4b47-b8ee-743d302f3d49.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/999fb748-f659-43f9-9806-5d249f9d6342.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/9cd0448e-8597-441e-bbe8-23bee903c2e9.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/9de23ef1-4fa4-4950-b6e0-4e85c093daab.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/9e8ddc76-1147-4090-8f64-5fa5577cd41f.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/a1c46538-fe8b-4383-af0d-a7c1e0889700.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/a63408ff-59d9-462a-8e50-09d2bfb3c3b2.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/a6998698-fa48-4f06-a701-a156b3ae46da.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/a93c0484-e05f-42c8-bfcf-a068420d3d9c.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/a9d43599-6d37-410c-991c-9f47228de574.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/aa4277de-5862-4d1c-a761-0bda14b03cbd.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/aa45078d-bef2-49aa-9115-d83079e01e68.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/ab253f5c-8b94-432f-9e40-a82c2bc888ca.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/abf8ec15-5b61-4771-a48e-4467a03caa89.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/ac6702e2-494e-4004-a883-09443ce9fe5a.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/ae979121-833e-4a29-98ef-0b28e00f39d7.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/b27d34b9-f062-49d3-a5b7-84b1d5acc138.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/b3e5f4f4-c225-4526-b3db-0051433de132.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/b42e2c6a-0987-4a8a-9e0d-cb3d89dd4666.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/b4a0ac86-4363-45bf-b6e2-98b9d4e5efea.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/b7c6da6e-3b34-4036-9d2d-c9aefe25f0b4.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/bc0da320-f3e2-4cff-880e-bea8428cd308.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/bc696505-b835-4c0a-a4ea-47124becab2e.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/c1634662-d5d2-4354-a04b-61e511287abb.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/c2354e77-06a7-44f9-ac8b-fb84a52838cb.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/c95bf6e3-5fff-4ad0-8a43-67dd85e0e00f.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/cae717b6-cb6a-451a-9e33-ba06c3727641.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/cb15b148-2bf4-4361-953a-42775023c293.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/cb2afbf7-b30c-4c18-82fd-70f76a99e81f.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/cde91441-c373-40ac-812d-d23e899af67f.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/cfcdedb4-b420-4c77-85ca-fcde8bdc3d33.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/d0fe3945-ebce-4cad-85ea-fde6caf033b3.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/d1bd33d1-a8c2-4b9a-991c-4ef7e5425802.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/d212c935-177e-4e39-89fb-a5d9ab44239c.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/d3c5f576-fb07-4493-a736-e95d5a6ceec9.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/d460528c-11f6-4937-bf5a-2d30dd3aa6c5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/d5b4a30f-d5ff-459b-9a96-03e73a588ad6.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/d70ec2ba-f296-4538-ac25-28f0679331b0.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/d7900669-f005-453d-bea5-e5b3cbd7ee3a.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/d90ca88c-5adc-4547-aaf5-394330dbde38.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/db39c076-91fc-4c14-80aa-f21ebf7a78dc.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/db8d8150-c7fd-4d1e-9291-1b6800286450.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/dba6af2a-72b3-4869-a5f4-b42d50c6a437.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/dc0dce06-9520-428d-ba64-5c146434f251.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/e65127bc-377e-4f3c-9771-f3a6da7976a4.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/e7c9512d-6b0c-4d29-9cd6-a05efd923c3c.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/e9a8c926-890d-4252-8222-a2f3bf77b65c.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/ea75c311-89df-4ec1-a9f8-4de35931d83c.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/eaba6a24-8f7d-41f4-a715-ace14866bd98.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/ead4e0cb-5ed2-47fb-b822-b3ced50610b3.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/eb2da129-4b04-4228-983c-712c03377fb5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/eba8c928-c1a1-4b63-905c-db8a9e046e5f.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/ec1bf5a6-cb41-48b7-82be-480368b3fa70.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/ec9d7cf7-7428-46df-8055-5de3ec0eefce.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/ecfc5453-acc5-4278-8576-be6e3edecaf0.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/eda2ff83-02f0-4660-8d39-e0d1d426940b.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/ee02d409-088b-4d92-9291-db83762965eb.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/ef0be424-35c5-4b53-9370-606897235350.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/f04ff537-225f-4909-ad41-89fd835940f3.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/f4b50785-340e-4e2c-8453-4453dba8f98c.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/f51f8795-4f04-4016-a8cb-83f829e67420.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/f858461a-4c33-4942-ae02-e37f4ee8230d.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/fb697856-5e1b-46f9-8d38-679e9df1174e.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/fbc7eded-86d4-4e26-8795-7a27d5fbf109.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/image/user/fe95f830-7798-4235-9d87-f6dfa4b4cfaf.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/src/main/java/com/yq/luckdraw/controller/MediaFilesController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/src/main/java/com/yq/luckdraw/controller/MediaFilesController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-user" beforeDir="false" afterPath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-user" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../shop_update/employee-sys/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../shop_update/ycq_shop" beforeDir="false" afterPath="$PROJECT_DIR$/../shop_update/ycq_shop" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -69,7 +223,7 @@
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="aspect.path.notification.shown" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$/../luckdraw" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../shop_update/employee-sys" />
     <property name="node.js.detected.package.eslint" value="true" />
     <property name="node.js.detected.package.tslint" value="true" />
     <property name="node.js.path.for.package.eslint" value="project" />
@@ -82,6 +236,9 @@
     <property name="restartRequiresConfirmation" value="false" />
     <property name="settings.editor.selected.configurable" value="preferences.fileTypes" />
   </component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\src\main\resources\com\yq\shop\mapper" />
@@ -91,7 +248,20 @@
       <recent name="E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\src\main\java\com\yq\shop\mapper" />
     </key>
   </component>
-  <component name="RunManager" selected="Spring Boot.ShopApplication (1)">
+  <component name="RunManager" selected="Spring Boot.ShopApplication (2)">
+    <configuration name="LuckdrawApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="luckdraw (1)" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.yq.luckdraw.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.yq.luckdraw.LuckdrawApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="LuckdrawApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
       <module name="luckdraw" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.yq.luckdraw.LuckdrawApplication" />
@@ -106,6 +276,19 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="ShopApplication (2)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="shop (1)" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.yq.shop.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.yq.shop.ShopApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="ShopApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
       <module name="shop" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.shop.ShopApplication" />
@@ -113,6 +296,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.LuckdrawApplication (1)" />
+        <item itemvalue="Spring Boot.ShopApplication (2)" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SvnConfiguration">
     <configuration />
@@ -132,6 +321,7 @@
       <workItem from="1698466653262" duration="1655000" />
       <workItem from="1698468418918" duration="23000" />
       <workItem from="1700400573251" duration="458000" />
+      <workItem from="1701735807298" duration="12690000" />
     </task>
     <servers />
   </component>
@@ -171,66 +361,66 @@
       <screen x="0" y="0" width="1280" height="720" />
     </state>
     <state x="396" y="63" key="#xdebugger.evaluate/0.0.1280.720@0.0.1280.720" timestamp="1696079616767" />
-    <state x="370" y="100" key="FileChooserDialogImpl" timestamp="1700400656477">
+    <state x="370" y="100" key="FileChooserDialogImpl" timestamp="1701740875864">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state x="370" y="100" key="FileChooserDialogImpl/0.0.1280.720@0.0.1280.720" timestamp="1700400656477" />
-    <state width="1237" height="220" key="GridCell.Tab.0.bottom" timestamp="1696096901550">
+    <state x="370" y="100" key="FileChooserDialogImpl/0.0.1280.720@0.0.1280.720" timestamp="1701740875864" />
+    <state width="1237" height="220" key="GridCell.Tab.0.bottom" timestamp="1701763553603">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state width="1237" height="220" key="GridCell.Tab.0.bottom/0.0.1280.720@0.0.1280.720" timestamp="1696096901550" />
-    <state width="1237" height="220" key="GridCell.Tab.0.center" timestamp="1696096901550">
+    <state width="1237" height="220" key="GridCell.Tab.0.bottom/0.0.1280.720@0.0.1280.720" timestamp="1701763553603" />
+    <state width="1237" height="220" key="GridCell.Tab.0.center" timestamp="1701763553603">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state width="1237" height="220" key="GridCell.Tab.0.center/0.0.1280.720@0.0.1280.720" timestamp="1696096901550" />
-    <state width="1237" height="220" key="GridCell.Tab.0.left" timestamp="1696096901550">
+    <state width="1237" height="220" key="GridCell.Tab.0.center/0.0.1280.720@0.0.1280.720" timestamp="1701763553603" />
+    <state width="1237" height="220" key="GridCell.Tab.0.left" timestamp="1701763553603">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state width="1237" height="220" key="GridCell.Tab.0.left/0.0.1280.720@0.0.1280.720" timestamp="1696096901550" />
-    <state width="1237" height="220" key="GridCell.Tab.0.right" timestamp="1696096901550">
+    <state width="1237" height="220" key="GridCell.Tab.0.left/0.0.1280.720@0.0.1280.720" timestamp="1701763553603" />
+    <state width="1237" height="220" key="GridCell.Tab.0.right" timestamp="1701763553603">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state width="1237" height="220" key="GridCell.Tab.0.right/0.0.1280.720@0.0.1280.720" timestamp="1696096901550" />
-    <state width="1237" height="220" key="GridCell.Tab.1.bottom" timestamp="1696096901550">
+    <state width="1237" height="220" key="GridCell.Tab.0.right/0.0.1280.720@0.0.1280.720" timestamp="1701763553603" />
+    <state width="1237" height="220" key="GridCell.Tab.1.bottom" timestamp="1701763553603">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state width="1237" height="220" key="GridCell.Tab.1.bottom/0.0.1280.720@0.0.1280.720" timestamp="1696096901550" />
-    <state width="1237" height="220" key="GridCell.Tab.1.center" timestamp="1696096901550">
+    <state width="1237" height="220" key="GridCell.Tab.1.bottom/0.0.1280.720@0.0.1280.720" timestamp="1701763553603" />
+    <state width="1237" height="220" key="GridCell.Tab.1.center" timestamp="1701763553603">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state width="1237" height="220" key="GridCell.Tab.1.center/0.0.1280.720@0.0.1280.720" timestamp="1696096901550" />
-    <state width="1237" height="220" key="GridCell.Tab.1.left" timestamp="1696096901550">
+    <state width="1237" height="220" key="GridCell.Tab.1.center/0.0.1280.720@0.0.1280.720" timestamp="1701763553603" />
+    <state width="1237" height="220" key="GridCell.Tab.1.left" timestamp="1701763553603">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state width="1237" height="220" key="GridCell.Tab.1.left/0.0.1280.720@0.0.1280.720" timestamp="1696096901550" />
-    <state width="1237" height="220" key="GridCell.Tab.1.right" timestamp="1696096901550">
+    <state width="1237" height="220" key="GridCell.Tab.1.left/0.0.1280.720@0.0.1280.720" timestamp="1701763553603" />
+    <state width="1237" height="220" key="GridCell.Tab.1.right" timestamp="1701763553603">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state width="1237" height="220" key="GridCell.Tab.1.right/0.0.1280.720@0.0.1280.720" timestamp="1696096901550" />
-    <state width="1237" height="220" key="GridCell.Tab.2.bottom" timestamp="1696096901550">
+    <state width="1237" height="220" key="GridCell.Tab.1.right/0.0.1280.720@0.0.1280.720" timestamp="1701763553603" />
+    <state width="1237" height="220" key="GridCell.Tab.2.bottom" timestamp="1701763553603">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state width="1237" height="220" key="GridCell.Tab.2.bottom/0.0.1280.720@0.0.1280.720" timestamp="1696096901550" />
-    <state width="1237" height="220" key="GridCell.Tab.2.center" timestamp="1696096901550">
+    <state width="1237" height="220" key="GridCell.Tab.2.bottom/0.0.1280.720@0.0.1280.720" timestamp="1701763553603" />
+    <state width="1237" height="220" key="GridCell.Tab.2.center" timestamp="1701763553603">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state width="1237" height="220" key="GridCell.Tab.2.center/0.0.1280.720@0.0.1280.720" timestamp="1696096901550" />
-    <state width="1237" height="220" key="GridCell.Tab.2.left" timestamp="1696096901550">
+    <state width="1237" height="220" key="GridCell.Tab.2.center/0.0.1280.720@0.0.1280.720" timestamp="1701763553603" />
+    <state width="1237" height="220" key="GridCell.Tab.2.left" timestamp="1701763553603">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state width="1237" height="220" key="GridCell.Tab.2.left/0.0.1280.720@0.0.1280.720" timestamp="1696096901550" />
-    <state width="1237" height="220" key="GridCell.Tab.2.right" timestamp="1696096901550">
+    <state width="1237" height="220" key="GridCell.Tab.2.left/0.0.1280.720@0.0.1280.720" timestamp="1701763553603" />
+    <state width="1237" height="220" key="GridCell.Tab.2.right" timestamp="1701763553603">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state width="1237" height="220" key="GridCell.Tab.2.right/0.0.1280.720@0.0.1280.720" timestamp="1696096901550" />
-    <state x="210" y="64" key="NewModule_or_Project.wizard" timestamp="1700400665573">
+    <state width="1237" height="220" key="GridCell.Tab.2.right/0.0.1280.720@0.0.1280.720" timestamp="1701763553603" />
+    <state x="210" y="64" key="NewModule_or_Project.wizard" timestamp="1701740877717">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state x="210" y="64" key="NewModule_or_Project.wizard/0.0.1280.720@0.0.1280.720" timestamp="1700400665573" />
-    <state x="44" y="0" key="SettingsEditor" timestamp="1700400670548">
+    <state x="210" y="64" key="NewModule_or_Project.wizard/0.0.1280.720@0.0.1280.720" timestamp="1701740877717" />
+    <state x="44" y="0" key="SettingsEditor" timestamp="1701740882362">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
-    <state x="44" y="0" key="SettingsEditor/0.0.1280.720@0.0.1280.720" timestamp="1700400670548" />
+    <state x="44" y="0" key="SettingsEditor/0.0.1280.720@0.0.1280.720" timestamp="1701740882362" />
     <state width="647" height="367" key="XDebugger.FullValuePopup" timestamp="1696079654652">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
@@ -263,6 +453,11 @@
           <url>file://$PROJECT_DIR$/../ycq_shop/src/main/java/com/yq/shop/controller/TaskController.java</url>
           <line>65</line>
           <option name="timeStamp" value="8" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-user/src/main/java/com/yq/shop/service/impl/UserAuthServiceImpl.java</url>
+          <line>228</line>
+          <option name="timeStamp" value="10" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

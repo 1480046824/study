@@ -8,7 +8,14 @@
       <list>
         <option value="$PROJECT_DIR$/../ycq_shop/pom.xml" />
         <option value="$PROJECT_DIR$/../luckdraw/pom.xml" />
+        <option value="$PROJECT_DIR$/../shop_update/employee-sys/pom.xml" />
       </list>
+    </option>
+    <option name="ignoredFiles">
+      <set>
+        <option value="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/../shop_update/ycq_shop/pom.xml" />
+      </set>
     </option>
   </component>
   <component name="ProjectRootManager" version="2" languageLevel="JDK_1_8" default="false" project-jdk-name="1.8" project-jdk-type="JavaSDK" />
