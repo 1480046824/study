@@ -1,0 +1,76 @@
+2023-12-07 19:53:38.893 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-12-07 19:53:38.963 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 18164 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\shop_update\employee-sys\employee-sys-user\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-12-07 19:53:38.963 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-12-07 19:53:41.337 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2023-12-07 19:53:41.353 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2023-12-07 19:53:41.490 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 90 ms. Found 0 Redis repository interfaces.
+2023-12-07 19:53:42.790 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-12-07 19:53:42.805 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-12-07 19:53:42.805 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-12-07 19:53:42.805 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-12-07 19:53:43.203 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-12-07 19:53:43.203 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4056 ms
+2023-12-07 19:53:47.058 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-12-07 19:53:47.107 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2023-12-07 19:53:47.122 INFO  org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2023-12-07 19:53:47.122 INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2023-12-07 19:53:47.142 INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2023-12-07 19:53:47.142 INFO  org.apache.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-8080"]
+2023-12-07 19:54:25.314 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-12-07 19:54:25.383 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 3960 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\shop_update\employee-sys\employee-sys-user\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-12-07 19:54:25.383 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2023-12-07 19:54:27.737 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2023-12-07 19:54:27.743 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2023-12-07 19:54:27.843 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 81 ms. Found 0 Redis repository interfaces.
+2023-12-07 19:54:29.149 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-12-07 19:54:29.165 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-12-07 19:54:29.165 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-12-07 19:54:29.165 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-12-07 19:54:29.651 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-12-07 19:54:29.651 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4083 ms
+2023-12-07 19:54:33.344 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-12-07 19:54:33.375 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-12-07 19:54:33.429 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 9.9 seconds (JVM running for 12.934)
+2023-12-07 19:54:39.343 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2023-12-07 19:54:39.343 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2023-12-07 19:54:39.343 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2023-12-07 19:54:39.359 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-12-07 19:54:39.408 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-12-07 19:54:39.408 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/login
+2023-12-07 19:54:39.543 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2023-12-07 19:54:40.471 INFO  com.yq.shop.controller.UserController - 放行请求： /user/login
+2023-12-07 19:54:41.973 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/select
+2023-12-07 19:54:41.973 INFO  com.yq.shop.controller.UserController - 放行请求： /user/select
+2023-12-07 19:54:41.989 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/select
+2023-12-07 19:54:45.664 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/page
+2023-12-07 19:54:45.680 INFO  com.yq.shop.controller.UserController - 放行请求： /user/page
+2023-12-07 19:54:45.702 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/page
+2023-12-07 19:54:55.144 INFO  com.yq.shop.controller.UserController - 拦截到请求: /auth/page
+2023-12-07 19:54:55.144 INFO  com.yq.shop.controller.UserController - 放行请求： /auth/page
+2023-12-07 19:54:55.144 INFO  com.yq.shop.controller.UserController - 拦截到请求: /auth/page
+2023-12-07 19:54:59.743 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/page
+2023-12-07 19:54:59.743 INFO  com.yq.shop.controller.UserController - 放行请求： /department/page
+2023-12-07 19:54:59.759 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/page
+2023-12-07 19:55:05.476 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/all
+2023-12-07 19:55:05.476 INFO  com.yq.shop.controller.UserController - 放行请求： /department/select/all
+2023-12-07 19:55:05.476 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/select/all
+2023-12-07 19:55:05.592 INFO  com.yq.shop.controller.UserController - 拦截到请求: /task/select/pager
+2023-12-07 19:55:05.592 INFO  com.yq.shop.controller.UserController - 放行请求： /task/select/pager
+2023-12-07 19:55:05.608 INFO  com.yq.shop.controller.UserController - 拦截到请求: /task/select/pager
+2023-12-07 19:55:09.812 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/select
+2023-12-07 20:09:01.522 INFO  com.yq.shop.controller.UserController - 拦截到请求: /department/page
+2023-12-07 20:09:06.110 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/page
+2023-12-07 20:09:12.365 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/page
+2023-12-07 20:09:12.365 INFO  com.yq.shop.controller.UserController - 放行请求： /user/page
+2023-12-07 20:09:19.392 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/delete
+2023-12-07 20:09:19.392 INFO  com.yq.shop.controller.UserController - 放行请求： /user/delete
+2023-12-07 20:09:19.392 INFO  com.yq.shop.controller.UserController - 拦截到请求: /user/delete
+2023-12-07 20:09:25.526 INFO  com.yq.shop.controller.UserController - 拦截到请求: /userAuth/like
+2023-12-07 20:09:25.526 INFO  com.yq.shop.controller.UserController - 放行请求： /userAuth/like
+2023-12-07 20:09:25.526 INFO  com.yq.shop.controller.UserController - 拦截到请求: /userAuth/like
+2023-12-07 20:09:25.526 INFO  com.yq.shop.controller.UserController - 拦截到请求: /auth/select/all
+2023-12-07 20:09:25.526 INFO  com.yq.shop.controller.UserController - 放行请求： /auth/select/all
+2023-12-07 20:09:25.526 INFO  com.yq.shop.controller.UserController - 拦截到请求: /auth/select/all
+2023-12-07 20:09:27.741 INFO  com.yq.shop.controller.UserController - 拦截到请求: /userAuth/give/auth
+2023-12-07 20:09:27.741 INFO  com.yq.shop.controller.UserController - 放行请求： /userAuth/give/auth
+2023-12-07 20:09:27.741 INFO  com.yq.shop.controller.UserController - 拦截到请求: /userAuth/give/auth

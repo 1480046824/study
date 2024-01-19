@@ -1,0 +1,42 @@
+2023-12-07 19:52:55.662 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-12-07 19:52:55.693 INFO  com.yq.luckdraw.LuckdrawApplication - Starting LuckdrawApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 14572 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\luckdraw\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-12-07 19:52:55.693 INFO  com.yq.luckdraw.LuckdrawApplication - No active profile set, falling back to 1 default profile: "default"
+2023-12-07 19:52:57.097 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2023-12-07 19:52:57.113 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2023-12-07 19:52:57.166 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 40 ms. Found 0 Redis repository interfaces.
+2023-12-07 19:52:57.467 INFO  org.springframework.context.annotation.ConfigurationClassEnhancer - @Bean method SwaggerAutoConfiguration.docketBeanFactoryPostProcessor is non-static and returns an object assignable to Spring's BeanFactoryPostProcessor interface. This will result in a failure to process annotations such as @Autowired, @Resource and @PostConstruct within the method's declaring @Configuration class. Add the 'static' modifier to this method to avoid these container lifecycle issues; see @Bean javadoc for complete details.
+2023-12-07 19:52:57.921 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-12-07 19:52:57.921 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-12-07 19:52:57.921 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-12-07 19:52:57.921 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-12-07 19:52:58.137 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-12-07 19:52:58.137 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2359 ms
+2023-12-07 19:53:01.683 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-12-07 19:53:01.714 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-12-07 19:53:02.462 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]
+2023-12-07 19:53:21.590 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2023-12-07 19:53:21.694 INFO  com.yq.luckdraw.LuckdrawApplication - Starting LuckdrawApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 8452 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\luckdraw\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2023-12-07 19:53:21.694 INFO  com.yq.luckdraw.LuckdrawApplication - No active profile set, falling back to 1 default profile: "default"
+2023-12-07 19:53:24.598 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2023-12-07 19:53:24.598 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2023-12-07 19:53:24.760 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 128 ms. Found 0 Redis repository interfaces.
+2023-12-07 19:53:25.415 INFO  org.springframework.context.annotation.ConfigurationClassEnhancer - @Bean method SwaggerAutoConfiguration.docketBeanFactoryPostProcessor is non-static and returns an object assignable to Spring's BeanFactoryPostProcessor interface. This will result in a failure to process annotations such as @Autowired, @Resource and @PostConstruct within the method's declaring @Configuration class. Add the 'static' modifier to this method to avoid these container lifecycle issues; see @Bean javadoc for complete details.
+2023-12-07 19:53:26.402 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2023-12-07 19:53:26.418 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2023-12-07 19:53:26.418 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2023-12-07 19:53:26.418 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2023-12-07 19:53:26.719 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2023-12-07 19:53:26.719 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4882 ms
+2023-12-07 19:53:34.557 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2023-12-07 19:53:34.595 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2023-12-07 19:53:35.758 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]
+2023-12-07 19:53:39.865 INFO  org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer - Broker not available; cannot force queue declarations during start: java.net.ConnectException: Connection refused: connect
+2023-12-07 19:53:39.880 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]
+2023-12-07 19:53:43.921 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]
+2023-12-07 19:53:48.022 INFO  com.yq.luckdraw.LuckdrawApplication - Started LuckdrawApplication in 27.873 seconds (JVM running for 30.923)
+2023-12-07 19:53:53.150 INFO  org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer - Restarting Consumer@67fac095: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2023-12-07 19:53:53.150 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]
+2023-12-07 19:53:57.205 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]
+2023-12-07 19:54:06.337 INFO  org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer - Restarting Consumer@6be79bea: tags=[[]], channel=null, acknowledgeMode=AUTO local queue size=0
+2023-12-07 19:54:06.337 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]
+2023-12-07 19:54:10.406 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]

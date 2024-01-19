@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.xc.content.mapper.CourseCategoryMapper">
+
+    <resultMap id="result" type="com.xc.content.pojo.dto.CourseCategoryTreeDto">
+        <result column="is_show" property="isShow"/>
+        <result column="is_leaf" property="isLeaf"/>
+    </resultMap>
+
+    <select id="selectTreeNodes" resultMap="result"
+            parameterType="java.lang.String">
+        select * from `course_category` where `parentid` = #{parentid}
+    </select>
+
+</mapper>

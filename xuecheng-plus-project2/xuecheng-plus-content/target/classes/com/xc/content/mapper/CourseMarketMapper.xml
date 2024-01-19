@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.xc.content.mapper.CourseMarketMapper">
+	<resultMap id="result" type="com.xc.content.pojo.CourseMarket">
+		<result column="original_price" property="originalPrice" />
+		<result column="valid_days" property="validDays" />
+	</resultMap>
+
+
+	<!-- 保存user -->
+	<insert id="insertCourseMarket" parameterType="com.xc.content.pojo.CourseMarket" >
+		insert into
+		`course_market`
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="id!=null">`id`,</if>
+			<if test="charge!=null and charge.trim()!='' ">`charge`,</if>
+			<if test="price!=null ">`price`,</if>
+			<if test="originalPrice!=null  ">`original_price`,</if>
+			<if test="qq!=null and qq.trim()!='' ">`qq`,</if>
+			<if test="wechat!=null and wechat.trim()!='' ">`wechat`,</if>
+			<if test="phone!=null and phone.trim()!='' ">`phone`,</if>
+			<if test="validDays!=null">`valid_days`,</if>
+		</trim>
+		values
+		<trim prefix="(" suffix=")" suffixOverrides=",">
+			<if test="id!=null">#{id},</if>
+			<if test="charge!=null and charge.trim()!='' ">#{charge},</if>
+			<if test="price!=null ">#{price},</if>
+			<if test="originalPrice!=null  ">#{originalPrice},</if>
+			<if test="qq!=null and qq.trim()!='' ">#{qq},</if>
+			<if test="wechat!=null and wechat.trim()!='' ">#{wechat},</if>
+			<if test="phone!=null and phone.trim()!='' ">#{phone},</if>
+			<if test="validDays!=null">#{validDays},</if>
+		</trim>
+	</insert>
+
+	<!--更新课程营销信息-->
+	<update id="updateCourseMarket"
+			parameterType="com.xc.content.pojo.CourseMarket">
+		update 	`course_market`
+		<set>
+			<if test="charge!=null and charge.trim()!='' ">`charge`=#{charge},</if>
+			<if test="price!=null ">`price`=#{price},</if>
+			<if test="originalPrice!=null  ">`original_price`=#{originalPrice},</if>
+			<if test="qq!=null and qq.trim()!='' ">`qq`=#{qq},</if>
+			<if test="wechat!=null and wechat.trim()!='' ">`wechat`=#{wechat},</if>
+			<if test="phone!=null and phone.trim()!='' ">`phone`=#{phone},</if>
+			<if test="validDays!=null">`valid_days`=#{validDays},</if>
+		</set>
+		<trim prefix = "where" prefixOverrides = "and">
+			<if test="id!=null">`id` = #{id}</if>
+		</trim >
+
+	</update>
+
+	<!--根据课程id查询-->
+	<select id="selectById"
+			resultMap="result">
+		select
+		`id`,`charge`,`price`,`original_price`,`qq`,`wechat`,`phone`,`valid_days`
+		from
+		`course_market`
+		where
+		`id` = #{id};
+	</select>
+
+	<!--根据id删除	-->
+	<delete id = "delectById" >
+		delete from
+		`course_market`
+		<trim prefix = "where">
+			<if test="id!=null">`id`=#{id}</if>
+		</trim>
+	</delete>
+
+	<!--查询User表条数 -->
+	<select id="selectCountById" resultType="long">
+        select count(1) from `course_market` where `id` = #{id};
+    </select>
+
+</mapper>

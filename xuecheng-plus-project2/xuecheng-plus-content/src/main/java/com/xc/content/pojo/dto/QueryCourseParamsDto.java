@@ -1,10 +1,19 @@
 package com.xc.content.pojo.dto;
 
+import lombok.Data;
+
 /**
  * @Classname {NAME}
  * @Description
  * @Date {DATE} {TIME}
  * @Created {USER}
  */
+@Data
 public class QueryCourseParamsDto {
+    //审核状态
+    private String auditStatus;
+    //课程名称
+    private String courseName;
+    //发布状态
+    private String publishStatus;
 }
