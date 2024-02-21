@@ -1,6 +1,6 @@
-package com.xc.base.execption;
+package com.xc.execption;
 
-import com.xc.base.utils.Result;
+import com.xc.utils.Result;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;
 import org.springframework.validation.BindingResult;
@@ -30,7 +30,7 @@ public class GlobalExceptionHandler {
      * @param e
      * @return
      */
-    @ResponseStatus(HttpStatus.INTERNAL_SERVER_ERROR)//状态码返回500
+    //@ResponseStatus(HttpStatus.INTERNAL_SERVER_ERROR)//状态码返回500
     @ExceptionHandler(MethodArgumentNotValidException.class)//捕获MethodArgumentNotValidException异常
     public Result exception(MethodArgumentNotValidException e){
         BindingResult result = e.getBindingResult();
@@ -40,16 +40,16 @@ public class GlobalExceptionHandler {
         for (FieldError fieldError : fieldErrors) {
             list.append(fieldError.getDefaultMessage()+";");
         }
-        log.error("数据校验异常：{}",list.toString(),e);
+        log.info("数据校验异常：{}",list.toString(),e);
         return Result.fail(list.toString());
     }
-    @ResponseStatus(HttpStatus.INTERNAL_SERVER_ERROR)//状态码返回500
+    //@ResponseStatus(HttpStatus.INTERNAL_SERVER_ERROR)//状态码返回500
     @ExceptionHandler(ConstraintViolationException.class)
     public Result exception(ConstraintViolationException e){
 
         Set<ConstraintViolation<?>> violations = e.getConstraintViolations();
         String message = violations.stream().map(ConstraintViolation::getMessage).collect(Collectors.joining(";"));
-        log.error("数据校验异常 {}",message,e);
+        log.info("数据校验异常 {}",message,e);
         return Result.fail(message);
     }
 
@@ -74,7 +74,7 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(XueChengException.class)
     @ResponseStatus(HttpStatus.INTERNAL_SERVER_ERROR)
     public Result exception(XueChengException e) {
-        log.error("【业务异常】{}",e.getErrMessage(),e);
+        log.info("【业务异常】{}",e.getMessage(),e);
         return Result.fail(e.getErrMessage());
     }
 }

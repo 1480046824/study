@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>学成教育管理端</title>
+		<link rel="shortcut icon" href="favicon.ico">
+		<!-- 引入样式 -->
+		<link rel="stylesheet" href="plugins/element-ui/index.css" />
+		<link rel="stylesheet" href="styles/common.css" />
+		<link rel="stylesheet" href="styles/index.css" />
+		<link rel="stylesheet" href="styles/icon/iconfont.css" />
+		<style>
+			.body {
+				padding: 1600000px 0px 0px 1000px;
+				min-width: 1366px;
+			}
+
+			.app-main {
+				height: calc(100% - 64px);
+			}
+
+			.app-main .divTmp {
+				width: 100%;
+				height: 100%;
+			}
+		</style>
+	</head>
+
+	<body>
+		<div class="app" id="app">
+			<div class="app-wrapper openSidebar clearfix">
+				<!-- sidebar -->
+				<div class="sidebar-container">
+					<!-- logo -->
+					<div class="logo">
+						<!-- <img src="images/logo.png" width="122.5" alt="" /> -->
+						<img id="imgid" src="images/organ-logo.png" alt="" style="width: 117px; height: 80px" />
+						<div class="content">
+							<h4>北京博学谷科技有限公司</h4>
+							<div class="content-1">
+								<h5>创建时间：2018-12-12</h5>
+								<el-button type="warning" size="mini" plain>未认证</el-button>
+							</div>
+						</div>
+					</div>
+					<!-- <navbar /> -->
+					<div class="navbar">
+						<el-menu :default-active="menuActived" class="el-menu-demo" mode="horizontal"
+							:unique-opened="false" background-color="#55aaff" text-color="#ffffff"
+							active-text-color="#000000">
+							<el-submenu index="1">
+								<template slot="title">机构管理</template>
+							</el-submenu>
+							<el-submenu index="2" class="navbar-submenu2">
+								<template slot="title">教务教学</template>
+								<el-menu :default-active="menuActived2" class="el-menu-demo" mode="vertical"
+									:unique-opened="true" background-color="#ffffff" @select="handleSelect2" text-color="#000000"
+									active-text-color="#55aaff">
+									<el-menu-item index="page/content/list.html">课程管理</el-menu-item>
+									<el-menu-item index="2-2">直播管理</el-menu-item>
+									<el-menu-item index="2-3">媒资管理</el-menu-item>
+									<el-menu-item index="2-4">作业管理</el-menu-item>
+									<el-menu-item index="2-5">评价管理</el-menu-item>
+									<el-menu-item index="2-6">作业批改</el-menu-item>
+								</el-menu>
+							</el-submenu>
+							<el-submenu index="3">
+								<template slot="title">财务管理</template>
+							</el-submenu>
+						</el-menu>
+					</div>
+				</div>
+				<!-- main -->
+				<div class="main-container">
+					<div class="app-main" v-loading="loading">
+						<div class="divTmp" v-show="loading"></div>
+						<iframe id="cIframe" class="c_iframe" name="cIframe" :src="iframeUrl" width="100%" height="auto"
+							frameborder="0" v-show="!loading"></iframe>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- 开发环境版本，包含了有帮助的命令行警告 -->
+		<script src="plugins/vue/vue.js"></script>
+		<!-- 引入组件库 -->
+		<script src="plugins/element-ui/index.js"></script>
+		<!-- 引入axios -->
+		<script src="plugins/axios/axios.min.js"></script>
+		<script src="js/request.js"></script>
+		<script src="./api/login.js"></script>
+		<script>
+			new Vue({
+				el: '#app',
+				data() {
+					return {
+						defAct: '2',
+						menuActived: '1',
+						menuActived2: '2',
+						userInfo: {},
+						iframeUrl: 'page/content/list.html',
+						headTitle: '员工管理',
+						goBackFlag: false,
+						loading: true,
+						timer: null
+					}
+				},
+				computed: {},
+				created() {
+					
+				},
+				beforeDestroy() {
+					
+				},
+				mounted() {
+					window.menuHandle = this.menuHandle
+					// // 将图片的二进制字节流转换为图片
+					// axios({
+					// 		method: 'get',
+					// 		url: 'XXXXX',
+					// 		headers: {
+					// 			'xxx': xxxx, //需要token的借鉴
+					// 		},
+					// 		responseType: 'arraybuffer',
+					// 	})
+					// 	.then(res => {
+					// 		let url = window.URL.createObjectURL(new Blob([res.data], {
+					// 				type: 'image/png'
+					// 			})),
+					// 			//直接把url赋值给img的src
+					// 			var obj = document.setElementById("imgid");
+					// 			var imgSrc = obj.setAttribute("src", url); //把图片修改为目标路径
+					// 			// var realSrc = obj.setAttribute("tSrc", url); //把图片的路径暂存到tSrc
+					//			//修改h5、h4标签内容
+					//			var str = "自己要修改的内容";
+					//			document.getElementById("h5").textContent = str;//修改元素开始标签到结束标签之间的纯文本内容
+					//			//document.getElementById("h5").innerHTML = str;//修改元素开始标签到结束标签之间的原始的 HTML 内容
+					//			document.getElementById("h4").textContent = str;
+					// 	})
+					// 	.catch(err => {
+					// 		reject(err.data)
+					// 	})
+				},
+				methods: {
+					handleSelect2(key, keyPath) {
+						console.log(key, keyPath);
+						menuHandle(key, true)
+					},
+					//跳转子菜单
+					menuHandle(item, goBackFlag) {
+						this.loading = true
+						this.iframeUrl = item
+						this.goBackFlag = goBackFlag
+						this.closeLoading()
+					},
+					closeLoading() {
+						this.timer = null
+						this.timer = setTimeout(() => {
+							this.loading = false
+						}, 1000)
+					}
+				}
+			})
+		</script>
+	</body>
+</html>

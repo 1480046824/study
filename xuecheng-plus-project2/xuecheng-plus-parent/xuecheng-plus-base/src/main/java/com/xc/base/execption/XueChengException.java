@@ -1,8 +1,4 @@
-package com.xc.base.execption;
-
-import com.sun.xml.internal.ws.encoding.soap.SerializerConstants;
-
-import java.io.Serializable;
+package com.xc.execption;
 
 /**
  * @CLassName :   XueChengException

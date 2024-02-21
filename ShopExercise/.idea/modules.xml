@@ -9,6 +9,8 @@
       <module fileurl="file://$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-user/shop (1).iml" filepath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-user/shop (1).iml" />
       <module fileurl="file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/xuecheng-plus-base.iml" filepath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/xuecheng-plus-base.iml" />
       <module fileurl="file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/xuecheng-plus-content.iml" filepath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/xuecheng-plus-content.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-gateway/xuecheng-plus-gateway.iml" filepath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-gateway/xuecheng-plus-gateway.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-media/xuecheng-plus-media.iml" filepath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-media/xuecheng-plus-media.iml" />
       <module fileurl="file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-parent.iml" filepath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-parent.iml" />
     </modules>
   </component>

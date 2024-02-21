@@ -7,12 +7,14 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="xuecheng-plus-gateway" />
         <module name="xuecheng-plus-base" />
         <module name="luckdraw" />
         <module name="shop" />
         <module name="shop (1)" />
         <module name="xuecheng-plus-content" />
         <module name="luckdraw (1)" />
+        <module name="xuecheng-plus-media" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
@@ -25,6 +27,8 @@
       <module name="shop_1" target="17" />
       <module name="xuecheng-plus-base" target="1.8" />
       <module name="xuecheng-plus-content" target="1.8" />
+      <module name="xuecheng-plus-gateway" target="1.8" />
+      <module name="xuecheng-plus-media" target="1.8" />
       <module name="xuecheng-plus-parent" target="1.8" />
     </bytecodeTargetLevel>
   </component>
@@ -38,6 +42,8 @@
       <module name="shop_1" options="-parameters" />
       <module name="xuecheng-plus-base" options="-parameters" />
       <module name="xuecheng-plus-content" options="-parameters" />
+      <module name="xuecheng-plus-gateway" options="-parameters" />
+      <module name="xuecheng-plus-media" options="-parameters" />
     </option>
   </component>
 </project>

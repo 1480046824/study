@@ -1,4 +1,4 @@
-package com.xc.base.execption;
+package com.xc.execption;
 
 /**
  * @CLassName :   CommonError

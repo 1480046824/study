@@ -1,0 +1,51 @@
+
+@keyframes opacity {
+	0% {
+		opacity: 0;
+		left: 80px;
+	}
+
+	100% {
+		opacity: 1;
+		left: 0;
+	}
+}	
+.sidebar-container{
+	height: 80px;
+}
+.logo {
+	background-color: rgb(255, 255, 255);
+	padding: 16px 37px 17px 36px;/*设置内边距（上右下左）*/
+	/* margin:25px 50px 75px 100px; /* 设置外边距 */ */
+	display: flex;/* 将元素设置为弹性布局 */
+	align-items: center;/* 水平居中对齐 */
+	/* flex-direction: column;/* 设置子元素会垂直从上到下排列 */ */
+	height: 40px;
+}
+
+.logo img {
+	margin-right: 30px;
+}
+
+.logo .content {
+	display: flex;
+	flex-direction: column;
+}
+.content-1{
+	display: flex;
+	align-items: center;
+}
+.content-1 h5{
+	margin: 0px 10px 0px 0px;
+}
+.content-1 el-button{
+	margin: 0px 0px 0px 10px;
+}
+/* .navbar{
+	display: flex;
+	/* flex-direction: column;/* 设置子元素会垂直从上到下排列 */ */
+} */
+
+.img {
+	display: inline-block;
+}

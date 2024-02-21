@@ -1,4 +1,4 @@
-package com.xc.base.model;
+package com.xc.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

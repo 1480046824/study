@@ -1,9 +1,9 @@
-package com.xc.base.utils;
+package com.xc.utils;
 
 import lombok.Data;
 
 /**
- * @Description: 统一结果返回类
+ * @Description: 结果返回类
  */
 @Data
 public class Result {
