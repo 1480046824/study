@@ -7,6 +7,9 @@
 \tab [2]cd \cf1 /home \cf0\'bd\'f8\'c8\'eb'/ home' \'c4\'bf\'c2\'bc' \par
 \tab [3]ls \'b2\'e9\'bf\'b4\'c4\'bf\'c2\'bc\'d6\'d0\'b5\'c4\'ce\'c4\'bc\'fe\par
 \tab [4]ll \'cf\'d4\'ca\'be\'ce\'c4\'bc\'fe\'ba\'cd\'c4\'bf\'c2\'bc\'b5\'c4\'cf\'ea\'cf\'b8\'d7\'ca\'c1\'cf \par
+\tab    df -h [\'d6\'b8\'b6\'a8\'c4\'bf\'c2\'bc]  \'b2\'e9\'bf\'b4\'b5\'b1\'c7\'b0\'c4\'bf\'c2\'bc\'b4\'c5\'c5\'cc\'ca\'b9\'d3\'c3\'c7\'e9\'bf\'f6\par
+ \tab    top \'b2\'e9\'bf\'b4\'c4\'da\'b4\'e6\'ca\'b9\'d3\'c3\'c7\'e9\'bf\'f6\par
+\tab    free -h  \'b2\'e9\'bf\'b4\'c4\'da\'b4\'e6\'ca\'b9\'d3\'c3\'c7\'e9\'bf\'f6\par
 \par
 \tab [5]mkdir  \cf1 dir1 \cf0\'b4\'b4\'bd\'a8\'d2\'bb\'b8\'f6\'bd\'d0\'d7\'f6 'dir1' \'b5\'c4\'c4\'bf\'c2\'bc' \par
 \tab [6]rmdir \cf1 dir1 \cf0\'c9\'be\'b3\'fd\'d2\'bb\'b8\'f6\'bd\'d0\'d7\'f6 'dir1' \'b5\'c4\'c4\'bf\'c2\'bc'\par
@@ -47,7 +50,12 @@
 \'a3\'a87\'a3\'a9systemctl  is-enabled firewalld.service\'b2\'e9\'bf\'b4\'b7\'c0\'bb\'f0\'c7\'bd\'ca\'c7\'b7\'f1\'bf\'aa\'bb\'fa\'c6\'f4\'b6\'af\'a3\'bb\par
 
 \pard\sa200\sl276\slmult1\cf0\fs28\tab\fs22 [21]sudo netstat -antup|grep PID\'ba\'c5     \'b8\'f9\'be\'ddpid\'b2\'e9\'d1\'af\'b6\'cb\'bf\'da\'ba\'c5\par
-\tab [22]systemctl restart mysqld.service   \'c6\'f4\'b6\'afmysql\par
+\tab     netstat -ntlp //\'b2\'e9\'bf\'b4\'b5\'b1\'c7\'b0\'cb\'f9\'d3\'d0tcp\'b6\'cb\'bf\'da\par
+
+\pard\li720\sa200\sl276\slmult1     netstat -ntulp | grep 80 //\'b2\'e9\'bf\'b4\'cb\'f9\'d3\'d080\'b6\'cb\'bf\'da\'ca\'b9\'d3\'c3\'c7\'e9\'bf\'f6\par
+    netstat -ntulp | grep 3306 //\'b2\'e9\'bf\'b4\'cb\'f9\'d3\'d03306\'b6\'cb\'bf\'da\'ca\'b9\'d3\'c3\'c7\'e9\'bf\'f6\par
+
+\pard\sa200\sl276\slmult1\tab [22]systemctl restart mysqld.service   \'c6\'f4\'b6\'afmysql\par
 \tab [23]mysql -u root -p  \'bd\'f8\'c8\'ebmysql\'c8\'dd\'c6\'f7\'d6\'d0\par
 \tab [24]su root \'bb\'f1\'c8\'a1root\'c8\'a8\'cf\'de\fs28\par
 \'a3\'a82\'a3\'a9\'c8\'a8\'cf\'de\'c3\'fc\'c1\'ee\par
@@ -21476,7 +21484,7 @@ f800030000000000
 \fs28\'a3\'a83\'a3\'a9\'cd\'f8\'c2\'e7\'c5\'e4\'d6\'c3\par
 \tab\fs22\'d0\'de\'b8\'c4\'b6\'d4\'d3\'a6\'cd\'f8\'bf\'a8\'b5\'c4IP\'b5\'d8\'d6\'b7\'b5\'c4\'c5\'e4\'d6\'c3\'ce\'c4\'bc\'fe \'a3\'ba\par
 
-\pard\li1440\sa200\sl276\slmult1 # vi /etc/sysconfig/network-scripts/ifcfg-eth0\par
+\pard\li1440\sa200\sl276\slmult1 # vim /etc/sysconfig/network-scripts/ifcfg-eth0\par
 \par
 IPV6INIT=no #\'b9\'d8\'b1\'d5IPV6\'d6\'a7\'b3\'d6\'a3\'ac\'b5\'b1\'c7\'b0\'d2\'bb\'b0\'e3\'b2\'bb\'d3\'c3\par
 ONBOOT=yes #\'cf\'b5\'cd\'b3\'c6\'f4\'b6\'af\'ca\'b1\'bc\'a4\'bb\'ee\'b4\'cb\'c9\'e8\'b1\'b8\par
