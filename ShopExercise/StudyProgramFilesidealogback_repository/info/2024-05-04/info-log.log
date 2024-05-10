@@ -1,0 +1,15 @@
+2024-05-04 23:43:18.536 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2024-05-04 23:43:18.562 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 16196 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\shop_update\employee-sys\employee-sys-user\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2024-05-04 23:43:18.563 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2024-05-04 23:43:19.623 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2024-05-04 23:43:19.626 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-05-04 23:43:19.683 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 36 ms. Found 0 Redis repository interfaces.
+2024-05-04 23:43:20.279 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2024-05-04 23:43:20.290 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2024-05-04 23:43:20.291 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-05-04 23:43:20.291 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-05-04 23:43:20.551 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-05-04 23:43:20.551 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1930 ms
+2024-05-04 23:43:22.352 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2024-05-04 23:43:22.369 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2024-05-04 23:43:22.379 INFO  com.yq.shop.ShopApplication - Started ShopApplication in 4.396 seconds (JVM running for 5.78)

@@ -1,0 +1,18 @@
+2024-03-03 16:27:30.438 INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 6.2.5.Final
+2024-03-03 16:27:30.466 INFO  com.yq.shop.ShopApplication - Starting ShopApplication using Java 1.8.0_144 on LAPTOP-4B0UJPK1 with PID 4012 (E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ycq_shop\target\classes started by BxSmecta in E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\ShopExercise)
+2024-03-03 16:27:30.467 INFO  com.yq.shop.ShopApplication - No active profile set, falling back to 1 default profile: "default"
+2024-03-03 16:27:31.431 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2024-03-03 16:27:31.433 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2024-03-03 16:27:31.460 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2024-03-03 16:27:32.090 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2024-03-03 16:27:32.097 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2024-03-03 16:27:32.098 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-03-03 16:27:32.098 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-03-03 16:27:32.217 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-03-03 16:27:32.217 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1685 ms
+2024-03-03 16:27:33.803 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2024-03-03 16:27:33.823 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2024-03-03 16:27:33.826 INFO  org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8080"]
+2024-03-03 16:27:33.826 INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2024-03-03 16:27:33.834 INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8080"]
+2024-03-03 16:27:33.835 INFO  org.apache.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-8080"]

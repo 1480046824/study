@@ -1,0 +1,464 @@
+2024-02-24 18:06:21.000 INFO  com.xc.gateway.GatewayApplication - The following 1 profile is active: "dev"
+2024-02-24 18:06:21.427 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=af9d16fa-2be2-3c48-b482-c90826c61577
+2024-02-24 18:06:21.465 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-24 18:06:21.466 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-24 18:06:21.467 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-24 18:06:22.415 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [After]
+2024-02-24 18:06:22.415 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Before]
+2024-02-24 18:06:22.415 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Between]
+2024-02-24 18:06:22.415 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Cookie]
+2024-02-24 18:06:22.415 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Header]
+2024-02-24 18:06:22.415 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Host]
+2024-02-24 18:06:22.415 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Method]
+2024-02-24 18:06:22.415 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Path]
+2024-02-24 18:06:22.415 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Query]
+2024-02-24 18:06:22.415 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [ReadBody]
+2024-02-24 18:06:22.415 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [RemoteAddr]
+2024-02-24 18:06:22.415 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2024-02-24 18:06:22.415 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Weight]
+2024-02-24 18:06:22.415 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2024-02-24 18:06:22.926 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of e3f58c49-de79-4800-b1b5-86f9dad8cdd2
+2024-02-24 18:06:22.927 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-24 18:06:22.928 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-24 18:06:22.928 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-24 18:06:22.928 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-24 18:06:22.929 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-24 18:06:23.053 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1708769183027_192.168.0.105_52705
+2024-02-24 18:06:23.053 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-24 18:06:23.053 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$340/943666520
+2024-02-24 18:06:23.053 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Notify connected event to listeners.
+2024-02-24 18:06:23.334 INFO  org.springframework.boot.web.embedded.netty.NettyWebServer - Netty started on port 63010
+2024-02-24 18:06:23.682 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Receive server push request, request = NotifySubscriberRequest, requestId = 137
+2024-02-24 18:06:23.684 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Ack server push request, request = NotifySubscriberRequest, requestId = 137
+2024-02-24 18:06:23.882 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project gateway-service 192.168.0.105:63010 register finished
+2024-02-24 18:06:23.897 INFO  com.xc.gateway.GatewayApplication - Started GatewayApplication in 6.298 seconds (JVM running for 7.142)
+2024-02-24 18:06:23.901 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=gateway-service, group=xuecheng-plus-project
+2024-02-24 18:06:23.902 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=gateway-service.yaml, group=xuecheng-plus-project
+2024-02-24 18:06:23.904 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-24 18:06:23.904 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=gateway-service-dev.yaml, group=xuecheng-plus-project
+2024-02-24 18:06:24.468 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Receive server push request, request = NotifySubscriberRequest, requestId = 138
+2024-02-24 18:06:24.470 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Ack server push request, request = NotifySubscriberRequest, requestId = 138
+2024-02-24 18:07:00.939 INFO  com.xc.content.ContentApplication - The following 1 profile is active: "dev"
+2024-02-24 18:07:01.836 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=61a1d9ae-db0e-3684-bca1-5210e832a766
+2024-02-24 18:07:02.408 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8070 (http)
+2024-02-24 18:07:02.415 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-24 18:07:02.416 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-24 18:07:02.548 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-24 18:07:02.548 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1585 ms
+2024-02-24 18:07:05.221 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 3b50ccbb-c3e8-433e-8ec2-1962e4ba4649
+2024-02-24 18:07:05.221 INFO  com.alibaba.nacos.common.remote.client - [3b50ccbb-c3e8-433e-8ec2-1962e4ba4649] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-24 18:07:05.222 INFO  com.alibaba.nacos.common.remote.client - [3b50ccbb-c3e8-433e-8ec2-1962e4ba4649] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-24 18:07:05.222 INFO  com.alibaba.nacos.common.remote.client - [3b50ccbb-c3e8-433e-8ec2-1962e4ba4649] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-24 18:07:05.223 INFO  com.alibaba.nacos.common.remote.client - [3b50ccbb-c3e8-433e-8ec2-1962e4ba4649] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-24 18:07:05.223 INFO  com.alibaba.nacos.common.remote.client - [3b50ccbb-c3e8-433e-8ec2-1962e4ba4649] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-24 18:07:05.349 INFO  com.alibaba.nacos.common.remote.client - [3b50ccbb-c3e8-433e-8ec2-1962e4ba4649] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1708769225324_192.168.0.105_52780
+2024-02-24 18:07:05.349 INFO  com.alibaba.nacos.common.remote.client - [3b50ccbb-c3e8-433e-8ec2-1962e4ba4649] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-24 18:07:05.349 INFO  com.alibaba.nacos.common.remote.client - [3b50ccbb-c3e8-433e-8ec2-1962e4ba4649] Notify connected event to listeners.
+2024-02-24 18:07:05.349 INFO  com.alibaba.nacos.common.remote.client - [3b50ccbb-c3e8-433e-8ec2-1962e4ba4649] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$344/669200356
+2024-02-24 18:07:05.388 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8070 (http) with context path ''
+2024-02-24 18:07:05.400 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project content-service 192.168.0.105:8070 register finished
+2024-02-24 18:07:05.728 INFO  com.xc.content.ContentApplication - Started ContentApplication in 8.623 seconds (JVM running for 9.462)
+2024-02-24 18:07:05.733 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=content-service.yaml, group=xuecheng-plus-project
+2024-02-24 18:07:05.733 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=content-service, group=xuecheng-plus-project
+2024-02-24 18:07:05.735 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=content-service-dev.yaml, group=xuecheng-plus-project
+2024-02-24 18:07:05.737 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-24 18:07:05.903 INFO  com.alibaba.nacos.common.remote.client - [3b50ccbb-c3e8-433e-8ec2-1962e4ba4649] Receive server push request, request = NotifySubscriberRequest, requestId = 139
+2024-02-24 18:07:05.907 INFO  com.alibaba.nacos.common.remote.client - [3b50ccbb-c3e8-433e-8ec2-1962e4ba4649] Ack server push request, request = NotifySubscriberRequest, requestId = 139
+2024-02-24 18:07:17.812 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Receive server push request, request = NotifySubscriberRequest, requestId = 141
+2024-02-24 18:07:17.813 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Ack server push request, request = NotifySubscriberRequest, requestId = 141
+2024-02-24 18:30:20.841 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Receive server push request, request = NotifySubscriberRequest, requestId = 143
+2024-02-24 18:30:20.844 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Ack server push request, request = NotifySubscriberRequest, requestId = 143
+2024-02-24 18:30:30.438 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Receive server push request, request = NotifySubscriberRequest, requestId = 144
+2024-02-24 18:30:30.452 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Ack server push request, request = NotifySubscriberRequest, requestId = 144
+2024-02-24 18:31:20.111 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Receive server push request, request = NotifySubscriberRequest, requestId = 146
+2024-02-24 18:31:20.113 INFO  com.alibaba.nacos.common.remote.client - [e3f58c49-de79-4800-b1b5-86f9dad8cdd2] Ack server push request, request = NotifySubscriberRequest, requestId = 146
+2024-02-24 18:39:44.547 INFO  com.xc.content.ContentApplication - The following 1 profile is active: "dev"
+2024-02-24 18:39:45.398 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=61a1d9ae-db0e-3684-bca1-5210e832a766
+2024-02-24 18:39:46.111 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8070 (http)
+2024-02-24 18:39:46.119 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-24 18:39:46.119 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-24 18:39:46.286 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-24 18:39:46.287 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1723 ms
+2024-02-24 18:39:48.030 INFO  com.xc.gateway.GatewayApplication - The following 1 profile is active: "dev"
+2024-02-24 18:39:48.535 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=af9d16fa-2be2-3c48-b482-c90826c61577
+2024-02-24 18:39:48.570 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-24 18:39:48.571 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-24 18:39:48.572 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-24 18:39:49.314 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of e70e93e5-a6b9-4033-b88f-19809effa73f
+2024-02-24 18:39:49.314 INFO  com.alibaba.nacos.common.remote.client - [e70e93e5-a6b9-4033-b88f-19809effa73f] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-24 18:39:49.316 INFO  com.alibaba.nacos.common.remote.client - [e70e93e5-a6b9-4033-b88f-19809effa73f] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-24 18:39:49.316 INFO  com.alibaba.nacos.common.remote.client - [e70e93e5-a6b9-4033-b88f-19809effa73f] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-24 18:39:49.316 INFO  com.alibaba.nacos.common.remote.client - [e70e93e5-a6b9-4033-b88f-19809effa73f] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-24 18:39:49.317 INFO  com.alibaba.nacos.common.remote.client - [e70e93e5-a6b9-4033-b88f-19809effa73f] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-24 18:39:49.434 INFO  com.alibaba.nacos.common.remote.client - [e70e93e5-a6b9-4033-b88f-19809effa73f] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1708771189424_192.168.0.105_53730
+2024-02-24 18:39:49.434 INFO  com.alibaba.nacos.common.remote.client - [e70e93e5-a6b9-4033-b88f-19809effa73f] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-24 18:39:49.434 INFO  com.alibaba.nacos.common.remote.client - [e70e93e5-a6b9-4033-b88f-19809effa73f] Notify connected event to listeners.
+2024-02-24 18:39:49.434 INFO  com.alibaba.nacos.common.remote.client - [e70e93e5-a6b9-4033-b88f-19809effa73f] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$344/56510351
+2024-02-24 18:39:49.479 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8070 (http) with context path ''
+2024-02-24 18:39:49.491 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project content-service 192.168.0.105:8070 register finished
+2024-02-24 18:39:49.795 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [After]
+2024-02-24 18:39:49.795 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Before]
+2024-02-24 18:39:49.795 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Between]
+2024-02-24 18:39:49.795 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Cookie]
+2024-02-24 18:39:49.795 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Header]
+2024-02-24 18:39:49.795 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Host]
+2024-02-24 18:39:49.795 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Method]
+2024-02-24 18:39:49.795 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Path]
+2024-02-24 18:39:49.795 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Query]
+2024-02-24 18:39:49.795 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [ReadBody]
+2024-02-24 18:39:49.795 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [RemoteAddr]
+2024-02-24 18:39:49.795 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2024-02-24 18:39:49.795 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Weight]
+2024-02-24 18:39:49.795 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2024-02-24 18:39:49.864 INFO  com.xc.content.ContentApplication - Started ContentApplication in 9.807 seconds (JVM running for 10.617)
+2024-02-24 18:39:49.868 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=content-service.yaml, group=xuecheng-plus-project
+2024-02-24 18:39:49.869 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=content-service, group=xuecheng-plus-project
+2024-02-24 18:39:49.870 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=content-service-dev.yaml, group=xuecheng-plus-project
+2024-02-24 18:39:49.872 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-24 18:39:49.960 INFO  com.alibaba.nacos.common.remote.client - [e70e93e5-a6b9-4033-b88f-19809effa73f] Receive server push request, request = NotifySubscriberRequest, requestId = 147
+2024-02-24 18:39:49.964 INFO  com.alibaba.nacos.common.remote.client - [e70e93e5-a6b9-4033-b88f-19809effa73f] Ack server push request, request = NotifySubscriberRequest, requestId = 147
+2024-02-24 18:39:50.461 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 0e914d64-2e97-4148-98d3-141efec6c7c7
+2024-02-24 18:39:50.462 INFO  com.alibaba.nacos.common.remote.client - [0e914d64-2e97-4148-98d3-141efec6c7c7] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-24 18:39:50.464 INFO  com.alibaba.nacos.common.remote.client - [0e914d64-2e97-4148-98d3-141efec6c7c7] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-24 18:39:50.464 INFO  com.alibaba.nacos.common.remote.client - [0e914d64-2e97-4148-98d3-141efec6c7c7] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-24 18:39:50.464 INFO  com.alibaba.nacos.common.remote.client - [0e914d64-2e97-4148-98d3-141efec6c7c7] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-24 18:39:50.465 INFO  com.alibaba.nacos.common.remote.client - [0e914d64-2e97-4148-98d3-141efec6c7c7] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-24 18:39:50.582 INFO  com.alibaba.nacos.common.remote.client - [0e914d64-2e97-4148-98d3-141efec6c7c7] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1708771190576_192.168.0.105_53736
+2024-02-24 18:39:50.582 INFO  com.alibaba.nacos.common.remote.client - [0e914d64-2e97-4148-98d3-141efec6c7c7] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-24 18:39:50.582 INFO  com.alibaba.nacos.common.remote.client - [0e914d64-2e97-4148-98d3-141efec6c7c7] Notify connected event to listeners.
+2024-02-24 18:39:50.582 INFO  com.alibaba.nacos.common.remote.client - [0e914d64-2e97-4148-98d3-141efec6c7c7] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$340/669700766
+2024-02-24 18:39:50.782 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-24 18:39:51.055 INFO  org.springframework.boot.web.embedded.netty.NettyWebServer - Netty started on port 63010
+2024-02-24 18:39:51.178 INFO  com.alibaba.nacos.common.remote.client - [0e914d64-2e97-4148-98d3-141efec6c7c7] Receive server push request, request = NotifySubscriberRequest, requestId = 148
+2024-02-24 18:39:51.180 INFO  com.alibaba.nacos.common.remote.client - [0e914d64-2e97-4148-98d3-141efec6c7c7] Ack server push request, request = NotifySubscriberRequest, requestId = 148
+2024-02-24 18:39:51.379 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-24 18:39:51.674 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project gateway-service 192.168.0.105:63010 register finished
+2024-02-24 18:39:51.688 INFO  com.xc.gateway.GatewayApplication - Started GatewayApplication in 8.742 seconds (JVM running for 9.709)
+2024-02-24 18:39:51.693 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=gateway-service, group=xuecheng-plus-project
+2024-02-24 18:39:51.694 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=gateway-service.yaml, group=xuecheng-plus-project
+2024-02-24 18:39:51.695 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-24 18:39:51.696 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=gateway-service-dev.yaml, group=xuecheng-plus-project
+2024-02-24 18:39:51.713 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8075 (http)
+2024-02-24 18:39:51.718 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-24 18:39:51.718 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-24 18:39:51.839 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-24 18:39:51.839 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1045 ms
+2024-02-24 18:39:52.175 INFO  com.alibaba.nacos.common.remote.client - [0e914d64-2e97-4148-98d3-141efec6c7c7] Receive server push request, request = NotifySubscriberRequest, requestId = 149
+2024-02-24 18:39:52.181 INFO  com.alibaba.nacos.common.remote.client - [0e914d64-2e97-4148-98d3-141efec6c7c7] Ack server push request, request = NotifySubscriberRequest, requestId = 149
+2024-02-24 18:39:53.285 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2024-02-24 18:39:53.285 INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2024-02-24 18:39:53.298 INFO  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2024-02-24 18:42:23.225 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-24 18:42:23.757 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-24 18:42:24.056 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8075 (http)
+2024-02-24 18:42:24.063 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-24 18:42:24.063 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-24 18:42:24.189 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-24 18:42:24.189 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 954 ms
+2024-02-24 18:42:25.398 INFO  com.xc.media.config.XxlJobConfig - >>>>>>>>>>> xxl-job config init.
+2024-02-24 18:42:26.555 INFO  com.xxl.job.core.executor.XxlJobExecutor - >>>>>>>>>>> xxl-job register jobhandler success, name:videoJobHander, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@e162a35[class com.xc.media.jobhandler.VideoTask#videoJobHander]
+2024-02-24 18:42:26.635 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 8384efab-76cb-44ee-85a4-c3a4938a3120
+2024-02-24 18:42:26.635 INFO  com.alibaba.nacos.common.remote.client - [8384efab-76cb-44ee-85a4-c3a4938a3120] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-24 18:42:26.637 INFO  com.alibaba.nacos.common.remote.client - [8384efab-76cb-44ee-85a4-c3a4938a3120] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-24 18:42:26.637 INFO  com.alibaba.nacos.common.remote.client - [8384efab-76cb-44ee-85a4-c3a4938a3120] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-24 18:42:26.637 INFO  com.alibaba.nacos.common.remote.client - [8384efab-76cb-44ee-85a4-c3a4938a3120] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-24 18:42:26.637 INFO  com.alibaba.nacos.common.remote.client - [8384efab-76cb-44ee-85a4-c3a4938a3120] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-24 18:42:26.768 INFO  com.alibaba.nacos.common.remote.client - [8384efab-76cb-44ee-85a4-c3a4938a3120] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1708771346755_192.168.0.105_53890
+2024-02-24 18:42:26.768 INFO  com.alibaba.nacos.common.remote.client - [8384efab-76cb-44ee-85a4-c3a4938a3120] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-24 18:42:26.768 INFO  com.alibaba.nacos.common.remote.client - [8384efab-76cb-44ee-85a4-c3a4938a3120] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$382/810576909
+2024-02-24 18:42:26.768 INFO  com.alibaba.nacos.common.remote.client - [8384efab-76cb-44ee-85a4-c3a4938a3120] Notify connected event to listeners.
+2024-02-24 18:42:26.805 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8075 (http) with context path ''
+2024-02-24 18:42:26.815 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project media-service 192.168.0.105:8075 register finished
+2024-02-24 18:42:27.104 INFO  com.xc.media.MediaApplication - Started MediaApplication in 7.151 seconds (JVM running for 7.983)
+2024-02-24 18:42:27.108 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service.yaml, group=xuecheng-plus-project
+2024-02-24 18:42:27.109 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service, group=xuecheng-plus-project
+2024-02-24 18:42:27.110 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service-dev.yaml, group=xuecheng-plus-project
+2024-02-24 18:42:27.111 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-24 18:42:27.334 INFO  com.alibaba.nacos.common.remote.client - [8384efab-76cb-44ee-85a4-c3a4938a3120] Receive server push request, request = NotifySubscriberRequest, requestId = 150
+2024-02-24 18:42:27.339 INFO  com.alibaba.nacos.common.remote.client - [8384efab-76cb-44ee-85a4-c3a4938a3120] Ack server push request, request = NotifySubscriberRequest, requestId = 150
+2024-02-24 18:43:11.066 INFO  com.alibaba.nacos.common.remote.client - [7b27f2c3-14b9-4e5d-9ab7-4bcf50d296b8_config-0] Receive server push request, request = ConfigChangeNotifyRequest, requestId = 151
+2024-02-24 18:43:11.067 INFO  com.alibaba.nacos.common.remote.client - [7b27f2c3-14b9-4e5d-9ab7-4bcf50d296b8_config-0] Ack server push request, request = ConfigChangeNotifyRequest, requestId = 151
+2024-02-24 18:43:11.535 INFO  org.springframework.cloud.bootstrap.config.PropertySourceBootstrapConfiguration - Located property source: [BootstrapPropertySource {name='bootstrapProperties-media-service-dev.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-media-service.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-media-service,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-logging-dev.yaml,xuecheng-plus-common'}]
+2024-02-24 18:43:11.547 INFO  org.springframework.boot.SpringApplication - The following 1 profile is active: "dev"
+2024-02-24 18:43:11.553 INFO  org.springframework.boot.SpringApplication - Started application in 0.445 seconds (JVM running for 52.431)
+2024-02-24 18:43:11.584 INFO  org.springframework.cloud.endpoint.event.RefreshEventListener - Refresh keys changed: [xxl.job.executor.port]
+2024-02-24 18:43:25.429 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-24 18:43:25.942 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-24 18:43:26.254 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8075 (http)
+2024-02-24 18:43:26.260 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-24 18:43:26.260 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-24 18:43:26.393 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-24 18:43:26.393 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 953 ms
+2024-02-24 18:43:27.566 INFO  com.xc.media.config.XxlJobConfig - >>>>>>>>>>> xxl-job config init.
+2024-02-24 18:43:28.603 INFO  com.xxl.job.core.executor.XxlJobExecutor - >>>>>>>>>>> xxl-job register jobhandler success, name:videoJobHander, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@7fd751de[class com.xc.media.jobhandler.VideoTask#videoJobHander]
+2024-02-24 18:43:28.681 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 9f0666dd-2ec2-4744-84c8-8f2f97915d41
+2024-02-24 18:43:28.682 INFO  com.alibaba.nacos.common.remote.client - [9f0666dd-2ec2-4744-84c8-8f2f97915d41] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-24 18:43:28.683 INFO  com.alibaba.nacos.common.remote.client - [9f0666dd-2ec2-4744-84c8-8f2f97915d41] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-24 18:43:28.683 INFO  com.alibaba.nacos.common.remote.client - [9f0666dd-2ec2-4744-84c8-8f2f97915d41] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-24 18:43:28.683 INFO  com.alibaba.nacos.common.remote.client - [9f0666dd-2ec2-4744-84c8-8f2f97915d41] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-24 18:43:28.683 INFO  com.alibaba.nacos.common.remote.client - [9f0666dd-2ec2-4744-84c8-8f2f97915d41] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-24 18:43:28.816 INFO  com.alibaba.nacos.common.remote.client - [9f0666dd-2ec2-4744-84c8-8f2f97915d41] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1708771408800_192.168.0.105_54009
+2024-02-24 18:43:28.816 INFO  com.alibaba.nacos.common.remote.client - [9f0666dd-2ec2-4744-84c8-8f2f97915d41] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-24 18:43:28.816 INFO  com.alibaba.nacos.common.remote.client - [9f0666dd-2ec2-4744-84c8-8f2f97915d41] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$382/1445999733
+2024-02-24 18:43:28.816 INFO  com.alibaba.nacos.common.remote.client - [9f0666dd-2ec2-4744-84c8-8f2f97915d41] Notify connected event to listeners.
+2024-02-24 18:43:28.854 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8075 (http) with context path ''
+2024-02-24 18:43:28.863 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project media-service 192.168.0.105:8075 register finished
+2024-02-24 18:43:28.878 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server start success, nettype = class com.xxl.job.core.server.EmbedServer, port = 9999
+2024-02-24 18:43:29.143 INFO  com.xc.media.MediaApplication - Started MediaApplication in 6.788 seconds (JVM running for 7.654)
+2024-02-24 18:43:29.147 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service.yaml, group=xuecheng-plus-project
+2024-02-24 18:43:29.148 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service, group=xuecheng-plus-project
+2024-02-24 18:43:29.149 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service-dev.yaml, group=xuecheng-plus-project
+2024-02-24 18:43:29.150 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-24 18:43:29.344 INFO  com.alibaba.nacos.common.remote.client - [9f0666dd-2ec2-4744-84c8-8f2f97915d41] Receive server push request, request = NotifySubscriberRequest, requestId = 152
+2024-02-24 18:43:29.349 INFO  com.alibaba.nacos.common.remote.client - [9f0666dd-2ec2-4744-84c8-8f2f97915d41] Ack server push request, request = NotifySubscriberRequest, requestId = 152
+2024-02-24 20:37:46.515 INFO  com.alibaba.nacos.common.remote.client - [b7aaee12-7eaf-481c-a891-7397ac03f4aa_config-0] Receive server push request, request = ConfigChangeNotifyRequest, requestId = 153
+2024-02-24 20:37:46.516 INFO  com.alibaba.nacos.common.remote.client - [b7aaee12-7eaf-481c-a891-7397ac03f4aa_config-0] Ack server push request, request = ConfigChangeNotifyRequest, requestId = 153
+2024-02-24 20:37:47.023 INFO  org.springframework.cloud.bootstrap.config.PropertySourceBootstrapConfiguration - Located property source: [BootstrapPropertySource {name='bootstrapProperties-media-service-dev.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-media-service.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-media-service,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-logging-dev.yaml,xuecheng-plus-common'}]
+2024-02-24 20:37:47.039 INFO  org.springframework.boot.SpringApplication - The following 1 profile is active: "dev"
+2024-02-24 20:37:47.048 INFO  org.springframework.boot.SpringApplication - Started application in 0.46 seconds (JVM running for 6865.559)
+2024-02-24 20:37:47.083 INFO  org.springframework.cloud.endpoint.event.RefreshEventListener - Refresh keys changed: [minio.endpoint]
+2024-02-24 20:38:22.341 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-24 20:38:22.946 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-24 20:38:23.280 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8075 (http)
+2024-02-24 20:38:23.286 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-24 20:38:23.287 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-24 20:38:23.432 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-24 20:38:23.433 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1079 ms
+2024-02-24 20:38:23.543 INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2024-02-24 20:38:23.558 INFO  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2024-02-24 20:47:29.475 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-24 20:47:29.988 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-24 20:47:30.272 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8075 (http)
+2024-02-24 20:47:30.280 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-24 20:47:30.280 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-24 20:47:30.404 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-24 20:47:30.405 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 920 ms
+2024-02-24 20:47:30.513 INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2024-02-24 20:47:30.531 INFO  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2024-02-24 20:47:52.715 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-24 20:47:53.207 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-24 20:47:53.500 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8075 (http)
+2024-02-24 20:47:53.506 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-24 20:47:53.507 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-24 20:47:53.638 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-24 20:47:53.639 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 912 ms
+2024-02-24 20:47:54.819 INFO  com.xc.media.config.XxlJobConfig - >>>>>>>>>>> xxl-job config init.
+2024-02-24 20:47:55.883 INFO  com.xxl.job.core.executor.XxlJobExecutor - >>>>>>>>>>> xxl-job register jobhandler success, name:videoJobHander, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@7fd751de[class com.xc.media.jobhandler.VideoTask#videoJobHander]
+2024-02-24 20:47:55.962 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of f45a4793-6a46-48dc-b4c0-85d57e542711
+2024-02-24 20:47:55.963 INFO  com.alibaba.nacos.common.remote.client - [f45a4793-6a46-48dc-b4c0-85d57e542711] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-24 20:47:55.964 INFO  com.alibaba.nacos.common.remote.client - [f45a4793-6a46-48dc-b4c0-85d57e542711] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-24 20:47:55.964 INFO  com.alibaba.nacos.common.remote.client - [f45a4793-6a46-48dc-b4c0-85d57e542711] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-24 20:47:55.964 INFO  com.alibaba.nacos.common.remote.client - [f45a4793-6a46-48dc-b4c0-85d57e542711] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-24 20:47:55.964 INFO  com.alibaba.nacos.common.remote.client - [f45a4793-6a46-48dc-b4c0-85d57e542711] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-24 20:47:56.077 INFO  com.alibaba.nacos.common.remote.client - [f45a4793-6a46-48dc-b4c0-85d57e542711] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1708778876108_192.168.0.105_55026
+2024-02-24 20:47:56.077 INFO  com.alibaba.nacos.common.remote.client - [f45a4793-6a46-48dc-b4c0-85d57e542711] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-24 20:47:56.077 INFO  com.alibaba.nacos.common.remote.client - [f45a4793-6a46-48dc-b4c0-85d57e542711] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$382/1445999733
+2024-02-24 20:47:56.077 INFO  com.alibaba.nacos.common.remote.client - [f45a4793-6a46-48dc-b4c0-85d57e542711] Notify connected event to listeners.
+2024-02-24 20:47:56.117 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8075 (http) with context path ''
+2024-02-24 20:47:56.129 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project media-service 192.168.0.105:8075 register finished
+2024-02-24 20:47:56.153 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server start success, nettype = class com.xxl.job.core.server.EmbedServer, port = 9999
+2024-02-24 20:47:56.410 INFO  com.xc.media.MediaApplication - Started MediaApplication in 6.755 seconds (JVM running for 7.508)
+2024-02-24 20:47:56.414 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service.yaml, group=xuecheng-plus-project
+2024-02-24 20:47:56.415 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service, group=xuecheng-plus-project
+2024-02-24 20:47:56.416 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service-dev.yaml, group=xuecheng-plus-project
+2024-02-24 20:47:56.417 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-24 20:47:56.607 INFO  com.alibaba.nacos.common.remote.client - [f45a4793-6a46-48dc-b4c0-85d57e542711] Receive server push request, request = NotifySubscriberRequest, requestId = 154
+2024-02-24 20:47:56.611 INFO  com.alibaba.nacos.common.remote.client - [f45a4793-6a46-48dc-b4c0-85d57e542711] Ack server push request, request = NotifySubscriberRequest, requestId = 154
+2024-02-24 20:51:55.338 INFO  com.alibaba.nacos.common.remote.client - [2c1c645d-27fd-4df6-a355-0658886bbab2_config-0] Receive server push request, request = ConfigChangeNotifyRequest, requestId = 155
+2024-02-24 20:51:55.339 INFO  com.alibaba.nacos.common.remote.client - [2c1c645d-27fd-4df6-a355-0658886bbab2_config-0] Ack server push request, request = ConfigChangeNotifyRequest, requestId = 155
+2024-02-24 20:51:55.800 INFO  org.springframework.cloud.bootstrap.config.PropertySourceBootstrapConfiguration - Located property source: [BootstrapPropertySource {name='bootstrapProperties-media-service-dev.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-media-service.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-media-service,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-logging-dev.yaml,xuecheng-plus-common'}]
+2024-02-24 20:51:55.813 INFO  org.springframework.boot.SpringApplication - The following 1 profile is active: "dev"
+2024-02-24 20:51:55.820 INFO  org.springframework.boot.SpringApplication - Started application in 0.444 seconds (JVM running for 246.919)
+2024-02-24 20:51:55.855 INFO  org.springframework.cloud.endpoint.event.RefreshEventListener - Refresh keys changed: [xxl.job.executor.ip]
+2024-02-24 20:52:19.733 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-24 20:52:20.312 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-24 20:52:20.624 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8075 (http)
+2024-02-24 20:52:20.630 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-24 20:52:20.630 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-24 20:52:20.762 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-24 20:52:20.762 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1019 ms
+2024-02-24 20:52:22.106 INFO  com.xc.media.config.XxlJobConfig - >>>>>>>>>>> xxl-job config init.
+2024-02-24 20:52:23.196 INFO  com.xxl.job.core.executor.XxlJobExecutor - >>>>>>>>>>> xxl-job register jobhandler success, name:videoJobHander, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@7fd751de[class com.xc.media.jobhandler.VideoTask#videoJobHander]
+2024-02-24 20:52:23.275 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 698507a4-f68f-4db7-b342-6e5109976f51
+2024-02-24 20:52:23.276 INFO  com.alibaba.nacos.common.remote.client - [698507a4-f68f-4db7-b342-6e5109976f51] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-24 20:52:23.277 INFO  com.alibaba.nacos.common.remote.client - [698507a4-f68f-4db7-b342-6e5109976f51] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-24 20:52:23.277 INFO  com.alibaba.nacos.common.remote.client - [698507a4-f68f-4db7-b342-6e5109976f51] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-24 20:52:23.277 INFO  com.alibaba.nacos.common.remote.client - [698507a4-f68f-4db7-b342-6e5109976f51] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-24 20:52:23.278 INFO  com.alibaba.nacos.common.remote.client - [698507a4-f68f-4db7-b342-6e5109976f51] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-24 20:52:23.394 INFO  com.alibaba.nacos.common.remote.client - [698507a4-f68f-4db7-b342-6e5109976f51] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1708779143423_192.168.0.105_55232
+2024-02-24 20:52:23.394 INFO  com.alibaba.nacos.common.remote.client - [698507a4-f68f-4db7-b342-6e5109976f51] Notify connected event to listeners.
+2024-02-24 20:52:23.394 INFO  com.alibaba.nacos.common.remote.client - [698507a4-f68f-4db7-b342-6e5109976f51] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-24 20:52:23.394 INFO  com.alibaba.nacos.common.remote.client - [698507a4-f68f-4db7-b342-6e5109976f51] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$382/1445999733
+2024-02-24 20:52:23.435 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8075 (http) with context path ''
+2024-02-24 20:52:23.445 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project media-service 192.168.0.105:8075 register finished
+2024-02-24 20:52:23.475 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server start success, nettype = class com.xxl.job.core.server.EmbedServer, port = 9999
+2024-02-24 20:52:23.721 INFO  com.xc.media.MediaApplication - Started MediaApplication in 7.75 seconds (JVM running for 8.774)
+2024-02-24 20:52:23.725 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service.yaml, group=xuecheng-plus-project
+2024-02-24 20:52:23.726 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service, group=xuecheng-plus-project
+2024-02-24 20:52:23.727 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service-dev.yaml, group=xuecheng-plus-project
+2024-02-24 20:52:23.728 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-24 20:52:23.939 INFO  com.alibaba.nacos.common.remote.client - [698507a4-f68f-4db7-b342-6e5109976f51] Receive server push request, request = NotifySubscriberRequest, requestId = 156
+2024-02-24 20:52:23.943 INFO  com.alibaba.nacos.common.remote.client - [698507a4-f68f-4db7-b342-6e5109976f51] Ack server push request, request = NotifySubscriberRequest, requestId = 156
+2024-02-24 21:31:56.467 INFO  com.alibaba.nacos.common.remote.client - [e48b288e-ae8e-4a5e-b37c-617952555212_config-0] Receive server push request, request = ConfigChangeNotifyRequest, requestId = 157
+2024-02-24 21:31:56.467 INFO  com.alibaba.nacos.common.remote.client - [e48b288e-ae8e-4a5e-b37c-617952555212_config-0] Ack server push request, request = ConfigChangeNotifyRequest, requestId = 157
+2024-02-24 21:31:56.932 INFO  org.springframework.cloud.bootstrap.config.PropertySourceBootstrapConfiguration - Located property source: [BootstrapPropertySource {name='bootstrapProperties-media-service-dev.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-media-service.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-media-service,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-logging-dev.yaml,xuecheng-plus-common'}]
+2024-02-24 21:31:56.946 INFO  org.springframework.boot.SpringApplication - The following 1 profile is active: "dev"
+2024-02-24 21:31:56.953 INFO  org.springframework.boot.SpringApplication - Started application in 0.44 seconds (JVM running for 2382.006)
+2024-02-24 21:31:56.988 INFO  org.springframework.cloud.endpoint.event.RefreshEventListener - Refresh keys changed: [xxl.job.executor.ip]
+2024-02-24 21:32:06.989 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-24 21:32:07.523 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-24 21:32:07.816 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8075 (http)
+2024-02-24 21:32:07.821 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-24 21:32:07.822 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-24 21:32:07.943 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-24 21:32:07.944 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 945 ms
+2024-02-24 21:32:09.089 INFO  com.xc.media.config.XxlJobConfig - >>>>>>>>>>> xxl-job config init.
+2024-02-24 21:32:10.081 INFO  com.xxl.job.core.executor.XxlJobExecutor - >>>>>>>>>>> xxl-job register jobhandler success, name:videoJobHander, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@7fd751de[class com.xc.media.jobhandler.VideoTask#videoJobHander]
+2024-02-24 21:32:10.161 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of bf54fb0b-b5f4-4be2-9572-cc8d6bf0012b
+2024-02-24 21:32:10.162 INFO  com.alibaba.nacos.common.remote.client - [bf54fb0b-b5f4-4be2-9572-cc8d6bf0012b] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-24 21:32:10.163 INFO  com.alibaba.nacos.common.remote.client - [bf54fb0b-b5f4-4be2-9572-cc8d6bf0012b] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-24 21:32:10.163 INFO  com.alibaba.nacos.common.remote.client - [bf54fb0b-b5f4-4be2-9572-cc8d6bf0012b] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-24 21:32:10.163 INFO  com.alibaba.nacos.common.remote.client - [bf54fb0b-b5f4-4be2-9572-cc8d6bf0012b] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-24 21:32:10.164 INFO  com.alibaba.nacos.common.remote.client - [bf54fb0b-b5f4-4be2-9572-cc8d6bf0012b] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-24 21:32:10.282 INFO  com.alibaba.nacos.common.remote.client - [bf54fb0b-b5f4-4be2-9572-cc8d6bf0012b] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1708781530319_192.168.0.105_56141
+2024-02-24 21:32:10.282 INFO  com.alibaba.nacos.common.remote.client - [bf54fb0b-b5f4-4be2-9572-cc8d6bf0012b] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-24 21:32:10.282 INFO  com.alibaba.nacos.common.remote.client - [bf54fb0b-b5f4-4be2-9572-cc8d6bf0012b] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$382/1734343965
+2024-02-24 21:32:10.282 INFO  com.alibaba.nacos.common.remote.client - [bf54fb0b-b5f4-4be2-9572-cc8d6bf0012b] Notify connected event to listeners.
+2024-02-24 21:32:10.322 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8075 (http) with context path ''
+2024-02-24 21:32:10.336 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project media-service 192.168.0.105:8075 register finished
+2024-02-24 21:32:10.353 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server start success, nettype = class com.xxl.job.core.server.EmbedServer, port = 9999
+2024-02-24 21:32:10.611 INFO  com.xc.media.MediaApplication - Started MediaApplication in 6.745 seconds (JVM running for 7.518)
+2024-02-24 21:32:10.615 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service.yaml, group=xuecheng-plus-project
+2024-02-24 21:32:10.616 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service, group=xuecheng-plus-project
+2024-02-24 21:32:10.617 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service-dev.yaml, group=xuecheng-plus-project
+2024-02-24 21:32:10.619 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-24 21:32:10.878 INFO  com.alibaba.nacos.common.remote.client - [bf54fb0b-b5f4-4be2-9572-cc8d6bf0012b] Receive server push request, request = NotifySubscriberRequest, requestId = 158
+2024-02-24 21:32:10.882 INFO  com.alibaba.nacos.common.remote.client - [bf54fb0b-b5f4-4be2-9572-cc8d6bf0012b] Ack server push request, request = NotifySubscriberRequest, requestId = 158
+2024-02-24 22:26:45.054 INFO  com.alibaba.nacos.common.remote.client - [21aa25bd-291f-42dd-ac34-14d9f0984ae4_config-0] Receive server push request, request = ConfigChangeNotifyRequest, requestId = 159
+2024-02-24 22:26:45.056 INFO  com.alibaba.nacos.common.remote.client - [21aa25bd-291f-42dd-ac34-14d9f0984ae4_config-0] Ack server push request, request = ConfigChangeNotifyRequest, requestId = 159
+2024-02-24 22:26:45.595 INFO  org.springframework.cloud.bootstrap.config.PropertySourceBootstrapConfiguration - Located property source: [BootstrapPropertySource {name='bootstrapProperties-media-service-dev.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-media-service.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-media-service,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-logging-dev.yaml,xuecheng-plus-common'}]
+2024-02-24 22:26:45.612 INFO  org.springframework.boot.SpringApplication - The following 1 profile is active: "dev"
+2024-02-24 22:26:45.622 INFO  org.springframework.boot.SpringApplication - Started application in 0.51 seconds (JVM running for 3282.528)
+2024-02-24 22:26:45.671 INFO  org.springframework.cloud.endpoint.event.RefreshEventListener - Refresh keys changed: [xxl.job.admin.addresses]
+2024-02-24 22:27:03.129 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-24 22:27:03.675 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-24 22:27:03.973 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8075 (http)
+2024-02-24 22:27:03.978 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-24 22:27:03.979 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-24 22:27:04.108 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-24 22:27:04.108 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 970 ms
+2024-02-24 22:27:05.349 INFO  com.xc.media.config.XxlJobConfig - >>>>>>>>>>> xxl-job config init.
+2024-02-24 22:27:06.405 INFO  com.xxl.job.core.executor.XxlJobExecutor - >>>>>>>>>>> xxl-job register jobhandler success, name:videoJobHander, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@7fd751de[class com.xc.media.jobhandler.VideoTask#videoJobHander]
+2024-02-24 22:27:06.486 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of b93fc778-004e-46d7-b8a4-51b94e3da9c0
+2024-02-24 22:27:06.487 INFO  com.alibaba.nacos.common.remote.client - [b93fc778-004e-46d7-b8a4-51b94e3da9c0] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-24 22:27:06.488 INFO  com.alibaba.nacos.common.remote.client - [b93fc778-004e-46d7-b8a4-51b94e3da9c0] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-24 22:27:06.488 INFO  com.alibaba.nacos.common.remote.client - [b93fc778-004e-46d7-b8a4-51b94e3da9c0] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-24 22:27:06.488 INFO  com.alibaba.nacos.common.remote.client - [b93fc778-004e-46d7-b8a4-51b94e3da9c0] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-24 22:27:06.488 INFO  com.alibaba.nacos.common.remote.client - [b93fc778-004e-46d7-b8a4-51b94e3da9c0] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-24 22:27:06.662 INFO  com.alibaba.nacos.common.remote.client - [b93fc778-004e-46d7-b8a4-51b94e3da9c0] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1708784826720_192.168.0.105_57145
+2024-02-24 22:27:06.662 INFO  com.alibaba.nacos.common.remote.client - [b93fc778-004e-46d7-b8a4-51b94e3da9c0] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-24 22:27:06.662 INFO  com.alibaba.nacos.common.remote.client - [b93fc778-004e-46d7-b8a4-51b94e3da9c0] Notify connected event to listeners.
+2024-02-24 22:27:06.662 INFO  com.alibaba.nacos.common.remote.client - [b93fc778-004e-46d7-b8a4-51b94e3da9c0] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$382/1734343965
+2024-02-24 22:27:06.682 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server start success, nettype = class com.xxl.job.core.server.EmbedServer, port = 9999
+2024-02-24 22:27:06.706 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry fail, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9999/'}, registryResult:ReturnT [code=500, msg=The access token is wrong., content=null]
+2024-02-24 22:27:06.711 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8075 (http) with context path ''
+2024-02-24 22:27:06.728 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project media-service 192.168.0.105:8075 register finished
+2024-02-24 22:27:07.004 INFO  com.xc.media.MediaApplication - Started MediaApplication in 7.656 seconds (JVM running for 8.656)
+2024-02-24 22:27:07.008 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service.yaml, group=xuecheng-plus-project
+2024-02-24 22:27:07.008 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service, group=xuecheng-plus-project
+2024-02-24 22:27:07.010 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service-dev.yaml, group=xuecheng-plus-project
+2024-02-24 22:27:07.011 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-24 22:27:07.277 INFO  com.alibaba.nacos.common.remote.client - [b93fc778-004e-46d7-b8a4-51b94e3da9c0] Receive server push request, request = NotifySubscriberRequest, requestId = 160
+2024-02-24 22:27:07.282 INFO  com.alibaba.nacos.common.remote.client - [b93fc778-004e-46d7-b8a4-51b94e3da9c0] Ack server push request, request = NotifySubscriberRequest, requestId = 160
+2024-02-24 22:27:36.714 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry fail, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9999/'}, registryResult:ReturnT [code=500, msg=The access token is wrong., content=null]
+2024-02-24 22:28:06.727 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry fail, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9999/'}, registryResult:ReturnT [code=500, msg=The access token is wrong., content=null]
+2024-02-24 22:28:36.736 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry fail, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9999/'}, registryResult:ReturnT [code=500, msg=The access token is wrong., content=null]
+2024-02-24 22:29:06.740 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry fail, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9999/'}, registryResult:ReturnT [code=500, msg=The access token is wrong., content=null]
+2024-02-24 22:29:36.747 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry fail, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9999/'}, registryResult:ReturnT [code=500, msg=The access token is wrong., content=null]
+2024-02-24 22:30:06.478 INFO  com.alibaba.nacos.common.remote.client - [9ba80a97-b458-44df-87e5-f6f55cd2dcd6_config-0] Receive server push request, request = ConfigChangeNotifyRequest, requestId = 161
+2024-02-24 22:30:06.480 INFO  com.alibaba.nacos.common.remote.client - [9ba80a97-b458-44df-87e5-f6f55cd2dcd6_config-0] Ack server push request, request = ConfigChangeNotifyRequest, requestId = 161
+2024-02-24 22:30:06.753 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry fail, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9999/'}, registryResult:ReturnT [code=500, msg=The access token is wrong., content=null]
+2024-02-24 22:30:06.976 INFO  org.springframework.cloud.bootstrap.config.PropertySourceBootstrapConfiguration - Located property source: [BootstrapPropertySource {name='bootstrapProperties-media-service-dev.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-media-service.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-media-service,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-logging-dev.yaml,xuecheng-plus-common'}]
+2024-02-24 22:30:06.989 INFO  org.springframework.boot.SpringApplication - The following 1 profile is active: "dev"
+2024-02-24 22:30:06.996 INFO  org.springframework.boot.SpringApplication - Started application in 0.468 seconds (JVM running for 188.649)
+2024-02-24 22:30:07.070 INFO  org.springframework.cloud.endpoint.event.RefreshEventListener - Refresh keys changed: [xxl.job.accessToken]
+2024-02-24 22:30:17.126 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-24 22:30:17.638 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-24 22:30:17.920 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8075 (http)
+2024-02-24 22:30:17.926 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-24 22:30:17.926 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-24 22:30:18.049 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-24 22:30:18.050 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 913 ms
+2024-02-24 22:30:19.208 INFO  com.xc.media.config.XxlJobConfig - >>>>>>>>>>> xxl-job config init.
+2024-02-24 22:30:20.266 INFO  com.xxl.job.core.executor.XxlJobExecutor - >>>>>>>>>>> xxl-job register jobhandler success, name:videoJobHander, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@7fd751de[class com.xc.media.jobhandler.VideoTask#videoJobHander]
+2024-02-24 22:30:20.343 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 3a737e8a-6fe0-4dae-8c12-cef6720770a4
+2024-02-24 22:30:20.343 INFO  com.alibaba.nacos.common.remote.client - [3a737e8a-6fe0-4dae-8c12-cef6720770a4] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-24 22:30:20.344 INFO  com.alibaba.nacos.common.remote.client - [3a737e8a-6fe0-4dae-8c12-cef6720770a4] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-24 22:30:20.344 INFO  com.alibaba.nacos.common.remote.client - [3a737e8a-6fe0-4dae-8c12-cef6720770a4] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-24 22:30:20.344 INFO  com.alibaba.nacos.common.remote.client - [3a737e8a-6fe0-4dae-8c12-cef6720770a4] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-24 22:30:20.345 INFO  com.alibaba.nacos.common.remote.client - [3a737e8a-6fe0-4dae-8c12-cef6720770a4] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-24 22:30:20.465 INFO  com.alibaba.nacos.common.remote.client - [3a737e8a-6fe0-4dae-8c12-cef6720770a4] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1708785020515_192.168.0.105_57295
+2024-02-24 22:30:20.465 INFO  com.alibaba.nacos.common.remote.client - [3a737e8a-6fe0-4dae-8c12-cef6720770a4] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-24 22:30:20.465 INFO  com.alibaba.nacos.common.remote.client - [3a737e8a-6fe0-4dae-8c12-cef6720770a4] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$382/1734343965
+2024-02-24 22:30:20.465 INFO  com.alibaba.nacos.common.remote.client - [3a737e8a-6fe0-4dae-8c12-cef6720770a4] Notify connected event to listeners.
+2024-02-24 22:30:20.503 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8075 (http) with context path ''
+2024-02-24 22:30:20.512 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project media-service 192.168.0.105:8075 register finished
+2024-02-24 22:30:20.545 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server start success, nettype = class com.xxl.job.core.server.EmbedServer, port = 9999
+2024-02-24 22:30:20.565 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry fail, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9999/'}, registryResult:ReturnT [code=500, msg=The access token is wrong., content=null]
+2024-02-24 22:30:20.785 INFO  com.xc.media.MediaApplication - Started MediaApplication in 6.731 seconds (JVM running for 7.483)
+2024-02-24 22:30:20.789 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service.yaml, group=xuecheng-plus-project
+2024-02-24 22:30:20.789 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service, group=xuecheng-plus-project
+2024-02-24 22:30:20.791 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service-dev.yaml, group=xuecheng-plus-project
+2024-02-24 22:30:20.793 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-24 22:30:21.077 INFO  com.alibaba.nacos.common.remote.client - [3a737e8a-6fe0-4dae-8c12-cef6720770a4] Receive server push request, request = NotifySubscriberRequest, requestId = 162
+2024-02-24 22:30:21.081 INFO  com.alibaba.nacos.common.remote.client - [3a737e8a-6fe0-4dae-8c12-cef6720770a4] Ack server push request, request = NotifySubscriberRequest, requestId = 162
+2024-02-24 22:30:50.574 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry fail, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9999/'}, registryResult:ReturnT [code=500, msg=The access token is wrong., content=null]
+2024-02-24 22:31:20.592 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry fail, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9999/'}, registryResult:ReturnT [code=500, msg=The access token is wrong., content=null]
+2024-02-24 22:31:50.600 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry fail, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9999/'}, registryResult:ReturnT [code=500, msg=The access token is wrong., content=null]
+2024-02-24 22:32:20.614 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry fail, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9999/'}, registryResult:ReturnT [code=500, msg=The access token is wrong., content=null]
+2024-02-24 22:32:50.629 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry fail, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9999/'}, registryResult:ReturnT [code=500, msg=The access token is wrong., content=null]
+2024-02-24 22:33:03.432 INFO  com.alibaba.nacos.common.remote.client - [5cbd616e-b430-44e2-aec7-1255699dd5f0_config-0] Receive server push request, request = ConfigChangeNotifyRequest, requestId = 163
+2024-02-24 22:33:03.433 INFO  com.alibaba.nacos.common.remote.client - [5cbd616e-b430-44e2-aec7-1255699dd5f0_config-0] Ack server push request, request = ConfigChangeNotifyRequest, requestId = 163
+2024-02-24 22:33:03.872 INFO  org.springframework.cloud.bootstrap.config.PropertySourceBootstrapConfiguration - Located property source: [BootstrapPropertySource {name='bootstrapProperties-media-service-dev.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-media-service.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-media-service,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-logging-dev.yaml,xuecheng-plus-common'}]
+2024-02-24 22:33:03.885 INFO  org.springframework.boot.SpringApplication - The following 1 profile is active: "dev"
+2024-02-24 22:33:03.891 INFO  org.springframework.boot.SpringApplication - Started application in 0.423 seconds (JVM running for 170.588)
+2024-02-24 22:33:03.920 INFO  org.springframework.cloud.endpoint.event.RefreshEventListener - Refresh keys changed: [xxl.job.accessToken]
+2024-02-24 22:33:14.661 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-24 22:33:15.187 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-24 22:33:15.493 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8075 (http)
+2024-02-24 22:33:15.499 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-24 22:33:15.499 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-24 22:33:15.624 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-24 22:33:15.624 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 953 ms
+2024-02-24 22:33:16.780 INFO  com.xc.media.config.XxlJobConfig - >>>>>>>>>>> xxl-job config init.
+2024-02-24 22:33:17.819 INFO  com.xxl.job.core.executor.XxlJobExecutor - >>>>>>>>>>> xxl-job register jobhandler success, name:videoJobHander, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@7fd751de[class com.xc.media.jobhandler.VideoTask#videoJobHander]
+2024-02-24 22:33:17.896 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 4cce0242-f0df-41bc-aac5-21a160624238
+2024-02-24 22:33:17.896 INFO  com.alibaba.nacos.common.remote.client - [4cce0242-f0df-41bc-aac5-21a160624238] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-24 22:33:17.897 INFO  com.alibaba.nacos.common.remote.client - [4cce0242-f0df-41bc-aac5-21a160624238] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-24 22:33:17.897 INFO  com.alibaba.nacos.common.remote.client - [4cce0242-f0df-41bc-aac5-21a160624238] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-24 22:33:17.897 INFO  com.alibaba.nacos.common.remote.client - [4cce0242-f0df-41bc-aac5-21a160624238] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-24 22:33:17.898 INFO  com.alibaba.nacos.common.remote.client - [4cce0242-f0df-41bc-aac5-21a160624238] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-24 22:33:18.023 INFO  com.alibaba.nacos.common.remote.client - [4cce0242-f0df-41bc-aac5-21a160624238] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1708785198072_192.168.0.105_57489
+2024-02-24 22:33:18.023 INFO  com.alibaba.nacos.common.remote.client - [4cce0242-f0df-41bc-aac5-21a160624238] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-24 22:33:18.023 INFO  com.alibaba.nacos.common.remote.client - [4cce0242-f0df-41bc-aac5-21a160624238] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$382/1445999733
+2024-02-24 22:33:18.023 INFO  com.alibaba.nacos.common.remote.client - [4cce0242-f0df-41bc-aac5-21a160624238] Notify connected event to listeners.
+2024-02-24 22:33:18.067 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8075 (http) with context path ''
+2024-02-24 22:33:18.075 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project media-service 192.168.0.105:8075 register finished
+2024-02-24 22:33:18.095 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server start success, nettype = class com.xxl.job.core.server.EmbedServer, port = 9999
+2024-02-24 22:33:18.345 INFO  com.xc.media.MediaApplication - Started MediaApplication in 6.783 seconds (JVM running for 7.528)
+2024-02-24 22:33:18.349 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service.yaml, group=xuecheng-plus-project
+2024-02-24 22:33:18.349 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service, group=xuecheng-plus-project
+2024-02-24 22:33:18.351 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service-dev.yaml, group=xuecheng-plus-project
+2024-02-24 22:33:18.351 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-24 22:33:18.595 INFO  com.alibaba.nacos.common.remote.client - [4cce0242-f0df-41bc-aac5-21a160624238] Receive server push request, request = NotifySubscriberRequest, requestId = 164
+2024-02-24 22:33:18.600 INFO  com.alibaba.nacos.common.remote.client - [4cce0242-f0df-41bc-aac5-21a160624238] Ack server push request, request = NotifySubscriberRequest, requestId = 164
+2024-02-24 22:33:44.738 INFO  com.xxl.job.core.executor.XxlJobExecutor - >>>>>>>>>>> xxl-job regist JobThread success, jobId:2, handler:com.xxl.job.core.handler.impl.MethodJobHandler@7fd751de[class com.xc.media.jobhandler.VideoTask#videoJobHander]
+2024-02-24 22:33:44.800 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2024-02-24 22:35:33.337 INFO  com.xxl.job.core.thread.JobThread - >>>>>>>>>>> xxl-job JobThread stoped, hashCode:Thread[xxl-job, JobThread-2-1708785224738,10,main]
+2024-02-24 22:45:09.033 INFO  com.xxl.job.core.executor.XxlJobExecutor - >>>>>>>>>>> xxl-job regist JobThread success, jobId:2, handler:com.xxl.job.core.handler.impl.MethodJobHandler@7fd751de[class com.xc.media.jobhandler.VideoTask#videoJobHander]

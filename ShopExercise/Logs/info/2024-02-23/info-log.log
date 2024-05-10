@@ -1,0 +1,195 @@
+2024-02-23 14:13:43.677 INFO  com.xc.gateway.GatewayApplication - The following 1 profile is active: "dev"
+2024-02-23 14:13:44.046 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=af9d16fa-2be2-3c48-b482-c90826c61577
+2024-02-23 14:13:44.079 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-23 14:13:44.080 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-23 14:13:44.081 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-23 14:13:44.997 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [After]
+2024-02-23 14:13:44.997 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Before]
+2024-02-23 14:13:44.997 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Between]
+2024-02-23 14:13:44.997 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Cookie]
+2024-02-23 14:13:44.997 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Header]
+2024-02-23 14:13:44.997 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Host]
+2024-02-23 14:13:44.997 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Method]
+2024-02-23 14:13:44.997 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Path]
+2024-02-23 14:13:44.997 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Query]
+2024-02-23 14:13:44.997 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [ReadBody]
+2024-02-23 14:13:44.997 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [RemoteAddr]
+2024-02-23 14:13:44.997 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2024-02-23 14:13:44.997 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Weight]
+2024-02-23 14:13:44.997 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2024-02-23 14:13:45.463 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of dbfb7636-7f81-4e9e-b784-1d3b98b2dae7
+2024-02-23 14:13:45.463 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-23 14:13:45.464 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-23 14:13:45.465 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-23 14:13:45.465 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-23 14:13:45.465 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-23 14:13:45.579 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1708668825095_192.168.0.105_62294
+2024-02-23 14:13:45.579 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-23 14:13:45.579 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$340/943666520
+2024-02-23 14:13:45.579 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Notify connected event to listeners.
+2024-02-23 14:13:45.840 INFO  org.springframework.boot.web.embedded.netty.NettyWebServer - Netty started on port 63010
+2024-02-23 14:13:46.191 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 3
+2024-02-23 14:13:46.193 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 3
+2024-02-23 14:13:46.365 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project gateway-service 192.168.0.105:63010 register finished
+2024-02-23 14:13:46.379 INFO  com.xc.gateway.GatewayApplication - Started GatewayApplication in 5.682 seconds (JVM running for 6.437)
+2024-02-23 14:13:46.383 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=gateway-service, group=xuecheng-plus-project
+2024-02-23 14:13:46.384 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=gateway-service.yaml, group=xuecheng-plus-project
+2024-02-23 14:13:46.385 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-23 14:13:46.386 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=gateway-service-dev.yaml, group=xuecheng-plus-project
+2024-02-23 14:13:46.901 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 4
+2024-02-23 14:13:46.902 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 4
+2024-02-23 14:15:05.829 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 5
+2024-02-23 14:15:05.829 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 5
+2024-02-23 14:23:56.146 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 6
+2024-02-23 14:23:56.149 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 6
+2024-02-23 14:24:06.381 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 7
+2024-02-23 14:24:06.383 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 7
+2024-02-23 14:24:50.821 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 11
+2024-02-23 14:24:50.823 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 11
+2024-02-23 14:25:02.100 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 13
+2024-02-23 14:25:02.102 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 13
+2024-02-23 14:25:33.845 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 16
+2024-02-23 14:25:33.846 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 16
+2024-02-23 14:28:17.915 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 19
+2024-02-23 14:28:17.916 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 19
+2024-02-23 14:42:44.108 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 21
+2024-02-23 14:42:44.110 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 21
+2024-02-23 14:42:57.075 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 22
+2024-02-23 14:42:57.076 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 22
+2024-02-23 14:56:46.179 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 25
+2024-02-23 14:56:46.181 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 25
+2024-02-23 14:56:56.400 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 27
+2024-02-23 14:56:56.402 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 27
+2024-02-23 15:02:46.871 INFO  com.xc.content.ContentApplication - The following 1 profile is active: "dev"
+2024-02-23 15:02:47.360 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=61a1d9ae-db0e-3684-bca1-5210e832a766
+2024-02-23 15:02:47.658 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8070 (http)
+2024-02-23 15:02:47.664 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-23 15:02:47.664 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-23 15:02:47.777 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-23 15:02:47.778 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 895 ms
+2024-02-23 15:02:49.552 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 72018093-591a-4876-9c50-1aff17d56218
+2024-02-23 15:02:49.553 INFO  com.alibaba.nacos.common.remote.client - [72018093-591a-4876-9c50-1aff17d56218] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-23 15:02:49.555 INFO  com.alibaba.nacos.common.remote.client - [72018093-591a-4876-9c50-1aff17d56218] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-23 15:02:49.555 INFO  com.alibaba.nacos.common.remote.client - [72018093-591a-4876-9c50-1aff17d56218] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-23 15:02:49.555 INFO  com.alibaba.nacos.common.remote.client - [72018093-591a-4876-9c50-1aff17d56218] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-23 15:02:49.555 INFO  com.alibaba.nacos.common.remote.client - [72018093-591a-4876-9c50-1aff17d56218] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-23 15:02:49.673 INFO  com.alibaba.nacos.common.remote.client - [72018093-591a-4876-9c50-1aff17d56218] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1708671769203_192.168.0.105_63599
+2024-02-23 15:02:49.673 INFO  com.alibaba.nacos.common.remote.client - [72018093-591a-4876-9c50-1aff17d56218] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-23 15:02:49.673 INFO  com.alibaba.nacos.common.remote.client - [72018093-591a-4876-9c50-1aff17d56218] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$344/669200356
+2024-02-23 15:02:49.673 INFO  com.alibaba.nacos.common.remote.client - [72018093-591a-4876-9c50-1aff17d56218] Notify connected event to listeners.
+2024-02-23 15:02:49.718 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8070 (http) with context path ''
+2024-02-23 15:02:49.747 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project content-service 192.168.0.105:8070 register finished
+2024-02-23 15:02:50.029 INFO  com.xc.content.ContentApplication - Started ContentApplication in 6.289 seconds (JVM running for 7.089)
+2024-02-23 15:02:50.032 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=content-service.yaml, group=xuecheng-plus-project
+2024-02-23 15:02:50.033 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=content-service, group=xuecheng-plus-project
+2024-02-23 15:02:50.034 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=content-service-dev.yaml, group=xuecheng-plus-project
+2024-02-23 15:02:50.035 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-23 15:02:50.248 INFO  com.alibaba.nacos.common.remote.client - [72018093-591a-4876-9c50-1aff17d56218] Receive server push request, request = NotifySubscriberRequest, requestId = 29
+2024-02-23 15:02:50.254 INFO  com.alibaba.nacos.common.remote.client - [72018093-591a-4876-9c50-1aff17d56218] Ack server push request, request = NotifySubscriberRequest, requestId = 29
+2024-02-23 15:03:26.611 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-02-23 15:03:26.611 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-02-23 15:03:26.612 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2024-02-23 15:03:26.617 INFO  com.xc.base.common.LoginFilter - 拦截到请求: /course/list
+2024-02-23 15:03:26.731 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2024-02-23 15:03:27.156 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 30
+2024-02-23 15:03:27.156 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 30
+2024-02-23 15:03:36.582 INFO  com.xc.base.common.LoginFilter - 拦截到请求: /course/list
+2024-02-23 15:03:44.397 INFO  com.alibaba.nacos.common.remote.client - [53c0abbb-e414-4cfd-8438-9453b48231a7_config-0] Receive server push request, request = ConfigChangeNotifyRequest, requestId = 31
+2024-02-23 15:03:44.398 INFO  com.alibaba.nacos.common.remote.client - [53c0abbb-e414-4cfd-8438-9453b48231a7_config-0] Ack server push request, request = ConfigChangeNotifyRequest, requestId = 31
+2024-02-23 15:03:44.900 INFO  org.springframework.cloud.bootstrap.config.PropertySourceBootstrapConfiguration - Located property source: [BootstrapPropertySource {name='bootstrapProperties-content-service-dev.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-content-service.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-content-service,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-logging-dev.yaml,xuecheng-plus-common'}]
+2024-02-23 15:03:44.913 INFO  org.springframework.boot.SpringApplication - The following 1 profile is active: "dev"
+2024-02-23 15:03:44.919 INFO  org.springframework.boot.SpringApplication - Started application in 0.483 seconds (JVM running for 61.979)
+2024-02-23 15:03:44.947 INFO  org.springframework.cloud.endpoint.event.RefreshEventListener - Refresh keys changed: [spring.datasource.url]
+2024-02-23 15:03:51.576 INFO  com.xc.base.common.LoginFilter - 拦截到请求: /course/list
+2024-02-23 15:03:54.954 INFO  com.xc.base.common.LoginFilter - 拦截到请求: /course/list
+2024-02-23 15:04:01.651 INFO  com.xc.base.common.LoginFilter - 拦截到请求: /course/list
+2024-02-23 15:04:12.169 INFO  com.alibaba.nacos.common.remote.client - [53c0abbb-e414-4cfd-8438-9453b48231a7_config-0] Receive server push request, request = ConfigChangeNotifyRequest, requestId = 32
+2024-02-23 15:04:12.170 INFO  com.alibaba.nacos.common.remote.client - [53c0abbb-e414-4cfd-8438-9453b48231a7_config-0] Ack server push request, request = ConfigChangeNotifyRequest, requestId = 32
+2024-02-23 15:04:12.602 INFO  org.springframework.cloud.bootstrap.config.PropertySourceBootstrapConfiguration - Located property source: [BootstrapPropertySource {name='bootstrapProperties-content-service-dev.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-content-service.yaml,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-content-service,xuecheng-plus-project'}, BootstrapPropertySource {name='bootstrapProperties-logging-dev.yaml,xuecheng-plus-common'}]
+2024-02-23 15:04:12.612 INFO  org.springframework.boot.SpringApplication - The following 1 profile is active: "dev"
+2024-02-23 15:04:12.618 INFO  org.springframework.boot.SpringApplication - Started application in 0.424 seconds (JVM running for 89.678)
+2024-02-23 15:04:12.640 INFO  org.springframework.cloud.endpoint.event.RefreshEventListener - Refresh keys changed: [spring.datasource.url]
+2024-02-23 15:12:38.669 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 36
+2024-02-23 15:12:38.670 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 36
+2024-02-23 15:12:49.488 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 38
+2024-02-23 15:12:49.490 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 38
+2024-02-23 15:13:36.763 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 40
+2024-02-23 15:13:36.765 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 40
+2024-02-23 15:13:53.421 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 42
+2024-02-23 15:13:53.423 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 42
+2024-02-23 15:14:38.573 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 44
+2024-02-23 15:14:38.575 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 44
+2024-02-23 15:14:49.881 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 45
+2024-02-23 15:14:49.883 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 45
+2024-02-23 16:13:38.166 INFO  com.alibaba.nacos.common.remote.client - [53c0abbb-e414-4cfd-8438-9453b48231a7_config-0] Server healthy check fail, currentConnection = 1708671766048_192.168.0.105_63598
+2024-02-23 16:13:38.169 INFO  com.alibaba.nacos.common.remote.client - [53c0abbb-e414-4cfd-8438-9453b48231a7_config-0] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-23 16:13:38.468 INFO  com.alibaba.nacos.common.remote.client - [53c0abbb-e414-4cfd-8438-9453b48231a7_config-0] Success to connect a server [192.168.0.102:8848], connectionId = 1708676018014_192.168.0.105_49918
+2024-02-23 16:13:38.468 INFO  com.alibaba.nacos.common.remote.client - [53c0abbb-e414-4cfd-8438-9453b48231a7_config-0] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1708671766048_192.168.0.105_63598
+2024-02-23 16:13:38.468 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1708671766048_192.168.0.105_63598
+2024-02-23 16:13:38.469 INFO  com.alibaba.nacos.common.remote.client.grpc.GrpcClient - [1708671766048_192.168.0.105_63598]Ignore complete event,isRunning:false,isAbandon=true
+2024-02-23 16:13:38.496 INFO  com.alibaba.nacos.common.remote.client - [53c0abbb-e414-4cfd-8438-9453b48231a7_config-0] Notify disconnected event to listeners
+2024-02-23 16:13:38.499 INFO  com.alibaba.nacos.common.remote.client - [53c0abbb-e414-4cfd-8438-9453b48231a7_config-0] Notify connected event to listeners.
+2024-02-23 16:28:01.811 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 50
+2024-02-23 16:28:01.816 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 50
+2024-02-23 16:29:30.181 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 53
+2024-02-23 16:29:30.183 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 53
+2024-02-23 16:29:54.900 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 56
+2024-02-23 16:29:54.902 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 56
+2024-02-23 16:34:33.877 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 58
+2024-02-23 16:34:33.879 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 58
+2024-02-23 16:35:45.484 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 59
+2024-02-23 16:35:45.486 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 59
+2024-02-23 16:35:48.504 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 60
+2024-02-23 16:35:48.506 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 60
+2024-02-23 16:37:01.911 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 62
+2024-02-23 16:37:01.914 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 62
+2024-02-23 16:37:04.815 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 64
+2024-02-23 16:37:04.817 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 64
+2024-02-23 16:40:09.204 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 65
+2024-02-23 16:40:09.205 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 65
+2024-02-23 16:40:48.164 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 68
+2024-02-23 16:40:48.164 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 68
+2024-02-23 16:40:51.177 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 69
+2024-02-23 16:40:51.179 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 69
+2024-02-23 16:41:13.805 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 73
+2024-02-23 16:41:13.807 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 73
+2024-02-23 16:42:48.937 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 74
+2024-02-23 16:42:48.938 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 74
+2024-02-23 16:45:12.029 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 77
+2024-02-23 16:45:12.029 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 77
+2024-02-23 16:46:01.935 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 79
+2024-02-23 16:46:01.937 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 79
+2024-02-23 16:51:11.468 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 82
+2024-02-23 16:51:11.470 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 82
+2024-02-23 16:53:46.057 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 90
+2024-02-23 16:53:46.058 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 90
+2024-02-23 16:55:51.703 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 93
+2024-02-23 16:55:51.704 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 93
+2024-02-23 16:56:13.564 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 95
+2024-02-23 16:56:13.567 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 95
+2024-02-23 16:56:52.818 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 98
+2024-02-23 16:56:52.820 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 98
+2024-02-23 17:09:24.729 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 102
+2024-02-23 17:09:24.729 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 102
+2024-02-23 17:09:47.676 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 109
+2024-02-23 17:09:47.677 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 109
+2024-02-23 17:18:10.381 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 110
+2024-02-23 17:18:10.383 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 110
+2024-02-23 17:20:37.527 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 116
+2024-02-23 17:20:37.529 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 116
+2024-02-23 17:25:19.256 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 118
+2024-02-23 17:25:19.258 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 118
+2024-02-23 17:26:27.170 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 121
+2024-02-23 17:26:27.172 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 121
+2024-02-23 17:33:38.045 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 124
+2024-02-23 17:33:38.046 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 124
+2024-02-23 17:34:12.746 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 128
+2024-02-23 17:34:12.748 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 128
+2024-02-23 17:34:43.861 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 130
+2024-02-23 17:34:43.863 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 130
+2024-02-23 20:48:42.108 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = ClientDetectionRequest, requestId = 134
+2024-02-23 20:48:42.108 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = ClientDetectionRequest, requestId = 134
+2024-02-23 20:48:42.110 INFO  com.alibaba.nacos.common.remote.client - [72018093-591a-4876-9c50-1aff17d56218] Receive server push request, request = ClientDetectionRequest, requestId = 131
+2024-02-23 20:48:42.111 INFO  com.alibaba.nacos.common.remote.client - [72018093-591a-4876-9c50-1aff17d56218] Ack server push request, request = ClientDetectionRequest, requestId = 131
+2024-02-23 22:14:45.633 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Receive server push request, request = NotifySubscriberRequest, requestId = 136
+2024-02-23 22:14:45.637 INFO  com.alibaba.nacos.common.remote.client - [dbfb7636-7f81-4e9e-b784-1d3b98b2dae7] Ack server push request, request = NotifySubscriberRequest, requestId = 136

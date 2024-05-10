@@ -9,11 +9,20 @@
     <file url="file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-gateway/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-media/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-message-sdk/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-message-sdk/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/../ycq_shop/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/../ycq_shop/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../../../xxl-job/xxl-jobDownload/xxl-job-2.4.0/xxl-job-admin/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../../../xxl-job/xxl-jobDownload/xxl-job-2.4.0/xxl-job-admin/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../../../xxl-job/xxl-jobDownload/xxl-job-2.4.0/xxl-job-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../../../xxl-job/xxl-jobDownload/xxl-job-2.4.0/xxl-job-executor-samples/xxl-job-executor-sample-frameless/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../../../xxl-job/xxl-jobDownload/xxl-job-2.4.0/xxl-job-executor-samples/xxl-job-executor-sample-frameless/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../../../xxl-job/xxl-jobDownload/xxl-job-2.4.0/xxl-job-executor-samples/xxl-job-executor-sample-springboot/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/../../../../xxl-job/xxl-jobDownload/xxl-job-2.4.0/xxl-job-executor-samples/xxl-job-executor-sample-springboot/src/main/resources" charset="UTF-8" />
   </component>
 </project>

@@ -1,0 +1,72 @@
+2024-02-28 00:42:38.420 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-28 00:42:38.420 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-28 00:42:38.448 INFO  com.alibaba.nacos.common.remote.client - [c4d09180-6854-418b-b501-e4d8a80691e6_config-0] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-28 00:42:38.451 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-28 00:42:38.449 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-28 00:42:38.451 INFO  com.alibaba.nacos.common.remote.client - [0797d03e-b649-46db-b038-331515f92182_config-0] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-28 00:42:38.501 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-28 00:42:38.502 INFO  com.alibaba.nacos.common.remote.client - [ccd73892-788a-4eb2-9efb-45e4aa07bb5e_config-0] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-28 00:42:39.548 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Success to connect a server [192.168.0.102:8848], connectionId = 1709052159415_192.168.0.105_61952
+2024-02-28 00:42:39.548 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Success to connect a server [192.168.0.102:8848], connectionId = 1709052159426_192.168.0.105_61954
+2024-02-28 00:42:39.548 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709044444476_192.168.0.105_61416
+2024-02-28 00:42:39.548 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709044444476_192.168.0.105_61416
+2024-02-28 00:42:39.548 INFO  com.alibaba.nacos.common.remote.client - [ccd73892-788a-4eb2-9efb-45e4aa07bb5e_config-0] Success to connect a server [192.168.0.102:8848], connectionId = 1709052159418_192.168.0.105_61955
+2024-02-28 00:42:39.548 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709044444463_192.168.0.105_61409
+2024-02-28 00:42:39.549 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709044444463_192.168.0.105_61409
+2024-02-28 00:42:39.549 INFO  com.alibaba.nacos.common.remote.client - [ccd73892-788a-4eb2-9efb-45e4aa07bb5e_config-0] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709044444463_192.168.0.105_61410
+2024-02-28 00:42:39.549 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709044444463_192.168.0.105_61410
+2024-02-28 00:42:39.549 INFO  com.alibaba.nacos.common.remote.client - [ccd73892-788a-4eb2-9efb-45e4aa07bb5e_config-0] Notify disconnected event to listeners
+2024-02-28 00:42:39.549 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Notify disconnected event to listeners
+2024-02-28 00:42:39.549 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Notify disconnected event to listeners
+2024-02-28 00:42:39.549 INFO  com.alibaba.nacos.common.remote.client - [ccd73892-788a-4eb2-9efb-45e4aa07bb5e_config-0] Notify connected event to listeners.
+2024-02-28 00:42:39.549 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Notify connected event to listeners.
+2024-02-28 00:42:39.549 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Notify connected event to listeners.
+2024-02-28 00:42:39.548 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Success to connect a server [192.168.0.102:8848], connectionId = 1709052159288_192.168.0.105_61947
+2024-02-28 00:42:39.548 INFO  com.alibaba.nacos.common.remote.client - [0797d03e-b649-46db-b038-331515f92182_config-0] Success to connect a server [192.168.0.102:8848], connectionId = 1709052159395_192.168.0.105_61948
+2024-02-28 00:42:39.554 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709044444473_192.168.0.105_61413
+2024-02-28 00:42:39.554 INFO  com.alibaba.nacos.common.remote.client - [0797d03e-b649-46db-b038-331515f92182_config-0] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709044444474_192.168.0.105_61414
+2024-02-28 00:42:39.554 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709044444473_192.168.0.105_61413
+2024-02-28 00:42:39.554 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709044444474_192.168.0.105_61414
+2024-02-28 00:42:39.554 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Notify disconnected event to listeners
+2024-02-28 00:42:39.554 INFO  com.alibaba.nacos.common.remote.client - [0797d03e-b649-46db-b038-331515f92182_config-0] Notify disconnected event to listeners
+2024-02-28 00:42:39.555 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Notify connected event to listeners.
+2024-02-28 00:42:39.555 INFO  com.alibaba.nacos.common.remote.client - [0797d03e-b649-46db-b038-331515f92182_config-0] Notify connected event to listeners.
+2024-02-28 00:42:39.548 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Success to connect a server [192.168.0.102:8848], connectionId = 1709052159299_192.168.0.105_61943
+2024-02-28 00:42:39.558 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709044444651_192.168.0.105_61443
+2024-02-28 00:42:39.558 INFO  com.alibaba.nacos.common.remote.client - [c4d09180-6854-418b-b501-e4d8a80691e6_config-0] Success to connect a server [192.168.0.102:8848], connectionId = 1709052159396_192.168.0.105_61951
+2024-02-28 00:42:39.558 INFO  com.alibaba.nacos.common.remote.client - [c4d09180-6854-418b-b501-e4d8a80691e6_config-0] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709044444478_192.168.0.105_61415
+2024-02-28 00:42:39.558 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709044444651_192.168.0.105_61443
+2024-02-28 00:42:39.558 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709044444478_192.168.0.105_61415
+2024-02-28 00:42:39.560 INFO  com.alibaba.nacos.common.remote.client - [c4d09180-6854-418b-b501-e4d8a80691e6_config-0] Notify disconnected event to listeners
+2024-02-28 00:42:39.560 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Notify disconnected event to listeners
+2024-02-28 00:42:39.560 INFO  com.alibaba.nacos.common.remote.client - [c4d09180-6854-418b-b501-e4d8a80691e6_config-0] Notify connected event to listeners.
+2024-02-28 00:42:39.563 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Notify connected event to listeners.
+2024-02-28 00:42:39.673 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Success to connect a server [192.168.0.102:8848], connectionId = 1709052159536_192.168.0.105_61942
+2024-02-28 00:42:39.673 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709044444470_192.168.0.105_61411
+2024-02-28 00:42:39.673 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709044444470_192.168.0.105_61411
+2024-02-28 00:42:39.674 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Notify disconnected event to listeners
+2024-02-28 00:42:39.674 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Notify connected event to listeners.
+2024-02-28 00:42:40.432 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Receive server push request, request = NotifySubscriberRequest, requestId = 225
+2024-02-28 00:42:40.432 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Ack server push request, request = NotifySubscriberRequest, requestId = 225
+2024-02-28 00:42:40.433 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Receive server push request, request = NotifySubscriberRequest, requestId = 226
+2024-02-28 00:42:40.433 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Ack server push request, request = NotifySubscriberRequest, requestId = 226
+2024-02-28 00:42:41.835 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Receive server push request, request = NotifySubscriberRequest, requestId = 239
+2024-02-28 00:42:41.835 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Ack server push request, request = NotifySubscriberRequest, requestId = 239
+2024-02-28 00:42:42.837 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Receive server push request, request = NotifySubscriberRequest, requestId = 240
+2024-02-28 00:42:42.838 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Ack server push request, request = NotifySubscriberRequest, requestId = 240
+2024-02-28 00:42:42.839 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Receive server push request, request = NotifySubscriberRequest, requestId = 241
+2024-02-28 00:42:42.839 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Ack server push request, request = NotifySubscriberRequest, requestId = 241
+2024-02-28 00:42:42.840 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Receive server push request, request = NotifySubscriberRequest, requestId = 242
+2024-02-28 00:42:42.841 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Ack server push request, request = NotifySubscriberRequest, requestId = 242
+2024-02-28 00:42:42.843 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Receive server push request, request = NotifySubscriberRequest, requestId = 243
+2024-02-28 00:42:42.843 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Ack server push request, request = NotifySubscriberRequest, requestId = 243
+2024-02-28 00:42:42.844 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Receive server push request, request = NotifySubscriberRequest, requestId = 244
+2024-02-28 00:42:42.844 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Ack server push request, request = NotifySubscriberRequest, requestId = 244
+2024-02-28 04:40:50.720 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Server healthy check fail, currentConnection = 1709052159288_192.168.0.105_61947
+2024-02-28 04:40:50.720 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-28 04:40:50.735 INFO  com.alibaba.nacos.common.remote.client - [ccd73892-788a-4eb2-9efb-45e4aa07bb5e_config-0] Server healthy check fail, currentConnection = 1709052159418_192.168.0.105_61955
+2024-02-28 04:40:50.735 INFO  com.alibaba.nacos.common.remote.client - [ccd73892-788a-4eb2-9efb-45e4aa07bb5e_config-0] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-28 04:40:51.487 INFO  com.alibaba.nacos.common.remote.client - [0797d03e-b649-46db-b038-331515f92182_config-0] Server healthy check fail, currentConnection = 1709052159395_192.168.0.105_61948
+2024-02-28 04:40:51.487 INFO  com.alibaba.nacos.common.remote.client - [0797d03e-b649-46db-b038-331515f92182_config-0] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-28 04:40:51.535 INFO  com.alibaba.nacos.common.remote.client - [c4d09180-6854-418b-b501-e4d8a80691e6_config-0] Server healthy check fail, currentConnection = 1709052159396_192.168.0.105_61951
+2024-02-28 04:40:51.535 INFO  com.alibaba.nacos.common.remote.client - [c4d09180-6854-418b-b501-e4d8a80691e6_config-0] Try to reconnect to a new server, server is  not appointed, will choose a random server.

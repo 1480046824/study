@@ -1,0 +1,430 @@
+2024-02-27 18:51:30.022 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-27 18:51:32.090 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-27 18:51:33.094 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8075 (http)
+2024-02-27 18:51:33.115 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-27 18:51:33.115 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-27 18:51:33.520 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-27 18:51:33.621 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-27 18:51:33.621 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3566 ms
+2024-02-27 18:51:34.117 INFO  com.alibaba.nacos.common.remote.client - [eae3e937-bf48-4567-a9eb-53de97048928_config-0] Fail to connect server, after trying 1 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:35.317 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-27 18:51:36.534 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8076 (http)
+2024-02-27 18:51:36.562 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-27 18:51:36.563 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-27 18:51:36.978 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-27 18:51:36.978 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3431 ms
+2024-02-27 18:51:37.352 INFO  com.alibaba.nacos.common.remote.client - [eae3e937-bf48-4567-a9eb-53de97048928_config-0] Fail to connect server, after trying 2 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:37.664 INFO  com.alibaba.nacos.common.remote.client - [98b2b76d-879a-415d-826f-653975dbd19e_config-0] Fail to connect server, after trying 1 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:37.698 INFO  com.xc.media.config.XxlJobConfig - >>>>>>>>>>> xxl-job config init.
+2024-02-27 18:51:39.340 INFO  com.xc.media.config.XxlJobConfig - >>>>>>>>>>> xxl-job config init.
+2024-02-27 18:51:39.626 INFO  com.xxl.job.core.executor.XxlJobExecutor - >>>>>>>>>>> xxl-job register jobhandler success, name:videoJobHander, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@d28c214[class com.xc.media.jobhandler.VideoTask#videoJobHander]
+2024-02-27 18:51:39.753 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 014a1b90-2390-4eb8-a08e-ae012e418c1b
+2024-02-27 18:51:39.753 INFO  com.alibaba.nacos.common.remote.client - [014a1b90-2390-4eb8-a08e-ae012e418c1b] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-27 18:51:39.756 INFO  com.alibaba.nacos.common.remote.client - [014a1b90-2390-4eb8-a08e-ae012e418c1b] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-27 18:51:39.756 INFO  com.alibaba.nacos.common.remote.client - [014a1b90-2390-4eb8-a08e-ae012e418c1b] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-27 18:51:39.756 INFO  com.alibaba.nacos.common.remote.client - [014a1b90-2390-4eb8-a08e-ae012e418c1b] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-27 18:51:39.756 INFO  com.alibaba.nacos.common.remote.client - [014a1b90-2390-4eb8-a08e-ae012e418c1b] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:40.056 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server start success, nettype = class com.xxl.job.core.server.EmbedServer, port = 9999
+2024-02-27 18:51:40.669 INFO  com.alibaba.nacos.common.remote.client - [eae3e937-bf48-4567-a9eb-53de97048928_config-0] Fail to connect server, after trying 3 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:40.747 INFO  com.xxl.job.core.executor.XxlJobExecutor - >>>>>>>>>>> xxl-job register jobhandler success, name:videoJobHander, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@3095d401[class com.xc.media.jobhandler.VideoTask#videoJobHander]
+2024-02-27 18:51:40.856 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 025dacae-0162-43c0-9696-e558eef4be5d
+2024-02-27 18:51:40.856 INFO  com.alibaba.nacos.common.remote.client - [025dacae-0162-43c0-9696-e558eef4be5d] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-27 18:51:40.858 INFO  com.alibaba.nacos.common.remote.client - [025dacae-0162-43c0-9696-e558eef4be5d] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-27 18:51:40.858 INFO  com.alibaba.nacos.common.remote.client - [025dacae-0162-43c0-9696-e558eef4be5d] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-27 18:51:40.858 INFO  com.alibaba.nacos.common.remote.client - [025dacae-0162-43c0-9696-e558eef4be5d] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-27 18:51:40.859 INFO  com.alibaba.nacos.common.remote.client - [025dacae-0162-43c0-9696-e558eef4be5d] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:40.887 INFO  com.alibaba.nacos.common.remote.client - [98b2b76d-879a-415d-826f-653975dbd19e_config-0] Fail to connect server, after trying 2 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:41.069 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server start success, nettype = class com.xxl.job.core.server.EmbedServer, port = 9998
+2024-02-27 18:51:42.770 INFO  com.alibaba.nacos.common.remote.client - [014a1b90-2390-4eb8-a08e-ae012e418c1b] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:43.876 INFO  com.alibaba.nacos.common.remote.client - [025dacae-0162-43c0-9696-e558eef4be5d] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:44.080 INFO  com.alibaba.nacos.common.remote.client - [eae3e937-bf48-4567-a9eb-53de97048928_config-0] Fail to connect server, after trying 4 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:44.204 INFO  com.alibaba.nacos.common.remote.client - [98b2b76d-879a-415d-826f-653975dbd19e_config-0] Fail to connect server, after trying 3 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:45.780 INFO  com.alibaba.nacos.common.remote.client - [014a1b90-2390-4eb8-a08e-ae012e418c1b] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:46.055 INFO  com.xc.content.ContentApplication - The following 1 profile is active: "dev"
+2024-02-27 18:51:46.572 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=61a1d9ae-db0e-3684-bca1-5210e832a766
+2024-02-27 18:51:46.892 INFO  com.alibaba.nacos.common.remote.client - [025dacae-0162-43c0-9696-e558eef4be5d] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:46.914 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8070 (http)
+2024-02-27 18:51:46.920 INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8070"]
+2024-02-27 18:51:46.921 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-27 18:51:46.921 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-27 18:51:47.060 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-27 18:51:47.060 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 992 ms
+2024-02-27 18:51:47.602 INFO  com.alibaba.nacos.common.remote.client - [eae3e937-bf48-4567-a9eb-53de97048928_config-0] Fail to connect server, after trying 5 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:47.617 INFO  com.alibaba.nacos.common.remote.client - [98b2b76d-879a-415d-826f-653975dbd19e_config-0] Fail to connect server, after trying 4 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:48.783 INFO  com.alibaba.nacos.common.remote.client - [014a1b90-2390-4eb8-a08e-ae012e418c1b] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-27 18:51:48.783 INFO  com.alibaba.nacos.common.remote.client - [014a1b90-2390-4eb8-a08e-ae012e418c1b] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 18:51:48.784 INFO  com.alibaba.nacos.common.remote.client - [014a1b90-2390-4eb8-a08e-ae012e418c1b] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$382/379115456
+2024-02-27 18:51:48.864 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of ac793b83-1191-41a8-a5da-c19156cd5c88
+2024-02-27 18:51:48.865 INFO  com.alibaba.nacos.common.remote.client - [ac793b83-1191-41a8-a5da-c19156cd5c88] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-27 18:51:48.866 INFO  com.alibaba.nacos.common.remote.client - [ac793b83-1191-41a8-a5da-c19156cd5c88] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-27 18:51:48.866 INFO  com.alibaba.nacos.common.remote.client - [ac793b83-1191-41a8-a5da-c19156cd5c88] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-27 18:51:48.866 INFO  com.alibaba.nacos.common.remote.client - [ac793b83-1191-41a8-a5da-c19156cd5c88] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-27 18:51:48.866 INFO  com.alibaba.nacos.common.remote.client - [ac793b83-1191-41a8-a5da-c19156cd5c88] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:49.122 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8075 (http) with context path ''
+2024-02-27 18:51:49.896 INFO  com.alibaba.nacos.common.remote.client - [025dacae-0162-43c0-9696-e558eef4be5d] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-27 18:51:49.896 INFO  com.alibaba.nacos.common.remote.client - [025dacae-0162-43c0-9696-e558eef4be5d] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 18:51:49.897 INFO  com.alibaba.nacos.common.remote.client - [025dacae-0162-43c0-9696-e558eef4be5d] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$382/1936670366
+2024-02-27 18:51:50.082 INFO  com.alibaba.nacos.common.remote.client - Shutdown rpc client, set status to shutdown
+2024-02-27 18:51:50.082 INFO  com.alibaba.nacos.common.remote.client - Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@241fc278[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+2024-02-27 18:51:50.082 INFO  com.alibaba.nacos.common.remote.client.grpc.GrpcClient - Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@5c76fce4[Running, pool size = 3, active threads = 0, queued tasks = 0, completed tasks = 3]
+2024-02-27 18:51:50.083 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 0dfae9b0-d735-46ad-9055-d82ade9b5fd6
+2024-02-27 18:51:50.083 INFO  com.alibaba.nacos.common.remote.client - [0dfae9b0-d735-46ad-9055-d82ade9b5fd6] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-27 18:51:50.084 INFO  com.alibaba.nacos.common.remote.client - [0dfae9b0-d735-46ad-9055-d82ade9b5fd6] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-27 18:51:50.084 INFO  com.alibaba.nacos.common.remote.client - [0dfae9b0-d735-46ad-9055-d82ade9b5fd6] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-27 18:51:50.084 INFO  com.alibaba.nacos.common.remote.client - [0dfae9b0-d735-46ad-9055-d82ade9b5fd6] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-27 18:51:50.084 INFO  com.alibaba.nacos.common.remote.client - [0dfae9b0-d735-46ad-9055-d82ade9b5fd6] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:50.191 INFO  com.alibaba.nacos.common.remote.client - [014a1b90-2390-4eb8-a08e-ae012e418c1b] Client is shutdown, stop reconnect to server
+2024-02-27 18:51:50.236 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8076 (http) with context path ''
+2024-02-27 18:51:50.473 INFO  com.alibaba.nacos.common.remote.client - [5b0d03a2-121a-44a4-bbf3-5bc125418806_config-0] Fail to connect server, after trying 1 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:50.603 INFO  com.xc.gateway.GatewayApplication - The following 1 profile is active: "dev"
+2024-02-27 18:51:51.049 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=af9d16fa-2be2-3c48-b482-c90826c61577
+2024-02-27 18:51:51.083 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-27 18:51:51.084 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-27 18:51:51.087 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-27 18:51:51.135 INFO  com.alibaba.nacos.common.remote.client - [98b2b76d-879a-415d-826f-653975dbd19e_config-0] Fail to connect server, after trying 5 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:51.184 INFO  com.alibaba.nacos.common.remote.client - Shutdown rpc client, set status to shutdown
+2024-02-27 18:51:51.184 INFO  com.alibaba.nacos.common.remote.client - Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@191f4d65[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+2024-02-27 18:51:51.185 INFO  com.alibaba.nacos.common.remote.client.grpc.GrpcClient - Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@7a2a7492[Running, pool size = 3, active threads = 0, queued tasks = 0, completed tasks = 3]
+2024-02-27 18:51:51.186 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of aa733936-2536-4820-be9a-2299cb6a60d4
+2024-02-27 18:51:51.186 INFO  com.alibaba.nacos.common.remote.client - [aa733936-2536-4820-be9a-2299cb6a60d4] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-27 18:51:51.187 INFO  com.alibaba.nacos.common.remote.client - [aa733936-2536-4820-be9a-2299cb6a60d4] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-27 18:51:51.187 INFO  com.alibaba.nacos.common.remote.client - [aa733936-2536-4820-be9a-2299cb6a60d4] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-27 18:51:51.187 INFO  com.alibaba.nacos.common.remote.client - [aa733936-2536-4820-be9a-2299cb6a60d4] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-27 18:51:51.187 INFO  com.alibaba.nacos.common.remote.client - [aa733936-2536-4820-be9a-2299cb6a60d4] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:51.230 INFO  com.alibaba.nacos.common.remote.client - [eae3e937-bf48-4567-a9eb-53de97048928_config-0] Fail to connect server, after trying 6 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:51.294 INFO  com.alibaba.nacos.common.remote.client - [025dacae-0162-43c0-9696-e558eef4be5d] Client is shutdown, stop reconnect to server
+2024-02-27 18:51:51.881 INFO  com.alibaba.nacos.common.remote.client - [ac793b83-1191-41a8-a5da-c19156cd5c88] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:52.039 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [After]
+2024-02-27 18:51:52.039 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Before]
+2024-02-27 18:51:52.039 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Between]
+2024-02-27 18:51:52.039 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Cookie]
+2024-02-27 18:51:52.039 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Header]
+2024-02-27 18:51:52.039 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Host]
+2024-02-27 18:51:52.039 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Method]
+2024-02-27 18:51:52.039 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Path]
+2024-02-27 18:51:52.039 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Query]
+2024-02-27 18:51:52.039 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [ReadBody]
+2024-02-27 18:51:52.039 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [RemoteAddr]
+2024-02-27 18:51:52.040 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2024-02-27 18:51:52.040 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Weight]
+2024-02-27 18:51:52.040 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2024-02-27 18:51:52.685 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 640bfaac-c1e5-4ff0-bcc3-a35a6781078d
+2024-02-27 18:51:52.685 INFO  com.alibaba.nacos.common.remote.client - [640bfaac-c1e5-4ff0-bcc3-a35a6781078d] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-27 18:51:52.686 INFO  com.alibaba.nacos.common.remote.client - [640bfaac-c1e5-4ff0-bcc3-a35a6781078d] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-27 18:51:52.686 INFO  com.alibaba.nacos.common.remote.client - [640bfaac-c1e5-4ff0-bcc3-a35a6781078d] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-27 18:51:52.687 INFO  com.alibaba.nacos.common.remote.client - [640bfaac-c1e5-4ff0-bcc3-a35a6781078d] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-27 18:51:52.687 INFO  com.alibaba.nacos.common.remote.client - [640bfaac-c1e5-4ff0-bcc3-a35a6781078d] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:53.096 INFO  com.alibaba.nacos.common.remote.client - [0dfae9b0-d735-46ad-9055-d82ade9b5fd6] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:53.691 INFO  com.alibaba.nacos.common.remote.client - [5b0d03a2-121a-44a4-bbf3-5bc125418806_config-0] Fail to connect server, after trying 2 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:54.195 INFO  com.alibaba.nacos.common.remote.client - [aa733936-2536-4820-be9a-2299cb6a60d4] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:54.745 INFO  com.alibaba.nacos.common.remote.client - [98b2b76d-879a-415d-826f-653975dbd19e_config-0] Fail to connect server, after trying 6 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:54.887 INFO  com.alibaba.nacos.common.remote.client - [ac793b83-1191-41a8-a5da-c19156cd5c88] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:54.951 INFO  com.alibaba.nacos.common.remote.client - [eae3e937-bf48-4567-a9eb-53de97048928_config-0] Fail to connect server, after trying 7 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:54.999 INFO  com.alibaba.nacos.common.remote.client - [2798e657-e55b-4565-9688-b1ed42329b5a_config-0] Fail to connect server, after trying 1 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:55.705 INFO  com.alibaba.nacos.common.remote.client - [640bfaac-c1e5-4ff0-bcc3-a35a6781078d] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:56.109 INFO  com.alibaba.nacos.common.remote.client - [0dfae9b0-d735-46ad-9055-d82ade9b5fd6] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:57.010 INFO  com.alibaba.nacos.common.remote.client - [5b0d03a2-121a-44a4-bbf3-5bc125418806_config-0] Fail to connect server, after trying 3 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:57.199 INFO  com.alibaba.nacos.common.remote.client - [aa733936-2536-4820-be9a-2299cb6a60d4] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:57.893 INFO  com.alibaba.nacos.common.remote.client - [ac793b83-1191-41a8-a5da-c19156cd5c88] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-27 18:51:57.893 INFO  com.alibaba.nacos.common.remote.client - [ac793b83-1191-41a8-a5da-c19156cd5c88] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 18:51:57.893 INFO  com.alibaba.nacos.common.remote.client - [ac793b83-1191-41a8-a5da-c19156cd5c88] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$344/371440613
+2024-02-27 18:51:58.209 INFO  com.alibaba.nacos.common.remote.client - [2798e657-e55b-4565-9688-b1ed42329b5a_config-0] Fail to connect server, after trying 2 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:58.226 INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8070"]
+2024-02-27 18:51:58.237 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8070 (http) with context path ''
+2024-02-27 18:51:58.460 INFO  com.alibaba.nacos.common.remote.client - [98b2b76d-879a-415d-826f-653975dbd19e_config-0] Fail to connect server, after trying 7 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:58.710 INFO  com.alibaba.nacos.common.remote.client - [640bfaac-c1e5-4ff0-bcc3-a35a6781078d] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:58.775 INFO  com.alibaba.nacos.common.remote.client - [eae3e937-bf48-4567-a9eb-53de97048928_config-0] Fail to connect server, after trying 8 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:51:59.115 INFO  com.alibaba.nacos.common.remote.client - [0dfae9b0-d735-46ad-9055-d82ade9b5fd6] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-27 18:51:59.115 INFO  com.alibaba.nacos.common.remote.client - [0dfae9b0-d735-46ad-9055-d82ade9b5fd6] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 18:51:59.115 INFO  com.alibaba.nacos.common.remote.client - [0dfae9b0-d735-46ad-9055-d82ade9b5fd6] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$382/379115456
+2024-02-27 18:51:59.197 INFO  com.alibaba.nacos.common.remote.client - Shutdown rpc client, set status to shutdown
+2024-02-27 18:51:59.197 INFO  com.alibaba.nacos.common.remote.client - Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@3ab595c8[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+2024-02-27 18:51:59.197 INFO  com.alibaba.nacos.common.remote.client.grpc.GrpcClient - Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@2365ea38[Running, pool size = 3, active threads = 0, queued tasks = 0, completed tasks = 3]
+2024-02-27 18:51:59.198 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 1bb3cf5c-b103-4c9f-a9f3-a33712259548
+2024-02-27 18:51:59.198 INFO  com.alibaba.nacos.common.remote.client - [1bb3cf5c-b103-4c9f-a9f3-a33712259548] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-27 18:51:59.199 INFO  com.alibaba.nacos.common.remote.client - [1bb3cf5c-b103-4c9f-a9f3-a33712259548] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-27 18:51:59.199 INFO  com.alibaba.nacos.common.remote.client - [1bb3cf5c-b103-4c9f-a9f3-a33712259548] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-27 18:51:59.199 INFO  com.alibaba.nacos.common.remote.client - [1bb3cf5c-b103-4c9f-a9f3-a33712259548] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-27 18:51:59.199 INFO  com.alibaba.nacos.common.remote.client - [1bb3cf5c-b103-4c9f-a9f3-a33712259548] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:51:59.306 INFO  com.alibaba.nacos.common.remote.client - [ac793b83-1191-41a8-a5da-c19156cd5c88] Client is shutdown, stop reconnect to server
+2024-02-27 18:51:59.450 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server stop.
+2024-02-27 18:51:59.457 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry-remove success, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9999/'}, registryResult:ReturnT [code=200, msg=null, content=null]
+2024-02-27 18:51:59.457 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job, executor registry thread destroy.
+2024-02-27 18:51:59.457 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server destroy success.
+2024-02-27 18:51:59.458 INFO  com.xxl.job.core.thread.JobLogFileCleanThread - >>>>>>>>>>> xxl-job, executor JobLogFileCleanThread thread destroy.
+2024-02-27 18:51:59.458 INFO  com.xxl.job.core.thread.TriggerCallbackThread - >>>>>>>>>>> xxl-job, executor callback thread destroy.
+2024-02-27 18:51:59.458 INFO  com.xxl.job.core.thread.TriggerCallbackThread - >>>>>>>>>>> xxl-job, executor retry callback thread destroy.
+2024-02-27 18:51:59.459 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2024-02-27 18:51:59.586 INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2024-02-27 18:51:59.605 INFO  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2024-02-27 18:52:00.202 INFO  com.alibaba.nacos.common.remote.client - [aa733936-2536-4820-be9a-2299cb6a60d4] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-27 18:52:00.202 INFO  com.alibaba.nacos.common.remote.client - [aa733936-2536-4820-be9a-2299cb6a60d4] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 18:52:00.203 INFO  com.alibaba.nacos.common.remote.client - [aa733936-2536-4820-be9a-2299cb6a60d4] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$382/1936670366
+2024-02-27 18:52:00.425 INFO  com.alibaba.nacos.common.remote.client - [5b0d03a2-121a-44a4-bbf3-5bc125418806_config-0] Fail to connect server, after trying 4 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:52:00.536 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server stop.
+2024-02-27 18:52:00.543 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job registry-remove success, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='media-process-service', registryValue='http://192.168.0.105:9998/'}, registryResult:ReturnT [code=200, msg=null, content=null]
+2024-02-27 18:52:00.543 INFO  com.xxl.job.core.thread.ExecutorRegistryThread - >>>>>>>>>>> xxl-job, executor registry thread destroy.
+2024-02-27 18:52:00.543 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server destroy success.
+2024-02-27 18:52:00.543 INFO  com.xxl.job.core.thread.JobLogFileCleanThread - >>>>>>>>>>> xxl-job, executor JobLogFileCleanThread thread destroy.
+2024-02-27 18:52:00.543 INFO  com.xxl.job.core.thread.TriggerCallbackThread - >>>>>>>>>>> xxl-job, executor callback thread destroy.
+2024-02-27 18:52:00.543 INFO  com.xxl.job.core.thread.TriggerCallbackThread - >>>>>>>>>>> xxl-job, executor retry callback thread destroy.
+2024-02-27 18:52:00.544 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2024-02-27 18:52:00.675 INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2024-02-27 18:52:00.696 INFO  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2024-02-27 18:52:01.526 INFO  com.alibaba.nacos.common.remote.client - [2798e657-e55b-4565-9688-b1ed42329b5a_config-0] Fail to connect server, after trying 3 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:52:01.718 INFO  com.alibaba.nacos.common.remote.client - [640bfaac-c1e5-4ff0-bcc3-a35a6781078d] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-27 18:52:01.718 INFO  com.alibaba.nacos.common.remote.client - [640bfaac-c1e5-4ff0-bcc3-a35a6781078d] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 18:52:01.719 INFO  com.alibaba.nacos.common.remote.client - [640bfaac-c1e5-4ff0-bcc3-a35a6781078d] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$340/1417413828
+2024-02-27 18:52:02.203 INFO  com.alibaba.nacos.common.remote.client - [1bb3cf5c-b103-4c9f-a9f3-a33712259548] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:52:02.263 INFO  org.springframework.boot.web.embedded.netty.NettyWebServer - Netty started on port 63010
+2024-02-27 18:52:02.283 INFO  com.alibaba.nacos.common.remote.client - [98b2b76d-879a-415d-826f-653975dbd19e_config-0] Fail to connect server, after trying 8 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:52:03.403 INFO  com.alibaba.nacos.common.remote.client - Shutdown rpc client, set status to shutdown
+2024-02-27 18:52:03.403 INFO  com.alibaba.nacos.common.remote.client - Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@7e8279e5[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+2024-02-27 18:52:03.403 INFO  com.alibaba.nacos.common.remote.client.grpc.GrpcClient - Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@2b53840a[Running, pool size = 3, active threads = 0, queued tasks = 0, completed tasks = 3]
+2024-02-27 18:52:03.405 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 2d1b03ab-0695-4709-99e5-ac92a9538e65
+2024-02-27 18:52:03.405 INFO  com.alibaba.nacos.common.remote.client - [2d1b03ab-0695-4709-99e5-ac92a9538e65] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-27 18:52:03.405 INFO  com.alibaba.nacos.common.remote.client - [2d1b03ab-0695-4709-99e5-ac92a9538e65] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-27 18:52:03.406 INFO  com.alibaba.nacos.common.remote.client - [2d1b03ab-0695-4709-99e5-ac92a9538e65] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-27 18:52:03.406 INFO  com.alibaba.nacos.common.remote.client - [2d1b03ab-0695-4709-99e5-ac92a9538e65] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-27 18:52:03.406 INFO  com.alibaba.nacos.common.remote.client - [2d1b03ab-0695-4709-99e5-ac92a9538e65] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:52:03.510 INFO  com.alibaba.nacos.common.remote.client - [640bfaac-c1e5-4ff0-bcc3-a35a6781078d] Client is shutdown, stop reconnect to server
+2024-02-27 18:52:03.934 INFO  com.alibaba.nacos.common.remote.client - [5b0d03a2-121a-44a4-bbf3-5bc125418806_config-0] Fail to connect server, after trying 5 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:52:04.944 INFO  com.alibaba.nacos.common.remote.client - [2798e657-e55b-4565-9688-b1ed42329b5a_config-0] Fail to connect server, after trying 4 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:52:05.210 INFO  com.alibaba.nacos.common.remote.client - [1bb3cf5c-b103-4c9f-a9f3-a33712259548] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:52:06.412 INFO  com.alibaba.nacos.common.remote.client - [2d1b03ab-0695-4709-99e5-ac92a9538e65] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:52:07.550 INFO  com.alibaba.nacos.common.remote.client - [5b0d03a2-121a-44a4-bbf3-5bc125418806_config-0] Fail to connect server, after trying 6 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:52:08.215 INFO  com.alibaba.nacos.common.remote.client - [1bb3cf5c-b103-4c9f-a9f3-a33712259548] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-27 18:52:08.215 INFO  com.alibaba.nacos.common.remote.client - [1bb3cf5c-b103-4c9f-a9f3-a33712259548] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 18:52:08.216 INFO  com.alibaba.nacos.common.remote.client - [1bb3cf5c-b103-4c9f-a9f3-a33712259548] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$344/371440613
+2024-02-27 18:52:08.452 INFO  com.alibaba.nacos.common.remote.client - [2798e657-e55b-4565-9688-b1ed42329b5a_config-0] Fail to connect server, after trying 5 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:52:08.546 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-0} closing ...
+2024-02-27 18:52:08.661 INFO  org.apache.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8070"]
+2024-02-27 18:52:08.662 INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2024-02-27 18:52:08.669 INFO  org.apache.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8070"]
+2024-02-27 18:52:08.701 INFO  org.apache.coyote.http11.Http11NioProtocol - Destroying ProtocolHandler ["http-nio-8070"]
+2024-02-27 18:52:08.711 INFO  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2024-02-27 18:52:09.430 INFO  com.alibaba.nacos.common.remote.client - [2d1b03ab-0695-4709-99e5-ac92a9538e65] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:52:12.078 INFO  com.alibaba.nacos.common.remote.client - [2798e657-e55b-4565-9688-b1ed42329b5a_config-0] Fail to connect server, after trying 6 times, last try server is {serverIp = '192.168.0.102', server main port = 8848}, error = unknown
+2024-02-27 18:52:12.435 INFO  com.alibaba.nacos.common.remote.client - [2d1b03ab-0695-4709-99e5-ac92a9538e65] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-27 18:52:12.435 INFO  com.alibaba.nacos.common.remote.client - [2d1b03ab-0695-4709-99e5-ac92a9538e65] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 18:52:12.435 INFO  com.alibaba.nacos.common.remote.client - [2d1b03ab-0695-4709-99e5-ac92a9538e65] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$340/1417413828
+2024-02-27 18:52:14.873 INFO  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener - 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2024-02-27 18:53:15.028 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-27 18:53:16.136 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-27 18:53:16.673 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8075 (http)
+2024-02-27 18:53:16.684 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-27 18:53:16.684 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-27 18:53:17.052 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-27 18:53:17.053 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2010 ms
+2024-02-27 18:53:18.503 INFO  com.xc.media.MediaApplication - The following 1 profile is active: "dev"
+2024-02-27 18:53:19.478 INFO  com.xc.media.config.XxlJobConfig - >>>>>>>>>>> xxl-job config init.
+2024-02-27 18:53:19.649 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=609d7d3d-071c-38ce-b868-686c726788b0
+2024-02-27 18:53:20.300 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8076 (http)
+2024-02-27 18:53:20.312 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-27 18:53:20.312 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-27 18:53:20.537 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-27 18:53:20.537 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2019 ms
+2024-02-27 18:53:21.755 INFO  com.xxl.job.core.executor.XxlJobExecutor - >>>>>>>>>>> xxl-job register jobhandler success, name:videoJobHander, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@2969a9a6[class com.xc.media.jobhandler.VideoTask#videoJobHander]
+2024-02-27 18:53:21.941 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of fd37df7f-3457-4d97-b9b3-fedb3e4657cc
+2024-02-27 18:53:21.941 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-27 18:53:21.943 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-27 18:53:21.943 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-27 18:53:21.944 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-27 18:53:21.944 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:53:22.069 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1709031201953_192.168.0.105_57261
+2024-02-27 18:53:22.069 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-27 18:53:22.069 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Notify connected event to listeners.
+2024-02-27 18:53:22.069 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$382/1802029863
+2024-02-27 18:53:22.125 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8075 (http) with context path ''
+2024-02-27 18:53:22.146 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project media-service 192.168.0.105:8075 register finished
+2024-02-27 18:53:22.259 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server start success, nettype = class com.xxl.job.core.server.EmbedServer, port = 9999
+2024-02-27 18:53:22.278 INFO  com.xc.content.ContentApplication - The following 1 profile is active: "dev"
+2024-02-27 18:53:22.629 INFO  com.xc.media.MediaApplication - Started MediaApplication in 12.588 seconds (JVM running for 13.342)
+2024-02-27 18:53:22.636 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service.yaml, group=xuecheng-plus-project
+2024-02-27 18:53:22.636 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service, group=xuecheng-plus-project
+2024-02-27 18:53:22.637 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service-dev.yaml, group=xuecheng-plus-project
+2024-02-27 18:53:22.638 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-27 18:53:22.695 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Receive server push request, request = NotifySubscriberRequest, requestId = 202
+2024-02-27 18:53:22.699 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Ack server push request, request = NotifySubscriberRequest, requestId = 202
+2024-02-27 18:53:22.758 INFO  com.xc.media.config.XxlJobConfig - >>>>>>>>>>> xxl-job config init.
+2024-02-27 18:53:23.022 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=61a1d9ae-db0e-3684-bca1-5210e832a766
+2024-02-27 18:53:23.575 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8070 (http)
+2024-02-27 18:53:23.584 INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2024-02-27 18:53:23.584 INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.73]
+2024-02-27 18:53:23.742 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2024-02-27 18:53:23.742 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1445 ms
+2024-02-27 18:53:24.538 INFO  com.xxl.job.core.executor.XxlJobExecutor - >>>>>>>>>>> xxl-job register jobhandler success, name:videoJobHander, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@2969a9a6[class com.xc.media.jobhandler.VideoTask#videoJobHander]
+2024-02-27 18:53:24.640 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of e3d7016d-4431-4359-a35c-bf01ad298506
+2024-02-27 18:53:24.640 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-27 18:53:24.642 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-27 18:53:24.642 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-27 18:53:24.642 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-27 18:53:24.643 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:53:24.763 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1709031204649_192.168.0.105_57372
+2024-02-27 18:53:24.763 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-27 18:53:24.763 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Notify connected event to listeners.
+2024-02-27 18:53:24.763 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$382/1802029863
+2024-02-27 18:53:24.818 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8076 (http) with context path ''
+2024-02-27 18:53:24.834 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project media-service 192.168.0.105:8076 register finished
+2024-02-27 18:53:24.897 INFO  com.xxl.job.core.server.EmbedServer - >>>>>>>>>>> xxl-job remoting server start success, nettype = class com.xxl.job.core.server.EmbedServer, port = 9998
+2024-02-27 18:53:25.159 INFO  com.xc.media.MediaApplication - Started MediaApplication in 12.144 seconds (JVM running for 13.209)
+2024-02-27 18:53:25.163 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service.yaml, group=xuecheng-plus-project
+2024-02-27 18:53:25.164 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service, group=xuecheng-plus-project
+2024-02-27 18:53:25.167 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=media-service-dev.yaml, group=xuecheng-plus-project
+2024-02-27 18:53:25.170 INFO  com.xc.gateway.GatewayApplication - The following 1 profile is active: "dev"
+2024-02-27 18:53:25.172 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-27 18:53:25.298 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Receive server push request, request = NotifySubscriberRequest, requestId = 203
+2024-02-27 18:53:25.301 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Ack server push request, request = NotifySubscriberRequest, requestId = 203
+2024-02-27 18:53:25.311 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Receive server push request, request = NotifySubscriberRequest, requestId = 204
+2024-02-27 18:53:25.313 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Ack server push request, request = NotifySubscriberRequest, requestId = 204
+2024-02-27 18:53:25.641 INFO  org.springframework.cloud.context.scope.GenericScope - BeanFactory id=af9d16fa-2be2-3c48-b482-c90826c61577
+2024-02-27 18:53:25.681 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-27 18:53:25.682 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-27 18:53:25.683 INFO  org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2024-02-27 18:53:26.034 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 9b22bbf5-28ef-4893-8d11-466f38e39b02
+2024-02-27 18:53:26.035 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-27 18:53:26.036 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-27 18:53:26.036 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-27 18:53:26.036 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-27 18:53:26.037 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:53:26.149 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1709031206041_192.168.0.105_57377
+2024-02-27 18:53:26.149 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-27 18:53:26.149 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Notify connected event to listeners.
+2024-02-27 18:53:26.149 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$344/205278236
+2024-02-27 18:53:26.193 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8070 (http) with context path ''
+2024-02-27 18:53:26.203 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project content-service 192.168.0.105:8070 register finished
+2024-02-27 18:53:26.517 INFO  com.xc.content.ContentApplication - Started ContentApplication in 9.863 seconds (JVM running for 10.956)
+2024-02-27 18:53:26.522 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=content-service.yaml, group=xuecheng-plus-project
+2024-02-27 18:53:26.523 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=content-service, group=xuecheng-plus-project
+2024-02-27 18:53:26.524 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=content-service-dev.yaml, group=xuecheng-plus-project
+2024-02-27 18:53:26.527 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-27 18:53:26.683 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [After]
+2024-02-27 18:53:26.683 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Before]
+2024-02-27 18:53:26.683 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Between]
+2024-02-27 18:53:26.683 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Cookie]
+2024-02-27 18:53:26.684 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Header]
+2024-02-27 18:53:26.684 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Host]
+2024-02-27 18:53:26.684 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Method]
+2024-02-27 18:53:26.684 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Path]
+2024-02-27 18:53:26.684 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Query]
+2024-02-27 18:53:26.684 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [ReadBody]
+2024-02-27 18:53:26.684 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [RemoteAddr]
+2024-02-27 18:53:26.684 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2024-02-27 18:53:26.684 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [Weight]
+2024-02-27 18:53:26.684 INFO  org.springframework.cloud.gateway.route.RouteDefinitionRouteLocator - Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2024-02-27 18:53:26.707 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Receive server push request, request = NotifySubscriberRequest, requestId = 205
+2024-02-27 18:53:26.711 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Ack server push request, request = NotifySubscriberRequest, requestId = 205
+2024-02-27 18:53:27.198 INFO  com.alibaba.nacos.common.remote.client - [RpcClientFactory] create a new rpc client of 4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be
+2024-02-27 18:53:27.198 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] RpcClient init label, labels = {module=naming, source=sdk}
+2024-02-27 18:53:27.199 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+2024-02-27 18:53:27.199 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2024-02-27 18:53:27.199 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2024-02-27 18:53:27.200 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Try to connect to server on start up, server: {serverIp = '192.168.0.102', server main port = 8848}
+2024-02-27 18:53:27.319 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Success to connect to server [192.168.0.102:8848] on start up, connectionId = 1709031207206_192.168.0.105_57384
+2024-02-27 18:53:27.319 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2024-02-27 18:53:27.319 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$340/967460257
+2024-02-27 18:53:27.319 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Notify connected event to listeners.
+2024-02-27 18:53:27.583 INFO  org.springframework.boot.web.embedded.netty.NettyWebServer - Netty started on port 63010
+2024-02-27 18:53:27.941 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Receive server push request, request = NotifySubscriberRequest, requestId = 206
+2024-02-27 18:53:27.943 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Ack server push request, request = NotifySubscriberRequest, requestId = 206
+2024-02-27 18:53:28.301 INFO  com.alibaba.cloud.nacos.registry.NacosServiceRegistry - nacos registry, xuecheng-plus-project gateway-service 192.168.0.105:63010 register finished
+2024-02-27 18:53:28.315 INFO  com.xc.gateway.GatewayApplication - Started GatewayApplication in 7.835 seconds (JVM running for 9.087)
+2024-02-27 18:53:28.320 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=gateway-service, group=xuecheng-plus-project
+2024-02-27 18:53:28.320 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=gateway-service.yaml, group=xuecheng-plus-project
+2024-02-27 18:53:28.321 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=logging-dev.yaml, group=xuecheng-plus-common
+2024-02-27 18:53:28.322 INFO  com.alibaba.cloud.nacos.refresh.NacosContextRefresher - [Nacos Config] Listening config: dataId=gateway-service-dev.yaml, group=xuecheng-plus-project
+2024-02-27 18:53:28.823 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Receive server push request, request = NotifySubscriberRequest, requestId = 207
+2024-02-27 18:53:28.828 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Ack server push request, request = NotifySubscriberRequest, requestId = 207
+2024-02-27 18:53:37.439 INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-02-27 18:53:37.440 INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2024-02-27 18:53:37.440 INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2024-02-27 18:53:37.446 INFO  com.xc.base.common.LoginFilter - 拦截到请求: /course/list
+2024-02-27 18:53:37.548 INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2024-02-27 18:53:37.802 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Receive server push request, request = NotifySubscriberRequest, requestId = 208
+2024-02-27 18:53:37.803 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Ack server push request, request = NotifySubscriberRequest, requestId = 208
+2024-02-27 18:55:53.306 INFO  com.xc.base.common.LoginFilter - 拦截到请求: /course/list
+2024-02-27 18:59:42.867 INFO  com.xc.base.common.LoginFilter - 拦截到请求: /course/list
+2024-02-27 18:59:53.208 INFO  com.xc.base.common.LoginFilter - 拦截到请求: /course/list
+2024-02-27 19:00:00.036 INFO  com.xc.base.common.LoginFilter - 拦截到请求: /course/list
+2024-02-27 19:00:07.817 INFO  com.xc.base.common.LoginFilter - 拦截到请求: /course/list
+2024-02-27 19:05:52.375 INFO  com.xc.base.common.LoginFilter - 拦截到请求: /course/list
+2024-02-27 19:11:02.798 INFO  com.alibaba.nacos.common.remote.client - [c4d09180-6854-418b-b501-e4d8a80691e6_config-0] Receive server push request, request = ClientDetectionRequest, requestId = 209
+2024-02-27 19:11:02.798 INFO  com.alibaba.nacos.common.remote.client - [c4d09180-6854-418b-b501-e4d8a80691e6_config-0] Ack server push request, request = ClientDetectionRequest, requestId = 209
+2024-02-27 19:11:02.812 INFO  com.alibaba.nacos.common.remote.client - [0797d03e-b649-46db-b038-331515f92182_config-0] Receive server push request, request = ClientDetectionRequest, requestId = 210
+2024-02-27 19:11:02.813 INFO  com.alibaba.nacos.common.remote.client - [0797d03e-b649-46db-b038-331515f92182_config-0] Ack server push request, request = ClientDetectionRequest, requestId = 210
+2024-02-27 22:34:03.086 INFO  com.alibaba.nacos.common.remote.client - [ccd73892-788a-4eb2-9efb-45e4aa07bb5e_config-0] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 22:34:03.086 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 22:34:03.101 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 22:34:03.101 INFO  com.alibaba.nacos.common.remote.client - [c4d09180-6854-418b-b501-e4d8a80691e6_config-0] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 22:34:03.102 INFO  com.alibaba.nacos.common.remote.client - [0797d03e-b649-46db-b038-331515f92182_config-0] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 22:34:03.102 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 22:34:03.125 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 22:34:03.126 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Server healthy check fail, currentConnection = 1709031204584_192.168.0.105_57307
+2024-02-27 22:34:03.126 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 22:34:04.607 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Success to connect a server [192.168.0.102:8848], connectionId = 1709044444470_192.168.0.105_61411
+2024-02-27 22:34:04.607 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709031207206_192.168.0.105_57384
+2024-02-27 22:34:04.607 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709031207206_192.168.0.105_57384
+2024-02-27 22:34:04.608 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Success to connect a server [192.168.0.102:8848], connectionId = 1709044444473_192.168.0.105_61413
+2024-02-27 22:34:04.608 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709031206041_192.168.0.105_57377
+2024-02-27 22:34:04.608 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709031206041_192.168.0.105_57377
+2024-02-27 22:34:04.608 INFO  com.alibaba.nacos.common.remote.client - [ccd73892-788a-4eb2-9efb-45e4aa07bb5e_config-0] Success to connect a server [192.168.0.102:8848], connectionId = 1709044444463_192.168.0.105_61410
+2024-02-27 22:34:04.609 INFO  com.alibaba.nacos.common.remote.client - [ccd73892-788a-4eb2-9efb-45e4aa07bb5e_config-0] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709031194301_192.168.0.105_57105
+2024-02-27 22:34:04.609 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709031194301_192.168.0.105_57105
+2024-02-27 22:34:04.611 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Success to connect a server [192.168.0.102:8848], connectionId = 1709044444463_192.168.0.105_61409
+2024-02-27 22:34:04.611 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Notify disconnected event to listeners
+2024-02-27 22:34:04.611 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709031201953_192.168.0.105_57261
+2024-02-27 22:34:04.611 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Success to connect a server [192.168.0.102:8848], connectionId = 1709044444471_192.168.0.105_61412
+2024-02-27 22:34:04.611 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709031201953_192.168.0.105_57261
+2024-02-27 22:34:04.611 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709031204584_192.168.0.105_57307
+2024-02-27 22:34:04.611 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709031204584_192.168.0.105_57307
+2024-02-27 22:34:04.611 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Try to reconnect to a new server, server is  not appointed, will choose a random server.
+2024-02-27 22:34:04.612 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Notify disconnected event to listeners
+2024-02-27 22:34:04.612 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Notify connected event to listeners.
+2024-02-27 22:34:04.612 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Notify connected event to listeners.
+2024-02-27 22:34:04.614 INFO  com.alibaba.nacos.common.remote.client - [c4d09180-6854-418b-b501-e4d8a80691e6_config-0] Success to connect a server [192.168.0.102:8848], connectionId = 1709044444478_192.168.0.105_61415
+2024-02-27 22:34:04.614 INFO  com.alibaba.nacos.common.remote.client - [c4d09180-6854-418b-b501-e4d8a80691e6_config-0] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709031197917_192.168.0.105_57156
+2024-02-27 22:34:04.614 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709031197917_192.168.0.105_57156
+2024-02-27 22:34:04.614 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Notify disconnected event to listeners
+2024-02-27 22:34:04.615 INFO  com.alibaba.nacos.common.remote.client - [ccd73892-788a-4eb2-9efb-45e4aa07bb5e_config-0] Notify disconnected event to listeners
+2024-02-27 22:34:04.612 INFO  com.alibaba.nacos.common.remote.client - [0797d03e-b649-46db-b038-331515f92182_config-0] Success to connect a server [192.168.0.102:8848], connectionId = 1709044444474_192.168.0.105_61414
+2024-02-27 22:34:04.615 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Notify disconnected event to listeners
+2024-02-27 22:34:04.615 INFO  com.alibaba.nacos.common.remote.client - [0797d03e-b649-46db-b038-331515f92182_config-0] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709031201662_192.168.0.105_57196
+2024-02-27 22:34:04.615 INFO  com.alibaba.nacos.common.remote.client - [ccd73892-788a-4eb2-9efb-45e4aa07bb5e_config-0] Notify connected event to listeners.
+2024-02-27 22:34:04.615 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709031201662_192.168.0.105_57196
+2024-02-27 22:34:04.616 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Success to connect a server [192.168.0.102:8848], connectionId = 1709044444476_192.168.0.105_61416
+2024-02-27 22:34:04.616 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709031204649_192.168.0.105_57372
+2024-02-27 22:34:04.616 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709031204649_192.168.0.105_57372
+2024-02-27 22:34:04.616 INFO  com.alibaba.nacos.common.remote.client - [0797d03e-b649-46db-b038-331515f92182_config-0] Notify disconnected event to listeners
+2024-02-27 22:34:04.618 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Notify connected event to listeners.
+2024-02-27 22:34:04.618 INFO  com.alibaba.nacos.common.remote.client - [0797d03e-b649-46db-b038-331515f92182_config-0] Notify connected event to listeners.
+2024-02-27 22:34:04.619 INFO  com.alibaba.nacos.common.remote.client - [c4d09180-6854-418b-b501-e4d8a80691e6_config-0] Notify disconnected event to listeners
+2024-02-27 22:34:04.619 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Notify disconnected event to listeners
+2024-02-27 22:34:04.619 INFO  com.alibaba.nacos.common.remote.client - [c4d09180-6854-418b-b501-e4d8a80691e6_config-0] Notify connected event to listeners.
+2024-02-27 22:34:04.620 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Notify connected event to listeners.
+2024-02-27 22:34:04.622 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Notify connected event to listeners.
+2024-02-27 22:34:04.759 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Success to connect a server [192.168.0.102:8848], connectionId = 1709044444651_192.168.0.105_61443
+2024-02-27 22:34:04.759 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Abandon prev connection, server is 192.168.0.102:8848, connectionId is 1709044444471_192.168.0.105_61412
+2024-02-27 22:34:04.759 INFO  com.alibaba.nacos.common.remote.client - Close current connection 1709044444471_192.168.0.105_61412
+2024-02-27 22:34:04.761 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Notify disconnected event to listeners
+2024-02-27 22:34:04.762 INFO  com.alibaba.nacos.common.remote.client - [64aea8a9-0a6f-4132-950e-e4a9d2143d48_config-0] Notify connected event to listeners.
+2024-02-27 22:34:04.762 INFO  com.alibaba.nacos.common.remote.client.grpc.GrpcClient - [1709044444471_192.168.0.105_61412]Ignore complete event,isRunning:true,isAbandon=true
+2024-02-27 22:34:05.867 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Receive server push request, request = NotifySubscriberRequest, requestId = 217
+2024-02-27 22:34:05.867 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Ack server push request, request = NotifySubscriberRequest, requestId = 217
+2024-02-27 22:34:06.506 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Receive server push request, request = NotifySubscriberRequest, requestId = 220
+2024-02-27 22:34:06.507 INFO  com.alibaba.nacos.common.remote.client - [9b22bbf5-28ef-4893-8d11-466f38e39b02] Ack server push request, request = NotifySubscriberRequest, requestId = 220
+2024-02-27 22:34:07.504 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Receive server push request, request = NotifySubscriberRequest, requestId = 221
+2024-02-27 22:34:07.504 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Ack server push request, request = NotifySubscriberRequest, requestId = 221
+2024-02-27 22:34:07.506 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Receive server push request, request = NotifySubscriberRequest, requestId = 222
+2024-02-27 22:34:07.507 INFO  com.alibaba.nacos.common.remote.client - [4a1eb4b8-0ca7-4bec-bef2-e1be8941f7be] Ack server push request, request = NotifySubscriberRequest, requestId = 222
+2024-02-27 22:34:07.815 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Receive server push request, request = NotifySubscriberRequest, requestId = 223
+2024-02-27 22:34:07.816 INFO  com.alibaba.nacos.common.remote.client - [fd37df7f-3457-4d97-b9b3-fedb3e4657cc] Ack server push request, request = NotifySubscriberRequest, requestId = 223
+2024-02-27 22:34:07.817 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Receive server push request, request = NotifySubscriberRequest, requestId = 224
+2024-02-27 22:34:07.818 INFO  com.alibaba.nacos.common.remote.client - [e3d7016d-4431-4359-a35c-bf01ad298506] Ack server push request, request = NotifySubscriberRequest, requestId = 224

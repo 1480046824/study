@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
   <component name="JavaScriptSettings">
     <option name="languageLevel" value="ES6" />
   </component>
@@ -10,6 +11,9 @@
         <option value="$PROJECT_DIR$/../luckdraw/pom.xml" />
         <option value="$PROJECT_DIR$/../shop_update/employee-sys/pom.xml" />
         <option value="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/pom.xml" />
+        <option value="$PROJECT_DIR$/../../../../xxl-job/xxl-jobDownload/xxl-job-2.4.0/pom.xml" />
+        <option value="$PROJECT_DIR$/../../StudyProblem/GradleProject2/pom.xml" />
+        <option value="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-message-sdk/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">

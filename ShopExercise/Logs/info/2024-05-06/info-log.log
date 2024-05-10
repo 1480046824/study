@@ -1,0 +1,132 @@
+2024-05-06 10:03:12.295 INFO  org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer - Restarting Consumer@6ab4533c: tags=[[amq.ctag-7O2Xi5rMnz7pSZmIuC_FRg]], channel=Cached Rabbit Channel: PublisherCallbackChannelImpl: AMQChannel(amqp://BxSmecta@127.0.0.1:5672/,1), conn: Proxy@7f012923 Shared Rabbit Connection: SimpleConnection@48971d3c [delegate=amqp://BxSmecta@127.0.0.1:5672/, localPort= 61569], acknowledgeMode=AUTO local queue size=0
+2024-05-06 10:03:12.322 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]
+2024-05-06 10:03:12.345 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Created new connection: rabbitConnectionFactory#3811510:6/SimpleConnection@12470947 [delegate=amqp://BxSmecta@127.0.0.1:5672/, localPort= 62020]
+2024-05-06 12:39:04.053 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/login
+2024-05-06 12:39:04.102 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/login
+2024-05-06 12:39:04.120 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/login
+2024-05-06 12:39:04.340 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/login
+2024-05-06 12:39:15.897 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAccount
+2024-05-06 12:39:15.897 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/select/userAccount
+2024-05-06 12:39:15.903 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/select/userAccount
+2024-05-06 12:39:15.979 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:15.980 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:15.980 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:15.983 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:15.984 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:15.986 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:15.986 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:15.990 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:15.990 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:15.990 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:15.993 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:15.993 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:15.993 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:15.995 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:15.996 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:15.996 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:15.997 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:15.997 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:15.999 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:16.000 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:16.001 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:16.005 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:16.028 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:16.030 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:24.899 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2024-05-06 12:39:24.902 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2024-05-06 12:39:24.902 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2024-05-06 12:39:30.036 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /prize/select/pager
+2024-05-06 12:39:30.036 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /prize/select/pager
+2024-05-06 12:39:30.036 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /prize/select/pager
+2024-05-06 12:39:30.081 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.083 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:30.087 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.089 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:30.090 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.093 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.096 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:30.096 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.098 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.101 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:30.106 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.107 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.107 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:30.108 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.108 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.109 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.109 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:30.110 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.112 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:30.113 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.116 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.117 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.120 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.134 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:39:30.137 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 12:39:30.139 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 12:57:51.769 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /prize/select/pager
+2024-05-06 13:47:26.004 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/login
+2024-05-06 13:47:26.005 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/login
+2024-05-06 13:47:26.006 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/login
+2024-05-06 13:47:26.023 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/login
+2024-05-06 13:51:11.703 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2024-05-06 13:51:11.703 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /record/select/like
+2024-05-06 13:51:11.703 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /record/select/like
+2024-05-06 13:51:13.621 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /prize/select/pager
+2024-05-06 13:51:13.621 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /prize/select/pager
+2024-05-06 13:51:13.621 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /prize/select/pager
+2024-05-06 13:51:13.637 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.637 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 13:51:13.637 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.637 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 13:51:13.637 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.637 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.646 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 13:51:13.646 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.646 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.647 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 13:51:13.649 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.649 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.649 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 13:51:13.650 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.654 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.656 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 13:51:13.656 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.656 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.658 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 13:51:13.660 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.660 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.660 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.660 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.661 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 13:51:13.661 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 13:51:13.662 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.662 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： //media/download
+2024-05-06 13:51:13.662 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.663 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 13:51:13.664 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: //media/download
+2024-05-06 14:05:10.691 INFO  com.yq.luckdraw.commons.LoginFilter - 拦截到请求: /user/login
+2024-05-06 14:05:10.724 INFO  com.yq.luckdraw.commons.LoginFilter - 放行请求： /user/login
+2024-05-06 17:20:48.577 INFO  org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer - Restarting Consumer@4867d16f: tags=[[amq.ctag-YyceTR-A3DQ6wWv5EPqGJQ]], channel=Cached Rabbit Channel: PublisherCallbackChannelImpl: AMQChannel(amqp://BxSmecta@127.0.0.1:5672/,1), conn: Proxy@7f012923 Shared Rabbit Connection: SimpleConnection@12470947 [delegate=amqp://BxSmecta@127.0.0.1:5672/, localPort= 62020], acknowledgeMode=AUTO local queue size=0
+2024-05-06 17:20:48.577 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]
+2024-05-06 17:20:50.315 INFO  io.lettuce.core.protocol.CommandHandler - null Unexpected exception during request: java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at sun.nio.ch.SocketDispatcher.read0(Native Method)
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43)
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223)
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192)
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:380)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:256)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:357)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.lang.Thread.run(Thread.java:748)
+2024-05-06 17:20:50.386 INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost/127.0.0.1:6379
+2024-05-06 17:20:52.695 INFO  org.springframework.amqp.rabbit.connection.CachingConnectionFactory - Attempting to connect to: [localhost:5672]

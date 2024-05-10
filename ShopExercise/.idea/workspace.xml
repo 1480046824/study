@@ -20,64 +20,55 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="57e4c572-5a0f-43e9-902a-ea60f4521e0f" name="Default Changelist" comment="">
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/api/category.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/api/combo.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/api/content.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/api/food.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/api/login.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/api/order.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/favicon.ico" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/404-images/404-cloud.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/404-images/404.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/icons/btn_back@2x.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/icons/btn_clean@2x.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/icons/btn_close@2x.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/icons/icon_index.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/icons/icon_live@2x.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/icons/icon_recording@2x.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/icons/icon_upload@2x.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/icons/jine_m-2@2x.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/icons/renshu@2x.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/icons/xiangmujine@2x.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/login/login-l.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/login/login-logo.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/login/logo.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/images/organ-logo.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/js/common.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/js/index.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/js/request.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/js/validate.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/page/content/add.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/page/content/addAudit.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/page/content/list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/page/login/login.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/plugins/axios/axios.min.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/plugins/element-ui/fonts/element-icons.ttf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/plugins/element-ui/fonts/element-icons.woff" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/plugins/element-ui/index.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/plugins/element-ui/index.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/plugins/vue/vue.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/common.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/fonts/element-icons.ttf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/fonts/element-icons.woff" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/icon/demo.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/icon/demo_index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/icon/iconfont.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/icon/iconfont.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/icon/iconfont.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/icon/iconfont.ttf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/icon/iconfont.woff" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/icon/iconfont.woff2" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/index.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/login.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/page.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__com_alibaba_cloud_spring_cloud_alibaba_commons_2021_0_4_0.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__com_alibaba_cloud_spring_cloud_starter_alibaba_nacos_config_2021_0_4_0.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__com_alibaba_cloud_spring_cloud_starter_alibaba_nacos_discovery_2021_0_4_0.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__com_alibaba_nacos_nacos_client_2_0_4.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__com_alibaba_spring_spring_context_support_1_0_11.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__com_google_guava_guava_20_0.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__com_stoyanr_evictor_1_0_0.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_netty_netty_codec_dns_4_1_90_Final.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_netty_netty_codec_http2_4_1_90_Final.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_netty_netty_codec_socks_4_1_90_Final.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_netty_netty_handler_proxy_4_1_90_Final.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_netty_netty_resolver_dns_4_1_90_Final.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_netty_netty_resolver_dns_classes_macos_4_1_90_Final.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_netty_netty_resolver_dns_native_macos_osx_x86_64_4_1_90_Final.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_netty_netty_transport_classes_epoll_4_1_90_Final.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_netty_netty_transport_native_epoll_linux_x86_64_4_1_90_Final.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_projectreactor_addons_reactor_extra_3_4_10.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_projectreactor_netty_reactor_netty_core_1_0_30.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_projectreactor_netty_reactor_netty_http_1_0_30.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_prometheus_simpleclient_0_15_0.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_prometheus_simpleclient_tracer_common_0_15_0.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_prometheus_simpleclient_tracer_otel_0_15_0.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__io_prometheus_simpleclient_tracer_otel_agent_0_15_0.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_apache_httpcomponents_httpasyncclient_4_1_5.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_apache_httpcomponents_httpcore_nio_4_4_16.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_bouncycastle_bcpkix_jdk15on_1_68.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_bouncycastle_bcprov_jdk15on_1_68.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_javassist_javassist_3_21_0_GA.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_reflections_reflections_0_9_11.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_reactor_netty_2_7_10.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_webflux_2_7_10.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_cloud_spring_cloud_commons_3_1_4.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_cloud_spring_cloud_context_3_1_4.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_cloud_spring_cloud_gateway_server_3_1_3.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_cloud_spring_cloud_loadbalancer_3_1_3.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_cloud_spring_cloud_starter_3_1_3.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_cloud_spring_cloud_starter_bootstrap_3_1_3.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_cloud_spring_cloud_starter_gateway_3_1_3.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_cloud_spring_cloud_starter_loadbalancer_3_1_3.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_security_spring_security_rsa_1_0_10_RELEASE.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Maven__org_springframework_spring_webflux_5_3_26.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ycq_shop/src/main/resources/com/example/shop/mapper/DepartmentMapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ycq_shop/src/main/resources/com/example/shop/mapper/DepartmentMapper.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../luckdraw/attachments/prize_sys.sql" beforeDir="false" afterPath="$PROJECT_DIR$/../luckdraw/attachments/prize_sys.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../luckdraw/src/main/java/com/yq/luckdraw/utils/AutoLogout.java" beforeDir="false" afterPath="$PROJECT_DIR$/../luckdraw/src/main/java/com/yq/luckdraw/utils/AutoLogout.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../luckdraw/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/../luckdraw/src/main/resources/application.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../luckdraw/src/main/resources/static/yq/js/login2.js" beforeDir="false" afterPath="$PROJECT_DIR$/../luckdraw/src/main/resources/static/yq/js/login2.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-luckprize/attachments/prize_sys.postman_collection.json" beforeDir="false" />
@@ -88,16 +79,26 @@
       <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-user" beforeDir="false" afterPath="$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-user" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../shop_update/employee-sys/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../shop_update/employee-sys/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../shop_update/ycq_shop" beforeDir="false" afterPath="$PROJECT_DIR$/../shop_update/ycq_shop" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/api/content.js" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/api/content.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/js/validate.js" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/js/validate.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/page/content/add.html" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/page/content/add.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/page/content/addAudit.html" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/page/content/addAudit.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/page/content/list.html" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/page/content/list.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/page.css" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/attachments/前端/xuecheng-plus/backend/styles/page.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/ContentApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/ContentApplication.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/controller/CourseCategoryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/controller/CourseCategoryController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/mapper/CourseCategoryMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/mapper/CourseCategoryMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/pojo/CourseBase.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/pojo/CourseBase.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/pojo/CourseCategory.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/pojo/CourseCategory.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/pojo/dto/AddCourseDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/pojo/dto/AddCourseDto.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/pojo/dto/CourseBaseInfoDto.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/pojo/dto/CourseBaseInfoDto.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/service/CourseCategoryService.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/service/CourseCategoryService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/service/impl/CourseBaseInfoServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/service/impl/CourseBaseInfoServiceImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/service/impl/CourseCategoryServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/service/impl/CourseCategoryServiceImpl.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/service/impl/CourseMarketServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/service/impl/CourseMarketServiceImpl.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/resources/application.yml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/resources/com/xc/content/mapper/CourseBaseInfoMapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/resources/com/xc/content/mapper/CourseBaseInfoMapper.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/resources/com/xc/content/mapper/CourseCategoryMapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/resources/com/xc/content/mapper/CourseCategoryMapper.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/application.yml" afterDir="false" />
@@ -107,14 +108,18 @@
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/mapper/CourseCategoryMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/mapper/CourseCategoryMapper.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/mapper/CourseCategoryMapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/mapper/CourseCategoryMapper.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/pojo/dto/AddCourseDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/pojo/dto/AddCourseDto.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/pojo/dto/CourseBaseInfoDto.class" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/pojo/dto/CourseBaseInfoDto.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/service/CourseCategoryService.class" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/service/CourseCategoryService.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/service/impl/CourseBaseInfoServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/service/impl/CourseBaseInfoServiceImpl.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/service/impl/CourseCategoryServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/service/impl/CourseCategoryServiceImpl.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/service/impl/CourseMarketServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/target/classes/com/xc/content/service/impl/CourseMarketServiceImpl.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/java/com/xc/base/execption/CommonError.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/java/com/xc/base/execption/CommonError.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/java/com/xc/base/execption/GlobalExceptionHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/java/com/xc/base/execption/GlobalExceptionHandler.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/java/com/xc/base/execption/XueChengException.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/java/com/xc/base/execption/XueChengException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/java/com/xc/base/model/PageParams.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/java/com/xc/base/model/PageParams.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/java/com/xc/base/model/PageResult.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/java/com/xc/base/model/PageResult.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/java/com/xc/base/utils/Result.java" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/java/com/xc/base/utils/Result.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/target/classes/com/xc/base/execption/GlobalExceptionHandler.class" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/target/classes/com/xc/base/execption/GlobalExceptionHandler.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/target/classes/com/xc/base/execption/XueChengException.class" beforeDir="false" afterPath="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/target/classes/com/xc/base/execption/XueChengException.class" afterDir="false" />
@@ -156,6 +161,7 @@
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent">
+    <property name="ExpandSpringBootJavaOptionsPanel" value="true" />
     <property name="RequestMappingsPanelOrder0" value="0" />
     <property name="RequestMappingsPanelOrder1" value="1" />
     <property name="RequestMappingsPanelWidth0" value="75" />
@@ -164,7 +170,7 @@
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="aspect.path.notification.shown" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/resources" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-message-sdk/src/main/java" />
     <property name="node.js.detected.package.eslint" value="true" />
     <property name="node.js.detected.package.tslint" value="true" />
     <property name="node.js.path.for.package.eslint" value="project" />
@@ -176,27 +182,28 @@
     <property name="project.structure.proportion" value="0.15" />
     <property name="project.structure.side.proportion" value="0.2" />
     <property name="restartRequiresConfirmation" value="false" />
-    <property name="settings.editor.selected.configurable" value="editing.templates" />
+    <property name="settings.editor.selected.configurable" value="reference.settingsdialog.project.gradle" />
   </component>
   <component name="ReactorSettings">
     <option name="notificationShown" value="true" />
   </component>
   <component name="RecentsManager">
-    <key name="CopyFile.RECENT_KEYS">
-      <recent name="E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\xuecheng-plus-project2\xuecheng-plus-parent\xuecheng-plus-base\src\main\resources" />
-      <recent name="E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\xuecheng-plus-project2\xuecheng-plus-gateway\src\main\resources" />
-      <recent name="E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\xuecheng-plus-project2\xuecheng-plus-parent\xuecheng-plus-base\src\main\java\com\xc\base\common" />
-      <recent name="E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\xuecheng-plus-project2\xuecheng-plus-content\src\main\resources" />
-      <recent name="E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\xuecheng-plus-project2\xuecheng-plus-content\src\main\resources\com\xc\content\mapper" />
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="com.xc.content.service.impl" />
+      <recent name="com.xc.content.mapper" />
+      <recent name="com.xc.content.pojo" />
+      <recent name="com.xc.content.pojo.dto" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="com.xc.base.common" />
       <recent name="com.xc.content.config" />
     </key>
-    <key name="CreateClassDialog.RecentsKey">
-      <recent name="com.xc.content.mapper" />
-      <recent name="com.xc.content.pojo" />
-      <recent name="com.xc.content.pojo.dto" />
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\xuecheng-plus-project2\xuecheng-plus-message-sdk\src\main\java" />
+      <recent name="E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\xuecheng-plus-project2\xuecheng-plus-media\src\main\resources\com\xc\media\mapper" />
+      <recent name="E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\xuecheng-plus-project2\xuecheng-plus-media\src\main\resources" />
+      <recent name="E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\xuecheng-plus-project2\xuecheng-plus-parent\xuecheng-plus-base\src\main\resources" />
+      <recent name="E:\Study\ProgramFiles\idea\idea_Problem\WorkProblem\xuecheng-plus-project2\xuecheng-plus-gateway\src\main\resources" />
     </key>
   </component>
   <component name="RunDashboard">
@@ -206,8 +213,21 @@
       </set>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.GatewayApplication">
-    <configuration name="ContentApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Spring Boot.LuckdrawApplication">
+    <configuration name="TestDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.xc.project2.TestDemo" />
+      <module name="GradleProject2" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.xc.project2.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ContentApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true">
       <module name="xuecheng-plus-content" />
       <extension name="coverage">
         <pattern>
@@ -216,11 +236,12 @@
         </pattern>
       </extension>
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.xc.content.ContentApplication" />
+      <option name="ALTERNATIVE_JRE_PATH" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="GatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+    <configuration name="GatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true">
       <module name="xuecheng-plus-gateway" />
       <extension name="coverage">
         <pattern>
@@ -229,63 +250,85 @@
         </pattern>
       </extension>
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.xc.gateway.GatewayApplication" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="LuckdrawApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
-      <module name="luckdraw (1)" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.yq.luckdraw.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="SPRING_BOOT_MAIN_CLASS" value="com.yq.luckdraw.LuckdrawApplication" />
+      <option name="ALTERNATIVE_JRE_PATH" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <configuration name="LuckdrawApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
-      <module name="luckdraw" />
+      <module name="luckdraw (1)" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.yq.luckdraw.LuckdrawApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ShopApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
-      <module name="shop" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="com.yq.shop.ShopApplication" />
+    <configuration name="MediaApplication:8075" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" singleton="false">
+      <module name="xuecheng-plus-media" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.xc.media.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.xc.media.MediaApplication" />
+      <option name="ALTERNATIVE_JRE_PATH" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ShopApplication (2)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
-      <module name="shop (1)" />
+    <configuration name="MediaApplication:8076" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" singleton="false">
+      <module name="xuecheng-plus-media" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.yq.shop.*" />
+          <option name="PATTERN" value="com.xc.media.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
-      <option name="SPRING_BOOT_MAIN_CLASS" value="com.yq.shop.ShopApplication" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.xc.media.MediaApplication" />
+      <option name="VM_PARAMETERS" value="-Dserver.port=8076 -Dxxl.job.executor.port=9998" />
+      <option name="ALTERNATIVE_JRE_PATH" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <configuration name="ShopApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
-      <module name="shop" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.shop.ShopApplication" />
+      <module name="shop (1)" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.yq.shop.ShopApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="XxlJobAdminApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="xxl-job-admin" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.xxl.job.admin.XxlJobAdminApplication" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="XxlJobExecutorApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="xxl-job-executor-sample-springboot" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.xxl.job.executor.XxlJobExecutorApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.TestDemo" />
+      <item itemvalue="Spring Boot.MediaApplication:8075" />
+      <item itemvalue="Spring Boot.MediaApplication:8076" />
+      <item itemvalue="Spring Boot.XxlJobAdminApplication" />
+      <item itemvalue="Spring Boot.XxlJobExecutorApplication" />
+      <item itemvalue="Spring Boot.LuckdrawApplication" />
+      <item itemvalue="Spring Boot.ShopApplication" />
+      <item itemvalue="Spring Boot.ContentApplication" />
+      <item itemvalue="Spring Boot.GatewayApplication" />
+    </list>
     <recent_temporary>
       <list>
         <item itemvalue="Spring Boot.ContentApplication" />
         <item itemvalue="Spring Boot.GatewayApplication" />
-        <item itemvalue="Spring Boot.ShopApplication (2)" />
-        <item itemvalue="Spring Boot.LuckdrawApplication (1)" />
+        <item itemvalue="Application.TestDemo" />
       </list>
     </recent_temporary>
   </component>
@@ -333,7 +376,22 @@
       <workItem from="1708257678532" duration="15272000" />
       <workItem from="1708409744250" duration="13941000" />
       <workItem from="1708447852255" duration="2627000" />
-      <workItem from="1708500346275" duration="9908000" />
+      <workItem from="1708500346275" duration="15534000" />
+      <workItem from="1708574983280" duration="23894000" />
+      <workItem from="1708663234770" duration="20125000" />
+      <workItem from="1708752338134" duration="11329000" />
+      <workItem from="1708771102693" duration="6543000" />
+      <workItem from="1708838206236" duration="8387000" />
+      <workItem from="1709031037251" duration="761000" />
+      <workItem from="1709076999695" duration="19637000" />
+      <workItem from="1709202115145" duration="734000" />
+      <workItem from="1709275742074" duration="4546000" />
+      <workItem from="1709338180702" duration="3443000" />
+      <workItem from="1709345632685" duration="1228000" />
+      <workItem from="1709450595733" duration="8463000" />
+      <workItem from="1709531091945" duration="13178000" />
+      <workItem from="1714837307540" duration="6350000" />
+      <workItem from="1715347108366" duration="1370000" />
     </task>
     <servers />
   </component>
@@ -353,135 +411,146 @@
     <option name="oldMeFiltersMigrated" value="true" />
   </component>
   <component name="WindowStateProjectService">
-    <state x="121" y="0" key="#Project_Structure" timestamp="1708510094044">
+    <state x="121" y="0" key="#Project_Structure" timestamp="1709275912967">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state x="121" y="0" key="#Project_Structure/0.0.1280.680@0.0.1280.680" timestamp="1708510094044" />
-    <state x="121" y="0" key="#Project_Structure/0.0.1280.720@0.0.1280.720" timestamp="1701914645480" />
+    <state x="121" y="0" key="#Project_Structure/0.0.1280.680@0.0.1280.680" timestamp="1709275912967" />
     <state x="259" y="185" key="#com.intellij.codeInsight.template.impl.EditVariableDialog" timestamp="1707750199081">
       <screen x="0" y="0" width="1280" height="720" />
     </state>
     <state x="259" y="185" key="#com.intellij.codeInsight.template.impl.EditVariableDialog/0.0.1280.720@0.0.1280.720" timestamp="1707750199081" />
+    <state x="96" y="0" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1708839706960">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state x="96" y="0" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1280.680@0.0.1280.680" timestamp="1708839706960" />
     <state x="364" y="141" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1708510163166">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
     <state x="364" y="141" key="#com.intellij.fileTypes.FileTypeChooser/0.0.1280.680@0.0.1280.680" timestamp="1708510163166" />
-    <state x="446" y="62" key="#com.intellij.ide.util.MemberChooser" timestamp="1707986730060">
+    <state x="446" y="62" key="#com.intellij.ide.util.MemberChooser" timestamp="1709538931761">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state x="446" y="62" key="#com.intellij.ide.util.MemberChooser/0.0.1280.680@0.0.1280.680" timestamp="1707986730060" />
+    <state x="446" y="62" key="#com.intellij.ide.util.MemberChooser/0.0.1280.680@0.0.1280.680" timestamp="1709538931761" />
     <state x="446" y="66" key="#com.intellij.ide.util.MemberChooser/0.0.1280.720@0.0.1280.720" timestamp="1707910009493" />
-    <state x="449" y="264" key="#com.intellij.refactoring.move.MoveHandler.SelectRefactoringDialog" timestamp="1708503315448">
+    <state x="82" y="264" key="#com.intellij.refactoring.move.MoveHandler.SelectRefactoringDialog" timestamp="1708764233113">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state x="449" y="264" key="#com.intellij.refactoring.move.MoveHandler.SelectRefactoringDialog/0.0.1280.680@0.0.1280.680" timestamp="1708503315448" />
-    <state x="108" y="228" width="1065" height="272" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.classes" timestamp="1707913251313">
-      <screen x="0" y="0" width="1280" height="720" />
+    <state x="82" y="264" key="#com.intellij.refactoring.move.MoveHandler.SelectRefactoringDialog/0.0.1280.680@0.0.1280.680" timestamp="1708764233113" />
+    <state x="108" y="215" width="1065" height="272" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.classes" timestamp="1709537016270">
+      <screen x="0" y="0" width="1280" height="680" />
     </state>
+    <state x="108" y="215" width="1065" height="272" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.classes/0.0.1280.680@0.0.1280.680" timestamp="1709537016270" />
     <state x="108" y="228" width="1065" height="272" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.classes/0.0.1280.720@0.0.1280.720" timestamp="1707913251313" />
-    <state x="371" y="87" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog" timestamp="1707981169165">
+    <state x="371" y="87" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog" timestamp="1709540193784">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state x="371" y="87" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog/0.0.1280.680@0.0.1280.680" timestamp="1707981169165" />
-    <state x="553" y="85" key="#xdebugger.evaluate" timestamp="1707993786117">
+    <state x="371" y="87" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog/0.0.1280.680@0.0.1280.680" timestamp="1709540193784" />
+    <state x="539" y="94" key="#xdebugger.XInspectDialog" timestamp="1708678372557">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state x="553" y="85" key="#xdebugger.evaluate/0.0.1280.680@0.0.1280.680" timestamp="1707993786117" />
+    <state x="539" y="94" key="#xdebugger.XInspectDialog/0.0.1280.680@0.0.1280.680" timestamp="1708678372557" />
+    <state x="553" y="85" key="#xdebugger.evaluate" timestamp="1708677724640">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state x="553" y="85" key="#xdebugger.evaluate/0.0.1280.680@0.0.1280.680" timestamp="1708677724640" />
     <state x="93" y="93" width="1095" height="495" key="DiffContextDialog" timestamp="1708417342424">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
     <state x="93" y="93" width="1095" height="495" key="DiffContextDialog/0.0.1280.680@0.0.1280.680" timestamp="1708417342424" />
-    <state x="370" y="94" key="FileChooserDialogImpl" timestamp="1708353680237">
+    <state x="370" y="61" key="FileChooserDialogImpl" timestamp="1709541440176">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state x="370" y="94" key="FileChooserDialogImpl/0.0.1280.680@0.0.1280.680" timestamp="1708353680237" />
-    <state x="370" y="100" key="FileChooserDialogImpl/0.0.1280.720@0.0.1280.720" timestamp="1701764900331" />
-    <state width="943" height="321" key="GridCell.Tab.0.bottom" timestamp="1708511849345">
+    <state x="370" y="61" key="FileChooserDialogImpl/0.0.1280.680@0.0.1280.680" timestamp="1709541440176" />
+    <state width="905" height="343" key="GridCell.Tab.0.bottom" timestamp="1714987252863">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state width="943" height="321" key="GridCell.Tab.0.bottom/0.0.1280.680@0.0.1280.680" timestamp="1708511849345" />
-    <state width="1237" height="220" key="GridCell.Tab.0.bottom/0.0.1280.720@0.0.1280.720" timestamp="1707974250675" />
-    <state width="943" height="321" key="GridCell.Tab.0.center" timestamp="1708511849345">
+    <state width="905" height="343" key="GridCell.Tab.0.bottom/0.0.1280.680@0.0.1280.680" timestamp="1714987252863" />
+    <state width="905" height="343" key="GridCell.Tab.0.bottom/0.0.1280.720@0.0.1280.720" timestamp="1714972441418" />
+    <state width="905" height="343" key="GridCell.Tab.0.center" timestamp="1714987252863">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state width="943" height="321" key="GridCell.Tab.0.center/0.0.1280.680@0.0.1280.680" timestamp="1708511849345" />
-    <state width="1237" height="220" key="GridCell.Tab.0.center/0.0.1280.720@0.0.1280.720" timestamp="1707974250675" />
-    <state width="943" height="321" key="GridCell.Tab.0.left" timestamp="1708511849345">
+    <state width="905" height="343" key="GridCell.Tab.0.center/0.0.1280.680@0.0.1280.680" timestamp="1714987252863" />
+    <state width="905" height="343" key="GridCell.Tab.0.center/0.0.1280.720@0.0.1280.720" timestamp="1714972441418" />
+    <state width="905" height="343" key="GridCell.Tab.0.left" timestamp="1714987252863">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state width="943" height="321" key="GridCell.Tab.0.left/0.0.1280.680@0.0.1280.680" timestamp="1708511849345" />
-    <state width="1237" height="220" key="GridCell.Tab.0.left/0.0.1280.720@0.0.1280.720" timestamp="1707974250675" />
-    <state width="943" height="321" key="GridCell.Tab.0.right" timestamp="1708511849345">
+    <state width="905" height="343" key="GridCell.Tab.0.left/0.0.1280.680@0.0.1280.680" timestamp="1714987252863" />
+    <state width="905" height="343" key="GridCell.Tab.0.left/0.0.1280.720@0.0.1280.720" timestamp="1714972441418" />
+    <state width="905" height="343" key="GridCell.Tab.0.right" timestamp="1714987252863">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state width="943" height="321" key="GridCell.Tab.0.right/0.0.1280.680@0.0.1280.680" timestamp="1708511849345" />
-    <state width="1237" height="220" key="GridCell.Tab.0.right/0.0.1280.720@0.0.1280.720" timestamp="1707974250675" />
-    <state width="943" height="321" key="GridCell.Tab.1.bottom" timestamp="1708511849346">
+    <state width="905" height="343" key="GridCell.Tab.0.right/0.0.1280.680@0.0.1280.680" timestamp="1714987252863" />
+    <state width="905" height="343" key="GridCell.Tab.0.right/0.0.1280.720@0.0.1280.720" timestamp="1714972441418" />
+    <state width="905" height="343" key="GridCell.Tab.1.bottom" timestamp="1714987252863">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state width="943" height="321" key="GridCell.Tab.1.bottom/0.0.1280.680@0.0.1280.680" timestamp="1708511849346" />
-    <state width="1237" height="220" key="GridCell.Tab.1.bottom/0.0.1280.720@0.0.1280.720" timestamp="1707974250488" />
-    <state width="943" height="321" key="GridCell.Tab.1.center" timestamp="1708511849346">
+    <state width="905" height="343" key="GridCell.Tab.1.bottom/0.0.1280.680@0.0.1280.680" timestamp="1714987252863" />
+    <state width="905" height="343" key="GridCell.Tab.1.bottom/0.0.1280.720@0.0.1280.720" timestamp="1714972441418" />
+    <state width="905" height="343" key="GridCell.Tab.1.center" timestamp="1714987252863">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state width="943" height="321" key="GridCell.Tab.1.center/0.0.1280.680@0.0.1280.680" timestamp="1708511849346" />
-    <state width="1237" height="220" key="GridCell.Tab.1.center/0.0.1280.720@0.0.1280.720" timestamp="1707974250488" />
-    <state width="943" height="321" key="GridCell.Tab.1.left" timestamp="1708511849346">
+    <state width="905" height="343" key="GridCell.Tab.1.center/0.0.1280.680@0.0.1280.680" timestamp="1714987252863" />
+    <state width="905" height="343" key="GridCell.Tab.1.center/0.0.1280.720@0.0.1280.720" timestamp="1714972441418" />
+    <state width="905" height="343" key="GridCell.Tab.1.left" timestamp="1714987252863">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state width="943" height="321" key="GridCell.Tab.1.left/0.0.1280.680@0.0.1280.680" timestamp="1708511849346" />
-    <state width="1237" height="220" key="GridCell.Tab.1.left/0.0.1280.720@0.0.1280.720" timestamp="1707974250488" />
-    <state width="943" height="321" key="GridCell.Tab.1.right" timestamp="1708511849346">
+    <state width="905" height="343" key="GridCell.Tab.1.left/0.0.1280.680@0.0.1280.680" timestamp="1714987252863" />
+    <state width="905" height="343" key="GridCell.Tab.1.left/0.0.1280.720@0.0.1280.720" timestamp="1714972441418" />
+    <state width="905" height="343" key="GridCell.Tab.1.right" timestamp="1714987252863">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state width="943" height="321" key="GridCell.Tab.1.right/0.0.1280.680@0.0.1280.680" timestamp="1708511849346" />
-    <state width="1237" height="220" key="GridCell.Tab.1.right/0.0.1280.720@0.0.1280.720" timestamp="1707974250488" />
-    <state width="1237" height="204" key="GridCell.Tab.2.bottom" timestamp="1708006177573">
+    <state width="905" height="343" key="GridCell.Tab.1.right/0.0.1280.680@0.0.1280.680" timestamp="1714987252863" />
+    <state width="905" height="343" key="GridCell.Tab.1.right/0.0.1280.720@0.0.1280.720" timestamp="1714972441418" />
+    <state width="975" height="320" key="GridCell.Tab.2.bottom" timestamp="1709470779494">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state width="1237" height="204" key="GridCell.Tab.2.bottom/0.0.1280.680@0.0.1280.680" timestamp="1708006177573" />
+    <state width="975" height="320" key="GridCell.Tab.2.bottom/0.0.1280.680@0.0.1280.680" timestamp="1709470779494" />
     <state width="1237" height="220" key="GridCell.Tab.2.bottom/0.0.1280.720@0.0.1280.720" timestamp="1707974250488" />
-    <state width="1237" height="204" key="GridCell.Tab.2.center" timestamp="1708006177573">
+    <state width="975" height="320" key="GridCell.Tab.2.center" timestamp="1709470779489">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state width="1237" height="204" key="GridCell.Tab.2.center/0.0.1280.680@0.0.1280.680" timestamp="1708006177573" />
+    <state width="975" height="320" key="GridCell.Tab.2.center/0.0.1280.680@0.0.1280.680" timestamp="1709470779489" />
     <state width="1237" height="220" key="GridCell.Tab.2.center/0.0.1280.720@0.0.1280.720" timestamp="1707974250488" />
-    <state width="1237" height="204" key="GridCell.Tab.2.left" timestamp="1708006177573">
+    <state width="975" height="320" key="GridCell.Tab.2.left" timestamp="1709470779489">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state width="1237" height="204" key="GridCell.Tab.2.left/0.0.1280.680@0.0.1280.680" timestamp="1708006177573" />
+    <state width="975" height="320" key="GridCell.Tab.2.left/0.0.1280.680@0.0.1280.680" timestamp="1709470779489" />
     <state width="1237" height="220" key="GridCell.Tab.2.left/0.0.1280.720@0.0.1280.720" timestamp="1707974250488" />
-    <state width="1237" height="204" key="GridCell.Tab.2.right" timestamp="1708006177573">
+    <state width="975" height="320" key="GridCell.Tab.2.right" timestamp="1709470779493">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state width="1237" height="204" key="GridCell.Tab.2.right/0.0.1280.680@0.0.1280.680" timestamp="1708006177573" />
+    <state width="975" height="320" key="GridCell.Tab.2.right/0.0.1280.680@0.0.1280.680" timestamp="1709470779493" />
     <state width="1237" height="220" key="GridCell.Tab.2.right/0.0.1280.720@0.0.1280.720" timestamp="1707974250488" />
-    <state x="210" y="64" key="NewModule_or_Project.wizard" timestamp="1701740877717">
-      <screen x="0" y="0" width="1280" height="720" />
-    </state>
-    <state x="210" y="64" key="NewModule_or_Project.wizard/0.0.1280.720@0.0.1280.720" timestamp="1701740877717" />
-    <state x="44" y="0" key="SettingsEditor" timestamp="1708509827439">
+    <state x="210" y="60" key="NewModule_or_Project.wizard" timestamp="1708838280829">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state x="44" y="0" key="SettingsEditor/0.0.1280.680@0.0.1280.680" timestamp="1708509827439" />
+    <state x="210" y="60" key="NewModule_or_Project.wizard/0.0.1280.680@0.0.1280.680" timestamp="1708838280829" />
+    <state x="96" y="0" key="SettingsEditor" timestamp="1709541446261">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state x="96" y="0" key="SettingsEditor/0.0.1280.680@0.0.1280.680" timestamp="1709541446261" />
     <state x="44" y="0" key="SettingsEditor/0.0.1280.720@0.0.1280.720" timestamp="1707892716915" />
-    <state x="362" y="96" width="576" height="495" key="StructurePopup" timestamp="1707993888609">
+    <state x="362" y="96" width="576" height="495" key="StructurePopup" timestamp="1709168554002">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state x="362" y="96" width="576" height="495" key="StructurePopup/0.0.1280.680@0.0.1280.680" timestamp="1707993888609" />
-    <state x="362" y="102" width="576" height="524" key="StructurePopup/0.0.1280.720@0.0.1280.720" timestamp="1701953244341" />
+    <state x="362" y="96" width="576" height="495" key="StructurePopup/0.0.1280.680@0.0.1280.680" timestamp="1709168554002" />
+    <state width="647" height="347" key="XDebugger.FullValuePopup" timestamp="1708679991567">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state width="647" height="347" key="XDebugger.FullValuePopup/0.0.1280.680@0.0.1280.680" timestamp="1708679991567" />
     <state x="93" y="93" width="1095" height="495" key="com.intellij.history.integration.ui.views.RecentChangeDialog" timestamp="1708417342424">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
     <state x="93" y="93" width="1095" height="495" key="com.intellij.history.integration.ui.views.RecentChangeDialog/0.0.1280.680@0.0.1280.680" timestamp="1708417342424" />
-    <state x="175" y="90" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2" timestamp="1707916606189">
-      <screen x="0" y="0" width="1280" height="720" />
-    </state>
-    <state x="175" y="90" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2/0.0.1280.720@0.0.1280.720" timestamp="1707916606189" />
-    <state x="0" y="1" key="new project wizard" timestamp="1708509824454">
+    <state x="175" y="85" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2" timestamp="1708841916510">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
-    <state x="0" y="1" key="new project wizard/0.0.1280.680@0.0.1280.680" timestamp="1708509824454" />
+    <state x="175" y="85" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2/0.0.1280.680@0.0.1280.680" timestamp="1708841916510" />
+    <state x="175" y="90" key="com.intellij.xdebugger.impl.breakpoints.ui.BreakpointsDialogFactory$2/0.0.1280.720@0.0.1280.720" timestamp="1707916606189" />
+    <state x="0" y="0" key="new project wizard" timestamp="1709541112525">
+      <screen x="0" y="0" width="1280" height="680" />
+    </state>
+    <state x="0" y="0" key="new project wizard/0.0.1280.680@0.0.1280.680" timestamp="1709541112525" />
     <state x="297" y="152" key="run.anything.popup" timestamp="1708346449923">
       <screen x="0" y="0" width="1280" height="680" />
     </state>
@@ -496,71 +565,99 @@
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
-        <line-breakpoint enabled="true" type="java-line">
+        <line-breakpoint type="java-line">
           <url>file://$PROJECT_DIR$/../ycq_shop/src/main/java/com/yq/shop/controller/DepartmentController.java</url>
           <line>130</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
+        <line-breakpoint type="java-line">
           <url>file://$PROJECT_DIR$/../ycq_shop/src/main/java/com/yq/shop/controller/TaskController.java</url>
           <line>35</line>
           <option name="timeStamp" value="2" />
         </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
+        <line-breakpoint type="java-line">
           <url>file://$PROJECT_DIR$/../ycq_shop/src/main/java/com/yq/shop/common/AspectAdvice.java</url>
           <line>59</line>
           <option name="timeStamp" value="5" />
         </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
+        <line-breakpoint type="java-line">
           <url>file://$PROJECT_DIR$/../ycq_shop/src/main/java/com/yq/shop/common/AspectAdvice.java</url>
           <line>274</line>
           <option name="timeStamp" value="6" />
         </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
+        <line-breakpoint type="java-line">
           <url>file://$PROJECT_DIR$/../ycq_shop/src/main/java/com/yq/shop/controller/TaskController.java</url>
           <line>65</line>
           <option name="timeStamp" value="8" />
         </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
+        <line-breakpoint type="java-line">
           <url>file://$PROJECT_DIR$/../shop_update/employee-sys/employee-sys-user/src/main/java/com/yq/shop/service/impl/UserAuthServiceImpl.java</url>
           <line>228</line>
           <option name="timeStamp" value="10" />
         </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
+        <line-breakpoint type="java-line">
           <url>file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/service/impl/CourseBaseInfoServiceImpl.java</url>
           <line>89</line>
           <option name="timeStamp" value="12" />
         </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
+        <line-breakpoint type="java-line">
           <url>file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/service/impl/CourseMarketServiceImpl.java</url>
           <line>24</line>
           <option name="timeStamp" value="14" />
         </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
+        <line-breakpoint type="java-line">
           <url>file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/service/impl/TeachplanServiceImpl.java</url>
           <line>58</line>
           <option name="timeStamp" value="15" />
         </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
+        <line-breakpoint type="java-line">
           <url>file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/service/impl/TeachplanServiceImpl.java</url>
           <line>38</line>
           <option name="timeStamp" value="16" />
         </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
+        <line-breakpoint type="java-line">
           <url>file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-content/src/main/java/com/xc/content/service/impl/CourseTeacherServiceImpl.java</url>
           <line>48</line>
           <option name="timeStamp" value="17" />
         </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
+        <line-breakpoint type="java-line">
           <url>file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-parent/xuecheng-plus-base/src/main/java/com/xc/base/common/CommonAdvice.java</url>
           <line>103</line>
           <option name="timeStamp" value="18" />
+        </line-breakpoint>
+        <line-breakpoint type="java-line">
+          <url>file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-media/src/main/java/com/xc/media/service/impl/MediaFileServiceImpl.java</url>
+          <line>67</line>
+          <option name="timeStamp" value="21" />
+        </line-breakpoint>
+        <line-breakpoint type="java-line">
+          <url>file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-media/src/main/java/com/xc/media/service/impl/MediaFileServiceImpl.java</url>
+          <line>91</line>
+          <option name="timeStamp" value="22" />
+        </line-breakpoint>
+        <line-breakpoint type="java-line">
+          <url>file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-media/src/main/java/com/xc/media/service/impl/MediaFileServiceImpl.java</url>
+          <line>148</line>
+          <option name="timeStamp" value="23" />
+        </line-breakpoint>
+        <line-breakpoint type="java-line">
+          <url>file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-media/src/main/java/com/xc/media/service/impl/MediaFileServiceImpl.java</url>
+          <line>357</line>
+          <option name="timeStamp" value="26" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" suspend="THREAD" type="java-line">
+          <url>file://$PROJECT_DIR$/../xuecheng-plus-project2/xuecheng-plus-media/src/main/java/com/xc/media/jobhandler/VideoTask.java</url>
+          <line>46</line>
+          <option name="timeStamp" value="30" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
     <watches-manager>
       <configuration name="SpringBootApplicationConfigurationType">
         <watch expression="e" />
+        <watch expression="list" />
+        <watch expression="newFileMd5" />
+        <watch expression="file" />
       </configuration>
     </watches-manager>
   </component>
