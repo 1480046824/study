@@ -1,0 +1,20 @@
+# 1. 忽略 PyCharm 的配置文件（非常关键，这玩意儿很大且每个人不一样）
+.idea/
+*.iml
+
+# 2. 忽略 Python 缓存和虚拟环境
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# 3. 忽略你的数据集、模型文件（按需开启，如果你不想把它们传上 Git）
+*.pth
+*.bin
+*.model
+
+# 4. 忽略自定义文件
+.DS_Store
+Thumbs.db
+PretrainedModel/
