@@ -12,8 +12,15 @@ class Config(object):
         self.train_datapath = './data/train.txt'
         self.test_datapath = './data/test.txt'
         self.dev_datapath = './data/dev.txt'
+        self.stop_words_path = './data/stopwords.txt'
+        self.class_datapath = r'./data/class.txt'
 
         #预处理数据路径
         self.process_train_datapath = './data/process_train.txt'
         self.process_test_datapath = './data/process_test.txt'
         self.process_dev_datapath = './data/process_dev.txt'
+
+        #保存模型路径
+        self.rf_model_save_path=r"./model/"
+        self.model_predict_result=r"./result/"
+
