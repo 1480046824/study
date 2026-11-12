@@ -16,9 +16,10 @@ class Config(object):
         self.class_datapath = r'./data/class.txt'
 
         #预处理数据路径
-        self.process_train_datapath = './data/process_train.txt'
-        self.process_test_datapath = './data/process_test.txt'
-        self.process_dev_datapath = './data/process_dev.txt'
+        self.process_train_datapath = './data/final_data/process_train.txt'
+        self.process_test_datapath = './data/final_data/process_test.txt'
+        self.process_dev_datapath = './data/final_data/process_dev.txt'
+        self.final_data=r"E:\DailyFiles\AgentDevelopment\python\PyCharm202602\PyCharmProjects\StudyProject\TMFCode\data\final_data"
 
         #保存模型路径
         self.rf_model_save_path=r"./model/"

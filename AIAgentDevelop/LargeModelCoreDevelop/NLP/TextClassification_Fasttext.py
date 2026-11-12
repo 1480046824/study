@@ -29,6 +29,22 @@
         6. 自动调参.
         7. 生产环境中, 可能会涉及 多标签多分类的问题, 一般会拆解成 多个二分类来解决.
         8. 保存和加载模型.
+
+开启auto模式的模型训练：
+# autotuneValidationFile参数需要指定验证数据集所在的路径它将在验证集是使用随机搜索的方法寻找最优的超参数
+# 使用autotuneDuration参数可以控制随机搜索的时间，单次搜索 默认是300，单位秒.根据不同的需求, 可以延长或者缩短时间.
+# 自动调节的超参数包含这些内容:
+   lr                         学习率 default 0.1
+   dim                        词向量维度 default 100
+   ws                         上下文窗口大小 default 5， cbow
+   epoch                      epochs 数量 default 5
+   minCount                   最低词频 default 5
+   wordNgrams                 n-gram设置 default 1
+   loss                       损失函数 {hs,softmax} default softmax
+   minn                       最小字符长度 default 0
+   maxn                       最大字符长度 default 0
+   dsub                       dsub ，全称为 "dimension subsampling"，用于控制输入向量的子采样率，以减少模							                           型的计算复杂度和内存占用。它通过降低词嵌入（输入向量）的维度来加速训练和压缩模型。
+# 如何观察超参数调整过程，verbose: 该参数决定日志打印级别, 当设置为3, 可以将当前正在尝试的超参数打印出来。
 """
 import fasttext
 

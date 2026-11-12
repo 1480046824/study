@@ -1,5 +1,5 @@
 """
-实现前端测试接口
+使用streamlit实现前端测试接口
 """
 import streamlit as st
 import requests
@@ -8,6 +8,12 @@ import time
 # 设置页面标题
 st.title("文本分类预测")
 
+#模型选择组件
+model_type = st.radio(
+    "请选择要使用的模型：",
+    ("随机森林 (Basic)", "FastText (Fasttext)")
+)
+
 # 创建输入框
 text_input = st.text_area("请输入要预测的文本：", "中国人民公安大学2012年硕士研究生目录及书目")
 
@@ -15,8 +21,10 @@ text_input = st.text_area("请输入要预测的文本：", "中国人民公安�
 if st.button("预测"):
     # 构造请求数据
     data = {'text': text_input}
-    url = 'http://localhost:8001/predict'
-
+    if model_type == "随机森林 (Basic)":
+        url = 'http://localhost:8001/predict/basic'
+    else:
+        url = 'http://localhost:8001/predict/fasttext'
     # 记录开始时间
     start_time = time.time()
 
