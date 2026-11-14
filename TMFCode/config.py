@@ -6,22 +6,48 @@
 目的：方便我们的管理以及维护。
 
 """
+import torch
+from transformers import BertTokenizer, BertModel, BertConfig
+
+
 class Config(object):
     def __init__(self):
+        #项目根目录
+        self.root_path = 'E:/DailyFiles/AgentDevelopment/python/PyCharm202602/PyCharmProjects/StudyProject/TMFCode'
+
         #原始数据路径
-        self.train_datapath = './data/train.txt'
-        self.test_datapath = './data/test.txt'
-        self.dev_datapath = './data/dev.txt'
-        self.stop_words_path = './data/stopwords.txt'
-        self.class_datapath = r'./data/class.txt'
+        self.train_datapath = self.root_path + '/data/train.txt'
+        self.test_datapath = self.root_path +'/data/test.txt'
+        self.dev_datapath = self.root_path +'/data/dev.txt'
+        self.stop_words_path = self.root_path +'/data/stopwords.txt'
+        self.class_datapath = self.root_path + '/data/class.txt'
+        self.class_list = [line.strip() for line in open(self.class_datapath, encoding="utf-8")]  # 类别名单
 
         #预处理数据路径
-        self.process_train_datapath = './data/final_data/process_train.txt'
-        self.process_test_datapath = './data/final_data/process_test.txt'
-        self.process_dev_datapath = './data/final_data/process_dev.txt'
-        self.final_data=r"E:\DailyFiles\AgentDevelopment\python\PyCharm202602\PyCharmProjects\StudyProject\TMFCode\data\final_data"
+        self.final_data = self.root_path + "/data/final_data"
+        self.process_train_datapath = self.root_path +'/data/final_data/process_train.txt'
+        self.process_test_datapath = self.root_path +'/data/final_data/process_test.txt'
+        self.process_dev_datapath = self.root_path +'/data/final_data/process_dev.txt'
 
-        #保存模型路径
-        self.rf_model_save_path=r"./model/"
-        self.model_predict_result=r"./result/"
+        # 模型保存路径
+        self.rf_model_save_path=self.root_path +"/model/"
+        self.model_predict_result=self.root_path +"/result/"
+        self.basic_model_save_path = self.root_path + "/model/rf_model.pkl"
+        self.tfidf_vectorizer_save_path = self.root_path + "/model/tfidf_vectorizer.pkl"
+        self.fasttext_model_save_path =  self.root_path + "./model/rf_model_fasttext_word_20261112.bin"
+        self.rf_bert_model_save_path = self.root_path + '/model/rf_model_bert.pt'
+        #设备配置, 自动选择训练设备, 如果GPU可用就使用GPU, 否则使用CPU
+        self.device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+
+        #BERT模型相关配置
+        self.bert_path = self.root_path +"/PretrainedModel/bert-base-chinese"  # 预训练BERT模型的路径
+        self.bert_model = BertModel.from_pretrained(self.bert_path)
+        self.tokenizer = BertTokenizer.from_pretrained(self.bert_path)  # BERT模型的分词器
+        self.bert_config = BertConfig.from_pretrained(self.bert_path)  # BERT模型的配置
+
+        #训练参数配置
+        self.num_classes = len(self.class_list)     # 类别数
+        self.learning_rate = 5e-5                   # 学习率.
+        self.batch_size = 32                        # 批处理大小
+        self.num_epochs = 2                         # 训练的轮数
 

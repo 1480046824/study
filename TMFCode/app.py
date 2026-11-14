@@ -11,7 +11,7 @@ st.title("文本分类预测")
 #模型选择组件
 model_type = st.radio(
     "请选择要使用的模型：",
-    ("随机森林 (Basic)", "FastText (Fasttext)")
+    ("随机森林模型", "FastText模型","BERT模型")
 )
 
 # 创建输入框
@@ -21,8 +21,10 @@ text_input = st.text_area("请输入要预测的文本：", "中国人民公安�
 if st.button("预测"):
     # 构造请求数据
     data = {'text': text_input}
-    if model_type == "随机森林 (Basic)":
+    if model_type == "随机森林模型":
         url = 'http://localhost:8001/predict/basic'
+    elif model_type == "BERT模型":
+        url = 'http://localhost:8001/predict/bert'
     else:
         url = 'http://localhost:8001/predict/fasttext'
     # 记录开始时间

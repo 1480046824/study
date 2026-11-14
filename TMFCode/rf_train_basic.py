@@ -57,7 +57,7 @@ print("保存模型和向量化器...")
 save_dir = os.path.dirname(cfg.rf_model_save_path)
 if save_dir and not os.path.exists(save_dir):
     os.makedirs(save_dir)
-with open(cfg.rf_model_save_path + "rf_model.pkl", 'wb') as f, open(cfg.rf_model_save_path + '/tfidf_vectorizer.pkl',
+with open(cfg.basic_model_save_path, 'wb') as f, open(cfg.tfidf_vectorizer_save_path,
                                                                     'wb') as f1:
     pickle.dump(model, f)
     pickle.dump(tfidf, f1)
