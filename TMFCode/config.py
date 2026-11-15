@@ -37,6 +37,7 @@ class Config(object):
         self.fasttext_model_save_path =  self.root_path + "./model/rf_model_fasttext_word_20261112.bin"
         self.rf_bert_model_save_path = self.root_path + '/model/rf_model_bert.pt'
         self.rf_bert_quantize_model_save_path = self.root_path + "/model/rf_model_bert_quantized.pt"  # 量化模型存储结果路径
+        self.rf_bert_prune_model_save_path = self.root_path + "/model/rf_model_bert_prune.pt"  # 剪枝模型存储结果路径
         #设备配置, 自动选择训练设备, 如果GPU可用就使用GPU, 否则使用CPU
         self.device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 
