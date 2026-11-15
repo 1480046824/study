@@ -7,10 +7,12 @@ import fasttext
 import jieba
 import pandas as pd
 import torch
+import rf_train_llm
 
 from bert_classifier_model import BertClassifier
 from config import Config
 from flask import Flask, request, jsonify
+
 
 # todo 0.加载配置文件
 cfg = Config()
@@ -65,6 +67,10 @@ def predict_bert(data):
         #获取对应标签
         data['pred_class'] = cfg.class_list[predict_idx]
     return data
+#2.4llm模型文本预测
+def predict_llm(data):
+    data['pred_class'] = rf_train_llm.classify_news(data["text"])["category"]
+    return data
 
 #todo 3.创建app服务
 app = Flask(__name__)
@@ -99,10 +105,20 @@ def predict_bert_api():
     if not data or 'text' not in data:
         return jsonify({'error': 'Missing text field in JSON'}), 400
     # 调用预测函数
-    result = predict_fasttext(data)
+    result = predict_bert(data)
     # 返回 JSON 结果
     return jsonify(result)
-
+#3.4llm模型app服务
+@app.route('/predict/llm', methods=['POST'])
+def predict_llm_api():
+    # 获取 JSON 输入
+    data = request.get_json()
+    if not data or 'text' not in data:
+        return jsonify({'error': 'Missing text field in JSON'}), 400
+    # 调用预测函数
+    result = predict_llm(data)
+    # 返回 JSON 结果
+    return jsonify(result)
 
 if __name__ == '__main__':
     #测试predict_basic函数

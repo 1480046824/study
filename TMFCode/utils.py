@@ -16,6 +16,7 @@ from torch import Tensor
 from torch.utils.data import Dataset, DataLoader
 from tqdm import tqdm
 
+from bert_classifier_model import BertClassifier
 from config import *
 
 cfg = Config()
@@ -203,9 +204,14 @@ if __name__ == '__main__':
     # 构建 DataLoader
     train_dataloader, test_dataloader, dev_dataloader = build_dataloader()
     # #遍历 DataLoader
-    for batch in train_dataloader:
-        input_ids, attention_mask, labels = batch
-        print("input_ids=>", input_ids.tolist())
-        print("labels=>", labels.tolist())
-        print("attention_mask=>", attention_mask.tolist())
-        breakpoint()
+    # for batch in train_dataloader:
+    #     input_ids, attention_mask, labels = batch
+    #     print("input_ids=>", input_ids.tolist())
+    #     print("labels=>", labels.tolist())
+    #     print("attention_mask=>", attention_mask.tolist())
+    #     # breakpoint()
+    #评估模型性能
+    model = BertClassifier()
+    model.load_state_dict(torch.load(cfg.rf_bert_model_save_path, weights_only=True))
+    report, f1, acc, precision, recall = model2dev(model, test_dataloader,cfg.device)
+    print(f'验证集F1: {f1:.4f}, 准确率: {acc:.4f}, 精确率: {precision:.4f}, 召回率: {recall:.4f}\n')

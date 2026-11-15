@@ -86,6 +86,9 @@ def model2train():
             #7.每完成5%个train_dataloader批次或者轮次末尾,在验证集评估模型并保存最优模型.
             if(i + 1) % int(len(train_dataloader)/20) == 0 or i == len(train_dataloader) - 1:
                 # 6.6.1 调用验证函数.
+                """
+                验证集F1: 0.9343, 准确率: 0.9343, 精确率: 0.9349, 召回率: 0.9343
+                """
                 report, f1, acc, precision, recall = utils.model2dev(model, dev_dataloader, cfg.device)
                 print(f'验证集F1: {f1:.4f}, 准确率: {acc:.4f}, 精确率: {precision:.4f}, 召回率: {recall:.4f}\n')
                 # 6.6.3 重置模型为训练模式.
