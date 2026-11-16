@@ -69,8 +69,8 @@ def model2train():
             #5.7获取预测结果（logits 的形状是 [batch_size, num_classes]）
             predicts = torch.argmax(logits, dim=1)
             #5.8存储预测和真实标签，用于计算训练集指标
-            train_predicts.extend(predicts.tolist())
-            train_labels.extend(labels.tolist())
+            train_predicts.extend(predicts.cpu().tolist())
+            train_labels.extend(labels.cpu().tolist())
 
             #6.每 10 个批次或非空批次时，打印训练信息并评估验证集
             if (i + 1) % 10 == 0 or i == len(train_dataloader) - 1:

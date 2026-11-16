@@ -9,9 +9,9 @@ import time
 st.title("文本分类预测")
 
 #模型选择组件
-model_type = st.radio(
+model_type = st.selectbox(
     "请选择要使用的模型：",
-    ("随机森林模型", "FastText模型","BERT模型")
+    ("随机森林模型", "FastText模型","BERT模型","LLM模型","BiLSTM模型")
 )
 
 # 创建输入框
@@ -25,6 +25,10 @@ if st.button("预测"):
         url = 'http://localhost:8001/predict/basic'
     elif model_type == "BERT模型":
         url = 'http://localhost:8001/predict/bert'
+    elif model_type == "BiLSTM模型":
+        url = 'http://localhost:8001/predict/bilstm'
+    elif model_type == "LLM模型":
+        url = 'http://localhost:8001/predict/llm'
     else:
         url = 'http://localhost:8001/predict/fasttext'
     # 记录开始时间

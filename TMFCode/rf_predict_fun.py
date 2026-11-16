@@ -10,6 +10,7 @@ import torch
 import rf_train_llm
 
 from bert_classifier_model import BertClassifier
+from bilstm_classifer_model import BiLSTMClassifier
 from config import Config
 from flask import Flask, request, jsonify
 
@@ -30,6 +31,12 @@ model_bert = BertClassifier().to(cfg.device)
 # weights_only=True 表示: 只加载模型权重, 规避pickle安全风险.
 model_bert.load_state_dict(torch.load(cfg.rf_bert_model_save_path,weights_only=True))
 model_bert.eval()# 设置模型为评估模式
+#1.4bilstm模型和分词器加载
+tokenizer_bilstm = cfg.tokenizer
+model_bilstm = BiLSTMClassifier().to(cfg.device)
+# weights_only=True 表示: 只加载模型权重, 规避pickle安全风险.
+model_bilstm.load_state_dict(torch.load(cfg.rf_bilstm_model_save_path,weights_only=True))
+model_bilstm.eval()# 设置模型为评估模式
 
 # todo 2.文本预测
 #2.1随机森林模型文本预测
@@ -63,13 +70,31 @@ def predict_bert(data):
         #前向传播获取预测值
         logits = model_bert(input_ids, attention_mask)
         #获取预测结果（logits 的形状是 [batch_size, num_classes]）
-        predict_idx = torch.argmax(logits).item()
+        predict_idx = torch.argmax(logits).cpu().item()
         #获取对应标签
         data['pred_class'] = cfg.class_list[predict_idx]
     return data
 #2.4llm模型文本预测
 def predict_llm(data):
     data['pred_class'] = rf_train_llm.classify_news(data["text"])["category"]
+    return data
+#2.5bilstm模型文本预测
+def predict_bilstm(data):
+    #提取文本
+    text = data["text"]
+    if not text.strip():
+        return {"text": text, "pred_class": None}
+    #分词并编码
+    text_tokens = tokenizer_bilstm.encode_plus(text, return_tensors="pt")
+    input_ids = text_tokens["input_ids"].to(cfg.device)
+    attention_mask = text_tokens["attention_mask"].to(cfg.device)
+    with torch.no_grad():
+        #前向传播获取预测值
+        logits = model_bilstm(input_ids, attention_mask)
+        #获取预测结果（logits 的形状是 [num_classes]）
+        predict_idx = torch.argmax(logits).cpu().item()
+        #获取对应标签
+        data['pred_class'] = cfg.class_list[predict_idx]
     return data
 
 #todo 3.创建app服务
@@ -117,6 +142,17 @@ def predict_llm_api():
         return jsonify({'error': 'Missing text field in JSON'}), 400
     # 调用预测函数
     result = predict_llm(data)
+    # 返回 JSON 结果
+    return jsonify(result)
+#3.5bilstm模型app服务
+@app.route('/predict/bilstm', methods=['POST'])
+def predict_bilstm_api():
+    # 获取 JSON 输入
+    data = request.get_json()
+    if not data or 'text' not in data:
+        return jsonify({'error': 'Missing text field in JSON'}), 400
+    # 调用预测函数
+    result = predict_bilstm(data)
     # 返回 JSON 结果
     return jsonify(result)
 
