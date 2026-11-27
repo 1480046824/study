@@ -26,7 +26,10 @@ env/
 *.pkl
 *.pt
 
-# 4. 忽略自定义文件
+#4.忽略日志文件
+*.log
+
+# 5. 忽略自定义文件
 .DS_Store
 Thumbs.db
 PretrainedModel/

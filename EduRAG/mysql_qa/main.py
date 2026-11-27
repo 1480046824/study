@@ -1,0 +1,77 @@
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+# @Project : AIAgentDevelop
+# @File    : main.py
+# @Author  : 14800
+# @Time    : 2026/11/27 12:15
+# @Desc    :
+import time
+
+from base import logger
+from mysql_qa import MySQLClient,RedisClient,BM25Search
+
+class MySQLQASystem:
+    def __init__(self):
+        #初始化日志
+        self.logger = logger
+        #初始化mysql
+        self.mysql_client = MySQLClient()
+        #初始化redis
+        self.redis_client = RedisClient()
+        #初始化bm25
+        self.bm25_search = BM25Search(self.redis_client, self.mysql_client)
+
+    def query(self,query):
+        #获取开始时间
+        start_time = time.time()
+        # 记录查询信息
+        self.logger.info(f"处理查询: '{query}'")
+        # 执行 BM25 搜索
+        answer, _ = self.bm25_search.search(query, threshold=0.85)
+        if answer:
+            # 记录 MySQL 答案
+            self.logger.info(f"MySQL 答案: {answer}")
+        else:
+            # 记录无答案
+            self.logger.info("SQL中未找到答案, 需要调用RAG系统")
+            # 设置默认答案
+            answer = "SQL未找到答案"
+        # 计算处理时间
+        processing_time = time.time() - start_time
+        # 记录处理时间
+        self.logger.info(f"查询处理耗时 {processing_time:.2f}秒")
+        # 返回答案
+        return answer
+
+def main():
+    # 初始化 MySQL 系统
+    mysql_system = MySQLQASystem()
+    try:
+        # 打印欢迎信息
+        print("\n欢迎使用 MySQL 问答系统！")
+        print("输入查询进行问答，输入 'exit' 退出。")
+        while True:
+            # 获取用户输入
+            query = input("\n输入查询: ").strip()
+            if query.lower() == "exit":
+                # 记录退出日志
+                logger.info("退出 MySQL 系统")
+                # 打印退出信息
+                print("再见！")
+                break
+            # 执行查询
+            answer = mysql_system.query(query)
+            # 打印答案
+            print(f"\n答案: {answer}")
+    except Exception as e:
+        # 记录系统错误
+        logger.error(f"系统错误: {e}")
+        # 打印错误信息
+        print(f"发生错误: {e}")
+        raise
+    finally:
+        # 关闭 MySQL 连接
+        mysql_system.mysql_client.close()
+
+if __name__ == '__main__':
+    main()
