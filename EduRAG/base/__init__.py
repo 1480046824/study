@@ -13,9 +13,7 @@ if project_root not in sys.path:
     sys.path.insert(0, project_root)
 
 # 6. 导入自定义模块.
-from config import Config     # 导入配置解析类, 用于: 读取项目配置.
-#实例化单例的 Config 对象
-conf = Config()
+from config import conf     # 导入配置解析类, 用于: 读取项目配置.
 from logger import logger       # 导入初始化好的日志实例, 用于项目日志记录.
 
 
