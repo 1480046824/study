@@ -1,0 +1,225 @@
+# 字节编译 / 优化 / DLL 文件
+__pycache__/
+*.py[codz]
+*$py.class
+
+# C 扩展
+*.so
+
+# 分发 / 打包
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#   通常这些文件是由 Python 脚本根据模板生成的，在 PyInstaller 构建 exe 之前，
+#   以便将日期/其他信息注入其中。
+*.manifest
+*.spec
+
+# 安装程序日志
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 单元测试 / 覆盖率报告
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+*.lcov
+.hypothesis/
+.pytest_cache/
+cover/
+
+# 翻译
+*.mo
+*.pot
+
+# Django 相关：
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+db.sqlite3-wal
+db.sqlite3-shm
+
+# Flask 相关：
+instance/
+.webassets-cache
+
+# Scrapy 相关：
+.scrapy
+
+# Sphinx 文档
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+#   对于库或包，你可能希望忽略这些文件，因为代码
+#   旨在在多个环境中运行；否则，请将它们检入版本控制：
+# .python-version
+
+# pipenv
+#   根据 pypa/pipenv#598，建议将 Pipfile.lock 纳入版本控制。
+#   然而，在协作的情况下，如果存在平台特定的依赖项或依赖项
+#   没有跨平台支持，pipenv 可能会安装无法工作的依赖项，或者无法
+#   安装所有需要的依赖项。
+# Pipfile.lock
+
+# uv
+#   与 Pipfile.lock 类似，通常建议将 uv.lock 纳入版本控制。
+#   对于二进制包尤其推荐这样做以确保可复现性，而对于库则
+#   更常被忽略。
+# uv.lock
+
+# poetry
+#   与 Pipfile.lock 类似，通常建议将 poetry.lock 纳入版本控制。
+#   对于二进制包尤其推荐这样做以确保可复现性，而对于库则
+#   更常被忽略。
+#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
+# poetry.lock
+# poetry.toml
+
+# pdm
+#   与 Pipfile.lock 类似，通常建议将 pdm.lock 纳入版本控制。
+#   pdm 建议将项目级配置包含在 pdm.toml 中，但排除 .pdm-python。
+#   https://pdm-project.org/en/latest/usage/project/#working-with-version-control
+# pdm.lock
+# pdm.toml
+.pdm-python
+.pdm-build/
+
+# pixi
+#   与 Pipfile.lock 类似，通常建议将 pixi.lock 纳入版本控制。
+# pixi.lock
+#   Pixi 在 .pixi 目录中创建虚拟环境，就像 venv 模块在
+#   .venv 目录中创建一个一样。建议不要将此目录纳入版本控制。
+.pixi/*
+!.pixi/config.toml
+
+# PEP 582；由例如 github.com/David-OConnor/pyflow 和 github.com/pdm-project/pdm 使用
+__pypackages__/
+
+# Celery 相关
+celerybeat-schedule*
+celerybeat.pid
+
+# Redis
+*.rdb
+*.aof
+*.pid
+
+# RabbitMQ
+mnesia/
+rabbitmq/
+rabbitmq-data/
+
+# ActiveMQ
+activemq-data/
+
+# SageMath 解析文件
+*.sage.py
+
+# 环境
+.env
+.envrc
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Conda 环境
+conda-meta/
+
+# Spyder 项目设置
+.spyderproject
+.spyproject
+
+# Rope 项目设置
+.ropeproject
+
+# mkdocs/Zensical 文档
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre 类型检查器
+.pyre/
+
+# pytype 静态类型分析器
+.pytype/
+
+# Cython 调试符号
+cython_debug/
+
+# PyCharm
+#   JetBrains 专用模板维护在单独的 JetBrains.gitignore 中，可以在
+#   https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore 找到
+#   可以将其添加到全局 gitignore 或合并到此文件中。如需更彻底的
+#   选项（不推荐），你可以取消注释以下内容以忽略整个 idea 文件夹。
+# .idea/
+
+# Abstra
+#   Abstra 是一个 AI 驱动的流程自动化框架。
+#   忽略包含用户凭据、本地状态和设置的目录。
+#   了解更多请访问 https://abstra.io/docs
+.abstra/
+
+# Visual Studio Code
+#   Visual Studio Code 专用模板维护在单独的 VisualStudioCode.gitignore 中，
+#   可以在 https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore 找到
+#   可以将其添加到全局 gitignore 或合并到此文件中。但是，如果你愿意，可以
+#   取消注释以下内容以忽略整个 vscode 文件夹
+# .vscode/
+# 部分代码执行的临时文件
+tempCodeRunnerFile.py
+
+# Ruff 相关：
+.ruff_cache/
+
+# PyPI 配置文件
+.pypirc
+
+# Marimo
+marimo/_static/
+marimo/_lsp/
+__marimo__/
+
+# Streamlit
+.streamlit/secrets.toml

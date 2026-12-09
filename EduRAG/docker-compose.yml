@@ -1,0 +1,92 @@
+# version: '3.5'
+
+# Windows/x86_64 Version
+# Redis Password set to: 1234
+
+# 【说明】
+# Milvus 服务:
+#   image : 使用 Milvus 官方镜像 milvusdb/milvus:v2.4.10。
+#   ports : 映射 gRPC（19530）和 RESTful API（9091）端口。
+#   volumes : 数据持久化存储到本地 ./volumes/milvus 目录。
+#   environment : 配置日志级别和 Etcd 参数。
+#   command : 启动 Milvus 单机模式。
+# Redis 服务:
+#   image : 使用 Redis 官方镜像 redis:7.2。
+#   ports : 映射默认端口 6379。
+#   volumes : 数据持久化存储到本地 ./volumes/redis 目录。
+#   command : 启用 AOF（Append Only File）持久化模式。
+# volumes : 定义持久化存储卷。
+
+services:
+  etcd:
+    container_name: milvus-etcd
+    image: quay.io/coreos/etcd:v3.5.5
+    environment:
+      - ETCD_AUTO_COMPACTION_MODE=revision
+      - ETCD_AUTO_COMPACTION_RETENTION=1000
+      - ETCD_QUOTA_BACKEND_BYTES=4294967296
+      - ETCD_ENABLE_V2=true
+    volumes:
+      - ./volumes/etcd:/etcd/data
+    command: etcd -advertise-client-urls=http://127.0.0.1:2379 -listen-client-urls http://0.0.0.0:2379 --data-dir /etcd/data
+
+  minio:
+    container_name: milvus-minio
+    image: milvusdb/minio:RELEASE.2024-12-18T13-15-44Z
+    environment:
+      MINIO_ACCESS_KEY: minioadmin
+      MINIO_SECRET_KEY: minioadmin
+    volumes:
+      - ./volumes/minio:/minio/data
+    command: minio server /minio/data
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 30s
+      timeout: 20s
+      retries: 3
+
+  standalone:
+    container_name: milvus-standalone
+    # 使用多架构镜像，Docker on Windows 会自动拉取 x86_64 版本
+    image: milvusdb/milvus:v2.4.4
+    command: ["milvus", "run", "standalone"]
+    environment:
+      - ETCD_ENDPOINTS=etcd:2379
+      - MINIO_ADDRESS=minio:9000
+    volumes:
+      - ./volumes/milvus:/var/lib/milvus
+    ports:
+      - "19530:19530"
+      - "9091:9091"
+    depends_on:
+      - "etcd"
+      - "minio"
+
+  redis:
+    container_name: milvus-redis
+    image: redis:latest
+    restart: always
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./volumes/redis:/data
+    # 设置 Redis 密码为 1234
+    command: redis-server --requirepass 1234
+
+  mysql:
+    container_name: milvus-mysql
+    image: mysql:8.0.34
+    restart: always
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      TZ: Asia/Shanghai # 设置时区，避免日志时间差
+    volumes:
+      - ./volumes/mysql/log:/var/log/mysql
+      - ./volumes/mysql/data:/var/lib/mysql
+      - ./volumes/mysql/conf:/etc/mysql/conf.d # 挂载到 conf.d，避免覆盖默认配置
+
+networks:
+  default:
+    name: milvus-network
